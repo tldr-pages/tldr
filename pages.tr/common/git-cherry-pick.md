@@ -6,7 +6,7 @@
 
 - Mevcut dala bir commit uygula:
 
-`git cherry-pick {{commit_ismi}}`
+`git cherry-pick {{commit}}`
 
 - Mevcut dala belirtilmiş aralıktaki kadar commit uygula (ayrıca `git rebase --onto` komutunun araştırılması önerilir):
 
