@@ -7,7 +7,7 @@
 
 `git pull`
 
-- Baixa as alterações do repositório remoto padrão e usa o avanço rápido:
+- Baixa as alterações do repositório remoto padrão e reaplica os commits locais sobre elas (rebase):
 
 `git pull {{[-r|--rebase]}}`
 
