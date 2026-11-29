@@ -8,11 +8,11 @@
 
 `tldr hdfs dfs`
 
-- List files and directories in HDFS:
+- Check the health of the filesystem under a path:
 
-`hdfs dfs -ls {{path/to/directory}}`
+`hdfs fsck {{path/to/directory}}`
 
-- Display filesystem statistics and DataNode information:
+- Display filesystem statistics and DataNode information (requires HDFS superuser privileges):
 
 `hdfs dfsadmin -report`
 
@@ -20,9 +20,9 @@
 
 `hdfs getconf -confKey {{configuration_key}}`
 
-- Display help for filesystem commands:
+- Display whether the NameNode is in safe mode:
 
-`hdfs dfs -help`
+`hdfs dfsadmin -safemode get`
 
 - Display version:
 
