@@ -1,6 +1,7 @@
 # virt-convert
 
-> Convert VMX / OVF to native libvirt guests.
+> Convert VMX or OVF virtual machines to native libvirt guests.
+> Note: This command was removed in virt-manager 3.0.0, use `virt-v2v` instead.
 > See also: `qemu-img`.
 > More information: <https://manned.org/virt-convert>.
 
