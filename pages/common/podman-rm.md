@@ -19,7 +19,7 @@
 
 `podman rm --depend {{container_name}}`
 
-- Remove all stopped containers:
+- Remove all exited containers:
 
 `podman rm --filter status=exited`
 

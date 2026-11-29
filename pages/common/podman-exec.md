@@ -23,6 +23,6 @@
 
 `podman exec {{[-e|--env]}} {{variable_name}}={{value}} {{container_name}} {{command}}`
 
-- Run a command in the latest created container:
+- Run a command in the latest created container (not available on macOS and Windows):
 
 `podman exec {{[-l|--latest]}} {{command}}`
