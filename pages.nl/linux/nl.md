@@ -1,7 +1,7 @@
 # nl
 
 > Voorzie regels van een nummer uit een bestand of van `stdin`.
-> Meer informatie: <https://manned.org/nl>.
+> Meer informatie: <https://www.gnu.org/software/coreutils/manual/html_node/nl-invocation.html>.
 
 - Voorzie niet-lege regels in een bestand van een nummer:
 
@@ -23,7 +23,7 @@
 
 `nl {{[-i|--line-increment]}} {{increment}} {{pad/naar/bestand}}`
 
-- Specificeer het nummeringsformaat voor regels: [r]echts of [l]inks uitgelijnd, met of zonder voorloopnullen ([z]eros):
+- Specificeer het nummeringsformaat voor regels: [r]echts of [l]inks uitgelijnd, met voorloopnullen ([z]eros) of [n]iet:
 
 `nl {{[-n|--number-format]}} {{rz|ln|rn}}`
 

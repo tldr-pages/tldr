@@ -12,7 +12,7 @@
 
 `gcrane completion {{shell_naam}} --no-descriptions`
 
-- Laad completions in je huidige shellsessie (bash/zsh):
+- Laad completions in je huidige shellsessie (Bash/Zsh):
 
 `source <(gcrane completion bash/zsh)`
 
@@ -20,17 +20,17 @@
 
 `gcrane completion fish | source`
 
-- Laad completions voor elke nieuwe sessie (bash):
+- Laad completions voor elke nieuwe sessie (Bash):
 
-`gcrane completion bash > /etc/bash_completion.d/gcrane`
+`gcrane completion bash >/etc/bash_completion.d/gcrane`
 
-- Laad completions voor elke nieuwe sessie (zsh):
+- Laad completions voor elke nieuwe sessie (Zsh):
 
-`gcrane completion zsh > "${fpath[1]}/_gcrane"`
+`gcrane completion zsh >"${fpath[1]}/_gcrane"`
 
 - Laad completions voor elke nieuwe sessie (fish):
 
-`gcrane completion fish > ~/.config/fish/completions/gcrane.fish`
+`gcrane completion fish >~/.config/fish/completions/gcrane.fish`
 
 - Toon de help:
 
