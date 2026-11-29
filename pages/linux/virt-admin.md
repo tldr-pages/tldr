@@ -1,7 +1,7 @@
 # virt-admin
 
 > Manage and monitor the libvirt daemon, including connected clients, server settings, logging, and daemon behaviour.
-> More information: <https://manned.org/virt-admin>.
+> More information: <https://libvirt.org/manpages/virt-admin.html>.
 
 - Start the interactive administration shell:
 
