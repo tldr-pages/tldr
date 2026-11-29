@@ -7,7 +7,7 @@
 
 `git pull`
 
-- Varsayılan uzak depodan değişiklikleri indir ve ileri sarmayı kullan:
+- Varsayılan uzak depodan değişiklikleri indir ve yerel commit'leri onların üzerine tekrar temelle:
 
 `git pull {{[-r|--rebase]}}`
 
