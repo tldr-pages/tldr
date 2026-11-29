@@ -1,0 +1,34 @@
+# kbd_mode
+
+> Report or set the keyboard mode of a virtual console.
+> Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable.
+> This command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH).
+> More information: <https://manned.org/kbd_mode>.
+
+- Show the current keyboard mode:
+
+`kbd_mode`
+
+- Set the keyboard to ASCII mode (XLATE):
+
+`kbd_mode -a`
+
+- Set the keyboard to Unicode mode (UNICODE):
+
+`kbd_mode -u`
+
+- Set the keyboard to keycode mode (MEDIUMRAW):
+
+`kbd_mode -k`
+
+- Set the keyboard to scancode mode (RAW):
+
+`kbd_mode -s`
+
+- Set the keyboard mode of a specific console:
+
+`kbd_mode -C {{/dev/ttyN}} -u`
+
+- Force a keyboard mode change even if it makes the keyboard unusable:
+
+`kbd_mode -f -u`
