@@ -8,7 +8,7 @@
 
 `yes`
 
-- Wypisuj bez końca "wiadomość":
+- Wypisuj bez końca określoną wartość:
 
 `yes {{wartość}}`
 
