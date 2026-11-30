@@ -12,6 +12,6 @@
 
 `csvgrep {{[-c|--columns]}} 3,4 {{[-r|--regex]}} {{espressione_regolare}} {{data.csv}}`
 
-- Trova righe dove la colonna "nome" NON include la stringa "Mario Rossi":
+- Trova righe dove la colonna "name" NON include la stringa "Mario Rossi":
 
-`csvgrep {{[-i|--invert-match]}} {{[-c|--columns]}} nome {{[-m|--match]}} "Mario Rossi" {{data.csv}}`
+`csvgrep {{[-i|--invert-match]}} {{[-c|--columns]}} name {{[-m|--match]}} "Mario Rossi" {{data.csv}}`
