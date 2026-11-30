@@ -5,7 +5,7 @@
 > See also: `qemu-img`.
 > More information: <https://manned.org/virt-convert>.
 
-- Convert an OVA archive:
+- Convert an OVA archive into a libvirt guest and start it:
 
 `virt-convert {{path/to/vm.ova}}`
 
