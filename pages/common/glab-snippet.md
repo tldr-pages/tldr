@@ -17,7 +17,7 @@
 
 - Create a snippet with a specific visibility level:
 
-`glab snippet create {{path/to/file}} --title "{{title}}" --visibility {{public|internal|private}}`
+`glab snippet create {{path/to/file}} {{[-t|--title]}} "{{title}}" {{[-v|--visibility]}} {{public|internal|private}}`
 
 - Create a snippet from `stdin`:
 
