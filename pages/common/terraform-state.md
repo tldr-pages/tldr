@@ -19,10 +19,10 @@
 
 `terraform state rm {{resource_type.resource_name}}`
 
-- Download and output the current state to `stdout`:
+- Pull the current state and output it to `stdout`:
 
 `terraform state pull`
 
 - Upload a local state file to the configured backend:
 
-`terraform state push {{path/to/state.json}}`
+`terraform state push {{path/to/terraform.tfstate}}`
