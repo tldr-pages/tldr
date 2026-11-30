@@ -21,7 +21,7 @@
 
 - Create a snippet from `stdin`:
 
-`echo "{{code}}" | glab snippet create --title "{{title}}" --filename "{{filename}}"`
+`echo "{{code}}" | glab snippet create {{[-t|--title]}} "{{title}}" {{[-f|--filename]}} "{{filename}}"`
 
 - Create a snippet for a specific repository:
 
