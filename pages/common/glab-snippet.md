@@ -13,7 +13,7 @@
 
 - Create a snippet with a description:
 
-`glab snippet create {{path/to/file}} --title "{{title}}" --description "{{description}}"`
+`glab snippet create {{path/to/file}} {{[-t|--title]}} "{{title}}" {{[-d|--description]}} "{{description}}"`
 
 - Create a snippet with a specific visibility level:
 
