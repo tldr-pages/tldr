@@ -15,7 +15,7 @@
 
 - Initialize LXD non-interactively from a preseed file:
 
-`sudo lxd init --preseed < {{path/to/preseed.yaml}}`
+`sudo lxd init --preseed <{{path/to/preseed.yaml}}`
 
 - Start the daemon and allow members of a specific group to talk to it:
 
