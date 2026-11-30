@@ -7,9 +7,9 @@
 
 `glab config get {{key}}`
 
-- Display the value of a configuration key from the global configuration file:
+- Open the global configuration file in the default text editor:
 
-`glab config get {{key}} {{[-g|--global]}}`
+`glab config edit`
 
 - Display the value of a configuration key for a specific host:
 
