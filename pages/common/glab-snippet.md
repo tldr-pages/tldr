@@ -9,7 +9,7 @@
 
 - Create a new personal snippet:
 
-`glab snippet create --personal {{path/to/file}} --title "{{title}}"`
+`glab snippet create {{[-p|--personal]}} {{path/to/file}} {{[-t|--title]}} "{{title}}"`
 
 - Create a snippet with a description:
 
