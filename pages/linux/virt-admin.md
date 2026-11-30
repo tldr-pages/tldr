@@ -11,9 +11,9 @@
 
 `virt-admin {{[-c|--connect]}} {{virtqemud:///system}} version`
 
-- Display clients connected to the server:
+- Display clients connected to a server:
 
-`virt-admin client-list {{server}}`
+`sudo virt-admin client-list {{server}}`
 
 - Display information about a specific connected client:
 
