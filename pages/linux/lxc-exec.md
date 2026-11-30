@@ -14,7 +14,7 @@
 
 - Open a login shell in an instance:
 
-`sudo lxc exec {{instance_name}} -- su -l`
+`sudo lxc exec {{instance_name}} -- bash`
 
 - Run a command with an environment variable set:
 
