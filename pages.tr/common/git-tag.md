@@ -28,6 +28,10 @@
 
 `git fetch {{[-t|--tags]}}`
 
+- Tüm etiketleri bir uzak bağlantıya gönder:
+
+`git push --tags`
+
 - Belirtilen commit'i içeren/içermiş tüm etiketleri sırala:
 
 `git tag --contains {{commit}}`
