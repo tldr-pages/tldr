@@ -15,7 +15,7 @@
 
 `glab config get {{key}} --host {{host}}`
 
-- Set a configuration key to a specific value:
+- Set a configuration key in the current repository's configuration:
 
 `glab config set {{key}} "{{value}}"`
 
