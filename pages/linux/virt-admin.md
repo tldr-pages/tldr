@@ -17,7 +17,7 @@
 
 - Display information about a specific connected client:
 
-`virt-admin client-info {{server}} {{client_id}}`
+`sudo virt-admin client-info {{server}} {{client_id}}`
 
 - Instruct the daemon to exit gracefully:
 
