@@ -25,4 +25,4 @@
 
 - Create a snippet for a specific repository:
 
-`glab snippet create --repo {{owner}}/{{repository}} {{path/to/file}} --title "{{title}}"`
+`glab snippet create {{[-R|--repo]}} {{owner}}/{{repository}} {{path/to/file}} {{[-t|--title]}} "{{title}}"`
