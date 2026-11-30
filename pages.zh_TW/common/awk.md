@@ -35,4 +35,4 @@
 
 - 以冒號為分隔符，並以含有表頭且格式化的表格列印 UID 大於等於 1000 的使用者資訊（`%-20s`：靠左對齊的 20 個字串字元，`%6s`：靠右對齊的 6 個字串字元）：
 
-`awk 'BEGIN {FS=":";printf "%-20s %6s %25s\n", "Name", "UID", "Shell"} $4 >= 1000 {printf "%-20s %6d %25s\n", $1, $4, $7}' /etc/passwd`
+`awk 'BEGIN {FS=":";printf "%-20s %6s %25s\n", "Name", "UID", "Shell"} $3 >= 1000 {printf "%-20s %6d %25s\n", $1, $3, $7}' /etc/passwd`
