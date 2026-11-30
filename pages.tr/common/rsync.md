@@ -34,4 +34,4 @@
 
 - Bir dosyayı varsayılandan (22) farklı bir port kullanarak SSH üzerinden aktar ve toplam ilerlemeyi göster:
 
-`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info=progress2 {{uzak_sunucu}}:{{yol/kaynak}} {{yol/hedef}}`
+`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info progress2 {{uzak_sunucu}}:{{yol/kaynak}} {{yol/hedef}}`
