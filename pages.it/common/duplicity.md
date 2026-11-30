@@ -6,7 +6,7 @@
 
 - Esegui il backup di una directory via FTPS su una macchina remota, cifrandolo con una password:
 
-`FTP_PASSWORD={{password_login_ftp}} PASSPHRASE={{password_cifratura}} duplicity {{percorso/della/directory_sorgente}} {{ftps://utente@hostname/percorso/della/directory_target/}}`
+`FTP_PASSWORD={{password_login_ftp}} PASSPHRASE={{password_cifratura}} duplicity {{percorso/della/directory_sorgente}} {{ftps://utente@hostname/percorso/della/directory_target}}/`
 
 - Esegui il backup di una directory in un server Amazon S3, facendo un backup completo ogni mese:
 
