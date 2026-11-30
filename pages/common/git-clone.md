@@ -11,7 +11,7 @@
 
 `git clone --recursive {{remote_repository_location}}`
 
-- Clone only the `.git` directory of an existing repository:
+- Clone a remote repository without checking out the working files:
 
 `git clone {{[-n|--no-checkout]}} {{remote_repository_location}}`
 
