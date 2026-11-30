@@ -21,7 +21,7 @@
 
 - Instruct the daemon to exit gracefully:
 
-`virt-admin daemon-shutdown`
+`sudo virt-admin daemon-shutdown`
 
 - Display available commands:
 
