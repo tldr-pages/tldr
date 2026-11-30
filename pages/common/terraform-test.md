@@ -4,7 +4,7 @@
 > Note: Tests can create real infrastructure and incur costs.
 > More information: <https://developer.hashicorp.com/terraform/cli/commands/test>.
 
-- Run all tests in the current module:
+- Run all tests in the current configuration:
 
 `terraform test`
 
