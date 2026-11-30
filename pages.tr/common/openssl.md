@@ -6,7 +6,7 @@
 
 - Bir özel anahtar oluştur ve çıktı dosyasını AES-256 ile şifrele:
 
-`openssl genpkey -algorithm {{rsa|ed25519}} -out {{yol/özel.key}} -aes256`
+`openssl genpkey -algorithm {{rsa|ed25519|...}} -out {{yol/özel.key}} -aes256`
 
 - Karşılık gelen açık anahtarı `rsa` kullanarak `özel.key` özel anahtarından oluştur:
 
