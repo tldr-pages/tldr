@@ -9,9 +9,9 @@
 
 - Belirtilen commit, etiket ya da dala dair bilgi göster (son commit için `HEAD` gibi):
 
-`git show {{commit|etiket|dal_ismi}}`
+`git show {{commit|etiket|dal}}`
 
-- Yalnızca eklenen, yeniden adlandırılan veya silinen dosyaların listesini göster:
+- Belirtilen bir commit'teki değişikliklerin özetini göster:
 
 `git show --summary {{commit}}`
 
