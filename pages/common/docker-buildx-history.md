@@ -17,7 +17,7 @@
 
 - Show details of a specific build in JSON format:
 
-`docker buildx history inspect {{build_id}} --format json`
+`docker buildx history inspect {{build_id}} --format {{[pretty|json]}}`
 
 - Print the logs of the build before the most recent one:
 
