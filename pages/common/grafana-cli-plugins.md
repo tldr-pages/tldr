@@ -17,20 +17,20 @@
 
 - Install the latest version of a plugin:
 
-`grafana cli plugins install {{plugin_id}}`
+`sudo grafana cli plugins install {{plugin_id}}`
 
 - Install a specific version of a plugin:
 
-`grafana cli plugins install {{plugin_id}} {{version}}`
+`sudo grafana cli plugins install {{plugin_id}} {{version}}`
 
 - Update all installed plugins:
 
-`grafana cli plugins update-all`
+`sudo grafana cli plugins update-all`
 
 - Update a specific plugin:
 
-`grafana cli plugins update {{plugin_id}}`
+`sudo grafana cli plugins update {{plugin_id}}`
 
 - Remove a specific plugin:
 
-`grafana cli plugins remove {{plugin_id}}`
+`sudo grafana cli plugins remove {{plugin_id}}`
