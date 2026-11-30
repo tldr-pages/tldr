@@ -5,7 +5,7 @@
 
 - Create a new project snippet from a file:
 
-`glab snippet create {{path/to/file}} --title "{{title}}"`
+`glab snippet create {{path/to/file}} {{[-t|--title]}} "{{title}}"`
 
 - Create a new personal snippet:
 
