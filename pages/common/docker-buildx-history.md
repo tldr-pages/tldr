@@ -9,7 +9,7 @@
 
 - List only failed builds:
 
-`docker buildx history ls --filter "status=error"`
+`docker buildx history ls --filter status=error`
 
 - Show details of the most recent build:
 
