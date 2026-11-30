@@ -15,7 +15,7 @@
 
 `docker buildx history inspect`
 
-- Show details of a specific build in JSON format:
+- Show details of a build in a specific format:
 
 `docker buildx history inspect {{build_id}} --format {{[pretty|json]}}`
 
