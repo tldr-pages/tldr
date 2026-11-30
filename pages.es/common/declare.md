@@ -1,6 +1,7 @@
 # declare
 
 > Declara variables y les da atributos.
+> Vea también: `alias`.
 > Más información: <https://www.gnu.org/software/bash/manual/bash.html#index-declare>.
 
 - Declara una variable de cadena con el valor especificado:
@@ -11,11 +12,11 @@
 
 `declare -i {{variable}}="{{valor}}"`
 
-- Declare una variable de matriz con el valor especificado:
+- Declara una variable de matriz con el valor especificado:
 
 `declare -a {{variable}}=({{artículo_a artículo_b artículo_c}})`
 
-- Declare una variable de matriz asociativa con el valor especificado:
+- Declara una variable de matriz asociativa con el valor especificado:
 
 `declare -A {{variable}}=({{[key_a]=item_a [key_b]=item_b [key_c]=item_c}})`
 
