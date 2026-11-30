@@ -1,6 +1,6 @@
 # glab snippet
 
-> Create and manage GitLab snippets.
+> Create GitLab snippets.
 > More information: <https://gitlab.com/gitlab-org/cli/-/blob/main/docs/source/snippet/_index.md>.
 
 - Create a new project snippet from a file:
