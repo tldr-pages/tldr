@@ -10,11 +10,11 @@
 
 - Run tests from a specific directory:
 
-`terraform test -test-directory={{path/to/directory}}`
+`terraform test -test-directory {{path/to/directory}}`
 
 - Run only tests in a specific test file:
 
-`terraform test -filter={{path/to/test_file.tftest.hcl}}`
+`terraform test -filter {{path/to/test_file.tftest.hcl}}`
 
 - Output test results in JSON format:
 
@@ -22,7 +22,7 @@
 
 - Generate a test report in JUnit XML format:
 
-`terraform test -junit-xml={{path/to/results.xml}}`
+`terraform test -junit-xml {{path/to/results.xml}}`
 
 - Display the plan or state for each test run:
 
