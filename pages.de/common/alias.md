@@ -2,7 +2,7 @@
 
 > Erstellt Aliasse - Alterative Namen für Befehle.
 > Aliasse laufen mit der aktuellen Shell-Sitzung ab, es sei denn, sie werden in der Konfigurationsdatei der Shell definiert, z.B. `~/.bashrc`.
-> Siehe auch: `unalias`.
+> Siehe auch: `unalias`, `declare`.
 > Weitere Informationen: <https://www.gnu.org/software/bash/manual/bash.html#index-alias>.
 
 - Listet alle Aliasse auf:

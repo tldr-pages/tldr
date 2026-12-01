@@ -10,7 +10,7 @@
 
 - Ignora códigos de error específicos de `tldr-lint` durante la verificación:
 
-`tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}}`
+`tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}} {{ruta/a/página_o_directorio}}`
 
 - Formatea una página específica a `stdout`:
 
