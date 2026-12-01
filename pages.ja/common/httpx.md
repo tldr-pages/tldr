@@ -2,7 +2,7 @@
 
 > 複数のプローブを一度に実行するために Go で書かれた、高速で多目的な HTTP ツールキット。
 > 注記: 同じコマンド名を持つ、無関係な Python の HTTPX と混同しないこと。
-> 詳細情報: <https://docs.projectdiscovery.io/opensource/httpx/running>.
+> 詳細情報: <https://docs.projectdiscovery.io/opensource/httpx/running>。
 
 - URL、ホスト、IP アドレス、サブネット（CIDR 表記）に対してプローブを実行し、プローブの状態を表示する:
 
