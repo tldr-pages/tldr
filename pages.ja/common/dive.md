@@ -1,7 +1,7 @@
 # dive
 
 > Docker イメージやレイヤーの内容を探索し、イメージを小さくする方法を見つける。
-> 詳細情報: <https://github.com/wagoodman/dive>.
+> 詳細情報: <https://github.com/wagoodman/dive>。
 
 - Docker イメージを分析する:
 
