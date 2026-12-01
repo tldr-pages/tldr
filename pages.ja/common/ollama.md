@@ -2,7 +2,7 @@
 
 > 大規模言語モデルのランナー。
 > 利用可能なモデルの一覧は <https://ollama.com/library> を参照。
-> 詳細情報: <https://docs.ollama.com/cli>.
+> 詳細情報: <https://docs.ollama.com/cli>。
 
 - 他のコマンドの実行に必要なデーモンを起動する:
 
