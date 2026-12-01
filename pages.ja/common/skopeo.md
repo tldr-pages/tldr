@@ -2,7 +2,7 @@
 
 > コンテナイメージ管理ツールボックス。
 > リモートコンテナイメージを管理するさまざまなユーティリティコマンドを提供する。
-> 詳細情報: <https://github.com/containers/skopeo/blob/main/docs/skopeo.1.md>.
+> 詳細情報: <https://github.com/containers/skopeo/blob/main/docs/skopeo.1.md>。
 
 - レジストリからリモートイメージを調べる:
 
