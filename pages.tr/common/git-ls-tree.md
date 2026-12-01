@@ -5,12 +5,16 @@
 
 - Bir daldaki ağacın içeriklerini sırala:
 
-`git ls-tree {{dal_name}}`
+`git ls-tree {{dal_ismi}}`
 
-- Bir commit üstündeki ağacın içeriklerini alt ağaçlara ayırarak sırala:
+- Bir commit üstündeki ağacın içeriklerini alt ağaçların içine de inerek sırala:
 
 `git ls-tree -r {{commit_değeri}}`
 
 - Bir commit üstündeki ağacın yalnızca dosya isimlerini göster:
 
 `git ls-tree --name-only {{commit_değeri}}`
+
+- Mevcut dalın HEAD'indeki dosya isimlerini ağaç yapısında yazdır (Not: `tree --fromfile` Windows'ta desteklenmez):
+
+`git ls-tree -r --name-only HEAD | tree --fromfile`
