@@ -1,12 +1,16 @@
 # git am
 
-> Applica file di patch. Utile quando si ricevono commit via email.
+> Applica file di patch e crea un commit. Utile quando si ricevono commit via email.
 > Vedi anche: `git format-patch`.
 > Maggiori informazioni: <https://git-scm.com/docs/git-am>.
 
-- Applica un file di patch:
+- Applica e committa le modifiche di un file di patch locale:
 
 `git am {{percorso/del/file.patch}}`
+
+- Applica e committa le modifiche di un file di patch remoto:
+
+`curl {{[-L|--location]}} {{https://example.com/file.patch}} | git am`
 
 - Interrompi l'applicazione di un file di patch:
 
