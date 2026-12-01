@@ -23,7 +23,7 @@
 
 - Set the keyboard to scancode mode (RAW):
 
-`kbd_mode -s`
+`kbd_mode {{[-s|--scancode]}}`
 
 - Set the keyboard mode of a specific console:
 
