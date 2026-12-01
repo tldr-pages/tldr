@@ -27,7 +27,7 @@
 
 - Set the keyboard mode of a specific console:
 
-`kbd_mode -C {{/dev/ttyN}} -u`
+`sudo kbd_mode {{[-C|--console]}} {{/dev/ttyN}} {{[-u|--unicode]}}`
 
 - Force a keyboard mode change even if it makes the keyboard unusable:
 
