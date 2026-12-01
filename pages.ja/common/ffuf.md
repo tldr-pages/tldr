@@ -2,7 +2,7 @@
 
 > Go で書かれた高速な Web ファザー。
 > `FUZZ` キーワードがプレースホルダーとして使われる。`ffuf` は `FUZZ` という単語をワードリスト内のすべての単語に置き換えて URL にアクセスしようとする。
-> 詳細情報: <https://github.com/ffuf/ffuf#usage>.
+> 詳細情報: <https://github.com/ffuf/ffuf#usage>。
 
 - カラー出力 [c] とワードリスト [w] とターゲット URL [u] を指定してディレクトリを列挙する:
 
