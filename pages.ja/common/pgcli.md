@@ -1,7 +1,7 @@
 # pgcli
 
 > 自動補完とシンタックスハイライトを備えたモダンな PostgreSQL CLI。
-> 詳細情報: <https://www.pgcli.com/#usage>.
+> 詳細情報: <https://www.pgcli.com/#usage>。
 
 - 接続文字列を使って PostgreSQL データベースに接続する:
 
