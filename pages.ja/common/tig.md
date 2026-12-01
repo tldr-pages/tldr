@@ -1,8 +1,8 @@
 # tig
 
 > 設定可能な `ncurses` ベースの Git 用 TUI。
-> 参照: `gitui`、`git-gui`。
-> 詳細情報: <https://jonas.github.io/tig/doc/manual.html>.
+> 参照: `gitui``, `git-gui`。
+> 詳細情報: <https://jonas.github.io/tig/doc/manual.html>。
 
 - 現在のコミットから始まるコミットの並びを、新しい順に表示する:
 
