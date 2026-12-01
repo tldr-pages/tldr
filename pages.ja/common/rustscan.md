@@ -2,7 +2,7 @@
 
 > Rust で書かれたモダンなポートスキャナー。
 > 注記: 以下の例の一部が動作するには `nmap` がインストールされている必要があります。
-> 参照: `hping3``, `masscan``, `naabu``, `nmap``, `zmap`。
+> 参照: `hping3`, `masscan`, `naabu`, `nmap`, `zmap`。
 > 詳細情報: <https://github.com/bee-san/RustScan/wiki>。
 
 - デフォルト値を使い、カンマ区切りの1つ以上のアドレスの全ポートをスキャンする:
