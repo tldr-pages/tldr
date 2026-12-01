@@ -1,7 +1,7 @@
 # mods
 
 > パイプライン向けに作られた、コマンドライン用 AI。
-> 詳細情報: <https://github.com/charmbracelet/mods#usage>.
+> 詳細情報: <https://github.com/charmbracelet/mods#usage>。
 
 - 一般的な質問をする:
 
