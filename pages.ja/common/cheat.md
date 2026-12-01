@@ -1,7 +1,7 @@
 # cheat
 
 > 対話型チートシートを作成し、表示する。
-> 参照: `tldr``, `cheatshh``, `navi`。
+> 参照: `tldr`, `cheatshh`, `navi`。
 > 詳細情報: <https://github.com/cheat/cheat/blob/master/doc/cheat.1.md>。
 
 - コマンドの使用例を表示する:
