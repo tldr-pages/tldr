@@ -2,7 +2,7 @@
 
 > モダンで拡張可能な Python プロジェクトマネージャー。
 > 参照: `poetry`。
-> 詳細情報: <https://hatch.pypa.io/latest/cli/reference/>.
+> 詳細情報: <https://hatch.pypa.io/latest/cli/reference/>。
 
 - 新しい Hatch プロジェクトを作成する:
 
