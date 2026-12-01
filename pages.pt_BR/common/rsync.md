@@ -30,8 +30,8 @@
 
 - Transfere um diretório para um host remoto executando o `rsyncd` and exclui arquivos no destino que não existem na origem:
 
-`rsync {{[-r|--recursive]}} --delete rsync://{{host}}:{{caminho/para/origem}} {{caminho/para/destino}}`
+`rsync {{[-r|--recursive]}} --delete rsync://{{host}}/{{caminho/para/origem}} {{caminho/para/destino}}`
 
 - Transfere um arquivo por SSH usando uma porta diferente da padrão (22) e mostra o progresso global:
 
-`rsync {{[-e|--rsh]}} 'ssh -p {{porta}}' --info=progress2 {{host}}:{{caminho/para/origem}} {{caminho/para/destino}}`
+`rsync {{[-e|--rsh]}} 'ssh -p {{porta}}' --info progress2 {{host}}:{{caminho/para/origem}} {{caminho/para/destino}}`
