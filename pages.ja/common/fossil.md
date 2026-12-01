@@ -2,7 +2,7 @@
 
 > Wiki、バグトラッカー、Web インターフェースを内蔵した分散バージョン管理システム。
 > `commit` などの一部のサブコマンドには、独自の使用ドキュメントがあります。
-> 詳細情報: <https://fossil-scm.org/home/help>.
+> 詳細情報: <https://fossil-scm.org/home/help>。
 
 - 新しい空の Fossil リポジトリを初期化する:
 
