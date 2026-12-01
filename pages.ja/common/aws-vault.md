@@ -1,7 +1,7 @@
 # aws-vault
 
 > 開発環境で AWS 認証情報を安全に保存し、アクセスするための保管庫。
-> 詳細情報: <https://github.com/99designs/aws-vault>.
+> 詳細情報: <https://github.com/99designs/aws-vault>。
 
 - 安全なキーストアに認証情報を追加する:
 
