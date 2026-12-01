@@ -11,7 +11,7 @@
 
 - Set the keyboard to ASCII mode (XLATE):
 
-`kbd_mode -a`
+`kbd_mode {{[-a|--ascii]}}`
 
 - Set the keyboard to Unicode mode (UNICODE):
 
