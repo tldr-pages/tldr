@@ -31,6 +31,6 @@
 
 `wmctrl -r {{window_title}} -t {{workspace_number}}`
 
-- Close a window gracefully:
+- [c]lose a window gracefully:
 
 `wmctrl -c {{window_title}}`
