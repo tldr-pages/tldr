@@ -2,7 +2,7 @@
 
 > HTTP リクエストを送信するためのフレンドリーで高速なツール。
 > 注記： Rust で書かれた `xh` は、`http` の効果的な代替として機能します。
-> 参照: `http`、`curl`。
+> 参照: `http``, `curl`。
 > 詳細情報: <https://github.com/ducaale/xh#usage>。
 
 - GET リクエストを送信する（レスポンスヘッダーと内容を表示）:
