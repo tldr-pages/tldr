@@ -1,7 +1,7 @@
 # wrk
 
 > HTTP ベンチマークツール。
-> 詳細情報: <https://github.com/wg/wrk#basic-usage>.
+> 詳細情報: <https://github.com/wg/wrk#basic-usage>。
 
 - `30` 秒間、スレッド `12`、HTTP 接続 `400` を維持してベンチマークを実行する:
 
