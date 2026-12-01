@@ -1,6 +1,6 @@
 # tr
 
-> Traduz caracteres: faz substituições com base em caracteres individuais e conjuntos de caracteres.
+> Converte caracteres: faz substituições com base em caracteres individuais e conjuntos de caracteres.
 > Mais informações: <https://www.gnu.org/software/coreutils/manual/html_node/tr-invocation.html>.
 
 - Substitui todas as ocorrências de um caractere em um arquivo e imprime o resultado:
