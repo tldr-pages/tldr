@@ -2,7 +2,7 @@
 
 > Rust で書かれた、シンプルで高速な再帰的コンテンツ発見ツール。
 > Web サーバー上の隠しパスなどを総当たりで探すのに使う。
-> 詳細情報: <https://epi052.github.io/feroxbuster-docs/configuration/command-line>.
+> 詳細情報: <https://epi052.github.io/feroxbuster-docs/configuration/command-line>。
 
 - 拡張子と100スレッドとランダムなユーザーエージェントで、ワードリストに一致する特定のディレクトリとファイルを発見する:
 
