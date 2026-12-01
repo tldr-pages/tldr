@@ -29,8 +29,8 @@
 
 - Use a specific jar file as the sbt launcher:
 
-`sbt -sbt-jar {{path}}`
+`sbt -sbt-jar {{path/to/sbt-launch.jar}}`
 
-- List all sbt options:
+- Display help:
 
 `sbt -h`

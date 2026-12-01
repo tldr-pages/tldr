@@ -15,9 +15,9 @@
 
 `cp {{[-r|--recursive]}} {{path/to/source_directory}} {{path/to/target_directory}}`
 
-- Copy a directory recursively, in verbose mode (shows files as they are copied):
+- Copy a directory recursively, in verbose mode (shows files as they are copied) and preserve permission, timestamps, and symlinks:
 
-`cp {{[-vr|--verbose --recursive]}} {{path/to/source_directory}} {{path/to/target_directory}}`
+`cp {{[-vra|--verbose --recursive --archive]}} {{path/to/source_directory}} {{path/to/target_directory}}`
 
 - Copy multiple files at once to a directory:
 
@@ -31,6 +31,6 @@
 
 `cp {{[-L|--dereference]}} {{link}} {{path/to/target_directory}}`
 
-- Use the full path of source files, creating any missing intermediate directories when copying:
+- Use the path to the source files given from the command line, creating any missing intermediate directories when copying:
 
-`cp --parents {{source/path/to/file}} {{path/to/target_file}}`
+`cp --parents {{source/path/to/file}} {{path/to/target_directory}}`

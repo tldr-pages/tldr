@@ -1,6 +1,6 @@
 # kahlan
 
-> A unit and Behaviour Driven Development test framework for PHP.
+> A unit and behavior-driven development test framework for PHP.
 > More information: <https://kahlan.github.io/docs/cli-options.html>.
 
 - Run all specifications in the "spec" directory:
@@ -17,4 +17,4 @@
 
 - Run specifications with code coverage (detail can be between 0 and 4):
 
-`kahlan --coverage={{detail_level}}`
+`kahlan --coverage={{0..4}}`

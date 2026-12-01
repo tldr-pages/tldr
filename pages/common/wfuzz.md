@@ -3,7 +3,7 @@
 > A web application bruteforcer.
 > More information: <https://wfuzz.readthedocs.io/en/latest/user/basicusage.html>.
 
-- Directory and file bruteforce using the specified [w]ordlist and also [p]roxying the traffic:
+- Brute force directories and files using the specified [w]ordlist and also [p]roxy the traffic:
 
 `wfuzz -w {{path/to/file}} -p {{127.0.0.1:8080:HTTP}} {{http://example.com/FUZZ}}`
 
@@ -17,7 +17,7 @@
 
 - Use a custom [H]eader to fuzz subdomains while [h]iding specific response [c]odes and word counts. Increase the [t]hreads to 100 and include the target ip/domain:
 
-`wfuzz -w {{path/to/file}} -H "{{Host: FUZZ.example.com}}" --hc {{301}} --hw {{222}} -t {{100}} {{example.com}}`
+`wfuzz -w {{path/to/file}} -H "{{Host: FUZZ.example.com}}" --hc {{301}} --hw {{222}} -t 100 {{example.com}}`
 
 - Brute force Basic Authentication using a list of usernames and passwords from files for each FUZ[z] keyword, [h]iding response [c]odes of unsuccessful attempts:
 

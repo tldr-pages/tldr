@@ -14,15 +14,15 @@
 
 - [C]ria um arquivo g[z]ip a partir de um diretório usando caminhos relativos:
 
-`tar czf {{caminho/para/alvo.tar.gz}} {{[-C|--directory]}} {{caminho/para/diretório}} .`
+`tar czf {{caminho/para/alvo.tar.gz}} {{[-C|--directory]}} {{caminho/para/diretorio}} .`
 
 - E[x]trai arquivos de um arquivo (compactado):
 
-`tar xvf {{origem.tar[.gz|.bz2|.xz]}}`
+`tar xvf {{origem.tar.ext}}`
 
 - E[x]trai um arquivo (compactado) para um diretório alvo:
 
-`tar xf {{caminho/para/origem.tar[.gz|.bz2|.xz]}} {{[-C|--directory]}} {{caminho/para/diretório}}`
+`tar xf {{caminho/para/origem.tar.ext}} {{[-C|--directory]}} {{caminho/para/diretorio}}`
 
 - [C]ria um arquivo compactado e o escreve para um arquivo, usando a extensão de arquivo para determinar automaticamente a compressão do programa:
 

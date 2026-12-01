@@ -13,12 +13,12 @@
 
 - Do a case-insensitive search for lines that begin with `file_name` and return the first 3 matches:
 
-`pdfgrep {{[-m|--max-count]}} {{3}} {{[-i|--ignore-case]}} '{{^file_name}}' {{file.pdf}}`
+`pdfgrep {{[-m|--max-count]}} 3 {{[-i|--ignore-case]}} '^file_name' {{file.pdf}}`
 
 - Find pattern in files with a `.pdf` extension in the current directory recursively:
 
 `pdfgrep {{[-r|--recursive]}} {{pattern}}`
 
-- Find pattern on files that match a specific glob in the current directory recursively:
+- Find pattern on files that match a specific `glob` in the current directory recursively:
 
 `pdfgrep {{[-r|--recursive]}} --include '{{*book.pdf}}' {{pattern}}`

@@ -9,9 +9,9 @@
 
 `awk '{print $5}' {{path/to/file}}`
 
-- Print the second column of the lines containing "foo" in a space-separated file:
+- Print the second column of the lines containing "string1" in a space-separated file:
 
-`awk '/{{foo}}/ {print $2}' {{path/to/file}}`
+`awk '/{{string1}}/ {print $2}' {{path/to/file}}`
 
 - Print the last column of each line in a file, using a comma (instead of space) as a field separator:
 
@@ -27,7 +27,7 @@
 
 - Print different values based on conditions:
 
-`awk '{if ($1 == "foo") print "Exact match foo"; else if ($1 ~ "bar") print "Partial match bar"; else print "Baz"}' {{path/to/file}}`
+`awk '{if ($1 == "string1") print "Exact match string1"; else if ($1 ~ "string2") print "Partial match string2"; else print "string3"}' {{path/to/file}}`
 
 - Print all the lines which the 10th column value is between a min and a max:
 
@@ -35,4 +35,4 @@
 
 - Print table of users with UID >=1000 with header and formatted output, using colon as separator (`%-20s` mean: 20 left-align string characters, `%6s` means: 6 right-align string characters):
 
-`awk 'BEGIN {FS=":";printf "%-20s %6s %25s\n", "Name", "UID", "Shell"} $4 >= 1000 {printf "%-20s %6d %25s\n", $1, $4, $7}' /etc/passwd`
+`awk 'BEGIN {FS=":";printf "%-20s %6s %25s\n", "Name", "UID", "Shell"} $3 >= 1000 {printf "%-20s %6d %25s\n", $1, $3, $7}' /etc/passwd`

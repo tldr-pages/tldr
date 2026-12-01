@@ -3,11 +3,11 @@
 > De Friendly Interactive SHell, een commandoregel-interpreteerder die is ontworpen voor gebruiksvriendelijkheid.
 > Meer informatie: <https://fishshell.com/docs/current/cmds/fish.html>.
 
-- Start een interactieve shell sessie:
+- Start een interactieve shellsessie:
 
 `fish`
 
-- Start een interactieve shell sessie zonder opstartconfiguraties te laden:
+- Start een interactieve shellsessie zonder opstartconfiguraties te laden:
 
 `fish {{[-N|--no-config]}}`
 
@@ -21,13 +21,13 @@
 
 - Controleer een specifiek script op syntax fouten:
 
-`fish {{[-N|--no-execute]}} {{pad/naar/script.fish}}`
+`fish {{[-n|--no-execute]}} {{pad/naar/script.fish}}`
 
 - Voer specifieke commando's uit van `stdin`:
 
 `{{echo "echo 'fish is executed'"}} | fish`
 
-- Start een interactieve shell sessie in privémodus, waarbij de shell geen toegang heeft tot oude geschiedenis of nieuwe geschiedenis opslaat:
+- Start een interactieve shellsessie in privémodus, waarbij de shell geen toegang heeft tot oude geschiedenis of nieuwe geschiedenis opslaat:
 
 `fish {{[-P|--private]}}`
 

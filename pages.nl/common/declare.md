@@ -1,6 +1,7 @@
 # declare
 
 > Declareer variabelen en geef ze attributen.
+> Zie ook: `alias`.
 > Meer informatie: <https://www.gnu.org/software/bash/manual/bash.html#index-declare>.
 
 - Declareer een string variabele met de gespecificeerde waarde:
@@ -19,7 +20,7 @@
 
 `declare -A {{variabele}}=({{[sleutel_a]=item_a [sleutel_b]=item_b [sleutel_c]=item_c}})`
 
-- Declareer a readonly string variabele met de gespecificeerde waarde:
+- Declareer een alleen-lezen string variabele met de gespecificeerde waarde:
 
 `declare -r {{variabele}}="{{waarde}}"`
 

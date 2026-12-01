@@ -14,7 +14,7 @@ https://cla-assistant.io/tldr-pages/tldr
 - [ ] The page(s) follow the [content guidelines](/tldr-pages/tldr/blob/main/CONTRIBUTING.md#guidelines).
 - [ ] The page(s) follow the [style guide](/tldr-pages/tldr/blob/main/contributing-guides/style-guide.md).
 - [ ] The PR contains at most 5 new pages.
-- [ ] The PR is authored by me, or has been human-reviewed if it was created with AI or machine translation software.
+- [ ] The PR is authored by me, or has been human-reviewed if it was created with AI or machine translation software (see [AI-Assisted Development Policy](/tldr-pages/tldr/blob/main/contributing-guides/AI-policy.md)).
 - [ ] The PR title conforms to the recommended [templates](/tldr-pages/tldr/blob/main/CONTRIBUTING.md#commit-message-and-pr-title).
 - **Version of the command being documented (if known):**
 - Reference issue: #
@@ -22,4 +22,4 @@ https://cla-assistant.io/tldr-pages/tldr
 <!-- Only use "Closes:" if this PR fixes the entire issue. -->
 
 ### Additional details:
-<!-- If you have additional information that you need to give, write it under here. -->
+<!-- Only write here if have information that you *need* to give. Otherwise you will be suspected of being a bot. -->

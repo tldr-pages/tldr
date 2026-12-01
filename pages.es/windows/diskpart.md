@@ -3,30 +3,30 @@
 > Administrador de discos, volúmenes y particiones.
 > Más información: <https://learn.microsoft.com/windows-server/administration/windows-commands/diskpart>.
 
-- Ejecutar diskpart por sí mismo en un símbolo del sistema administrativo para ingresar a su línea de comandos:
+- Ejecuta diskpart por sí mismo en un símbolo del sistema administrativo para ingresar a su línea de comandos:
 
 `diskpart`
 
-- Listar todos los discos:
+- [Interactivo] Lista todos los discos:
 
 `list disk`
 
-- Seleccionar un volumen:
+- [Interactivo] Selecciona un volumen:
 
 `select volume {{volúmen}}`
 
-- Asignar una letra de unidad al volumen seleccionado:
+- [Interactivo] Asigna una letra de unidad al volumen seleccionado:
 
 `assign letter {{letra}}`
 
-- Crear una nueva partición:
+- [Interactivo] Crea una nueva partición:
 
 `create partition primary`
 
-- Activar el volumen seleccionado:
+- [Interactivo] Activa el volumen seleccionado:
 
 `active`
 
-- Salir de diskpart:
+- [Interactivo] Sale de diskpart:
 
 `exit`

@@ -5,12 +5,12 @@
 
 - Esegui e genera una chiave privata e un certificato:
 
-`agate --content {{percorso/del/contenuto}}/ --addr {{[::]:1965}} --addr {{0.0.0.0:1965}} --hostname {{esempio.it}} --lang {{it-IT}}`
+`agate --content {{percorso/del/contenuto}}/ --addr {{[::]:1965}} --addr {{0.0.0.0:1965}} --hostname {{example.com}} --lang {{it-IT}}`
 
 - Avvia server:
 
-`agate {{percorso/del/file}}`
+`agate {{percorso/della/directory}}`
 
-- Mostra informazioni di aiuto:
+- Mostra l'aiuto:
 
 `agate {{[-h|--help]}}`

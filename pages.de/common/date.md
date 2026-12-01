@@ -9,7 +9,7 @@
 
 - Zeige das aktuelle Datum in koordinierter Weltzeit (UTC) im ISO 8601-Format an:
 
-`date {{[-u|--utc]}} +%Y-%m-%dT%H:%M:%S%Z`
+`date {{[-u|--utc]}} +%Y-%m-%dT%H:%M:%SZ`
 
 - Zeige das aktuelle Datum in Unixzeit (vergangene Sekunden seit der Unix-Epoche) an:
 
@@ -23,7 +23,7 @@
 
 `date {{[-d|--date]}} "{{2018-09-01 00:00}}" +%s {{[-u|--utc]}}`
 
-- Zeige das aktuelle Datum im RFC-3339 Format (`YYYY-MM-DD hh:mm:ss TZ`) an:
+- Zeige das aktuelle Datum im RFC-3339 Format (`YYYY-MM-DD hh:mm:ss+TZ`) an:
 
 `date --rfc-3339 s`
 

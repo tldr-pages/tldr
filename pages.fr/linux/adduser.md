@@ -9,11 +9,11 @@
 
 - Crée un nouvel utilisateur sans répertoire personnel :
 
-`adduser --no-create-home {{nom_dutilisateur}}`
+`adduser --no-create-home {{nom_d_utilisateur}}`
 
-- Crée un nouvel utilisateur avec un répertoire personnel correspondant au dossier spécifié :
+- Crée un nouvel utilisateur avec un répertoire personnel correspondant au répertoire spécifié :
 
-`adduser --home {{chemin/vers/dossier}} {{nom_d_utilisateur}}`
+`adduser --home {{chemin/vers/répertoire}} {{nom_d_utilisateur}}`
 
 - Crée un nouvel utilisateur avec l'interpréteur de commandes spécifié comme interpréteur de commandes de connexion :
 

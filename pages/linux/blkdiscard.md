@@ -1,6 +1,7 @@
 # blkdiscard
 
-> Discards device sectors on storage devices. Useful for SSDs.
+> Discard device sectors on storage devices.
+> Useful for SSDs.
 > More information: <https://manned.org/blkdiscard>.
 
 - Discard all sectors on a device, removing all data:
@@ -13,4 +14,4 @@
 
 - Discard the first 100 MB of a device:
 
-`blkdiscard {{[-l|--length]}} {{100MB}} {{/dev/device}}`
+`blkdiscard {{[-l|--length]}} 100MB {{/dev/device}}`

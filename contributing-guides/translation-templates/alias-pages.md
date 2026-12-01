@@ -20,6 +20,7 @@ The templates can be changed when necessary.
 [fa](#fa) •
 [fi](#fi) •
 [fr](#fr) •
+[he](#he) •
 [hi](#hi) •
 [id](#id) •
 [it](#it) •
@@ -39,11 +40,13 @@ The templates can be changed when necessary.
 [si](#si) •
 [sr](#sr) •
 [sv](#sv) •
+[sw](#sw) •
 [ta](#ta) •
 [th](#th) •
 [tr](#tr) •
 [uk](#uk) •
 [uz](#uz) •
+[vi](#vi) •
 [zh](#zh) •
 [zh_TW](#zh_tw)
 
@@ -70,7 +73,7 @@ The templates can be changed when necessary.
 
 > هذا الأمر هو اسم مستعار لـ `example`.
 
-- إعرض التوثيقات للأمر الأصلي:
+- اعرض التوثيقات للأمر الأصلي:
 
 `tldr example`
 ```
@@ -245,6 +248,20 @@ The templates can be changed when necessary.
 
 ---
 
+### he
+
+```markdown
+# example
+
+> פקודה זו היא שם חלופי לפקודה `example`.
+
+- הצגת התיעוד של הפקודה המקורית:
+
+`tldr example`
+```
+
+---
+
 ### hi
 
 ```markdown
@@ -252,7 +269,7 @@ The templates can be changed when necessary.
 
 > यह आदेश `example` का उपनाम है।
 
-- मूल आदेश के लिए दस्तावेज़ देखें:
+- मूल आदेश के लिए प्रलेखन देखें:
 
 `tldr example`
 ```
@@ -280,7 +297,7 @@ The templates can be changed when necessary.
 
 > Questo comando è un alias per `example`.
 
-- Consulta la documentazione del comando originale:
+- Visualizza la documentazione del comando originale:
 
 `tldr example`
 ```
@@ -308,7 +325,7 @@ The templates can be changed when necessary.
 
 > 이 명령은 `example`의 별칭입니다.
 
-- 자세한 내용은 원본 명령을 참고하세요:
+- 원래 명령의 문서 보기:
 
 `tldr example`
 ```
@@ -334,7 +351,7 @@ The templates can be changed when necessary.
 ```markdown
 # example
 
-> ഈ കമാൻഡ് `example` എന്നത്തിന്റെ അപരനാമമാണ്.
+> ഈ കമാൻഡ് `example` എന്നതിന്റെ അപരനാമമാണ്.
 
 - യഥാർത്ഥ കമാൻഡിനായി ഡോക്യുമെന്റേഷൻ കാണുക:
 
@@ -511,6 +528,20 @@ The templates can be changed when necessary.
 
 ---
 
+### sw
+
+```markdown
+# example
+
+> Amri hii ni lakabu ya `example`.
+
+- Tazama nyaraka za amri asili:
+
+`tldr example`
+```
+
+---
+
 ### ta
 
 ```markdown
@@ -575,6 +606,20 @@ The templates can be changed when necessary.
 > Ushbu buyruq taxallus `example`.
 
 - Asl buyruq uchun hujjatlarni ko'rish:
+
+`tldr example`
+```
+
+---
+
+### vi
+
+```markdown
+# example
+
+> Lệnh này là bí danh của `example`.
+
+- Xem tài liệu của lệnh gốc:
 
 `tldr example`
 ```

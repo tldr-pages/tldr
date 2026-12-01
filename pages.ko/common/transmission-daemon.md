@@ -14,8 +14,8 @@
 
 - JSON 형식으로 데몬 설정 덤프:
 
-`transmission-daemon {{[-d|--dump-settings]}} > {{경로/대상/파일.json}}`
+`transmission-daemon {{[-d|--dump-settings]}} >{{경로/대상/파일.json}}`
 
 - 웹 인터페이스에 대한 특정 설정으로 시작:
 
-`transmission-daemon {{[-t|--auth]}} {{[-u|--username]}} {{사용자명}} {{[-v|--password]}} {{비밀번호}} {{[-p|--port]}} {{9091}} {{[-a|--allowed]}} {{127.0.0.1}}`
+`transmission-daemon {{[-t|--auth]}} {{[-u|--username]}} {{사용자_이름}} {{[-v|--password]}} {{비밀번호}} {{[-p|--port]}} {{9091}} {{[-a|--allowed]}} {{127.0.0.1}}`

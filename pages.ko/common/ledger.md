@@ -9,11 +9,11 @@
 
 - 금액순으로 정렬된 지출 내역의 모든 게시물 나열:
 
-`ledger register {{지출}} --sorted {{금액}}`
+`ledger register {{지출}} {{[-S|--sort]}} {{금액}}`
 
 - 음료 및 음식 이외의 총 지출 출력:
 
-`ledger balance {{지출}} and not ({{음료}} or {{음식}})`
+`ledger balance {{지출}} and not \({{음료}} or {{음식}}\)`
 
 - 예산 보고서 출력:
 

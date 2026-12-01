@@ -1,7 +1,7 @@
 # hyprctl
 
 > Steuere Teile des Hyprland Wayland-Compositors.
-> Weitere Informationen: <https://wiki.hypr.land/Configuring/Using-hyprctl/>.
+> Weitere Informationen: <https://wiki.hypr.land/Configuring/Advanced-and-Cool/Using-hyprctl/>.
 
 - Lade die Hyprland-Konfiguration neu:
 
@@ -25,8 +25,8 @@
 
 - Setzte ein Konfigurations-Schlüsselwort dynamisch:
 
-`hyprctl keyword {{keyword}} {{value}}`
+`hyprctl keyword {{keyword}} {{wert}}`
 
-- Zeige die Version:
+- Zeige Version an:
 
 `hyprctl version`

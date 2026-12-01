@@ -2,6 +2,7 @@
 
 > Utilitaire de gestion des paquets Debian et Ubuntu.
 > Recherche des paquets en utilisant `apt-cache`.
+> Il est recommandé d’utiliser `apt` pour une utilisation interactive dans les versions 16.04 et ultérieures d’Ubuntu.
 > Plus d'informations : <https://manned.org/apt-get.8>.
 
 - Mise à jour de la liste des paquets et des versions disponibles (il est recommandé de l'exécuter avant les autres commandes `apt-get`) :
@@ -10,15 +11,15 @@
 
 - Installation d'un paquet, ou mise à jour avec la dernière version disponible :
 
-`sudo apt-get install {{package}}`
+`sudo apt-get install {{paquet}}`
 
 - Suppression d'un paquet :
 
-`sudo apt-get remove {{package}}`
+`sudo apt-get remove {{paquet}}`
 
 - Suppression d'un paquet et de ses fichiers de configuration :
 
-`sudo apt-get purge {{package}}`
+`sudo apt-get purge {{paquet}}`
 
 - Mise à jour de tous les paquets installés vers les dernières versions disponibles :
 

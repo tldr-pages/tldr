@@ -5,12 +5,12 @@
 
 - Capture a photo with different encoding:
 
-`rpicam-still {{[-e|--encoding]}} {{bmp|png|rgb|yuv420}} {{[-o|--output]}} {{path/to/file.[bmp|png|rgb|yuv420]}}`
+`rpicam-still {{[-e|--encoding]}} {{bmp|png|rgb|yuv420}} {{[-o|--output]}} {{path/to/file.ext}}`
 
 - Capture a raw image:
 
 `rpicam-still {{[-r|--raw]}} {{[-o|--output]}} {{path/to/file.jpg}}`
 
-- Capture a 100 second exposure image:
+- Capture a 100 millisecond exposure image:
 
 `rpicam-still {{[-o|--output]}} {{path/to/file.jpg}} --shutter 100000`

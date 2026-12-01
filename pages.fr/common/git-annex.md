@@ -1,6 +1,6 @@
 # git annex
 
-> Gérez les fichiers avec Git, sans archiver leur contenu.
+> Gère les fichiers avec Git, sans archiver leur contenu.
 > Lorsqu'un fichier est annexé, son contenu est déplacé dans un stockage clé-valeur et un lien symbolique est créé qui pointe vers le contenu.
 > Plus d'informations : <https://git-annex.branchable.com/git-annex/>.
 
@@ -10,11 +10,11 @@
 
 - Ajoute un fichier :
 
-`git annex add {{chemin/vers/fichier_ou_repertoire}}`
+`git annex add {{chemin/vers/fichier_ou_répertoire}}`
 
-- Affiche le statut courant d'un fichier ou répertoire :
+- Affiche le statut actuel d'un fichier ou répertoire :
 
-`git annex status {{chemin/vers/fichier_ou_repertoire}}`
+`git annex status {{chemin/vers/fichier_ou_répertoire}}`
 
 - Synchronise un dépôt local avec un distant :
 
@@ -22,7 +22,7 @@
 
 - Récupère un fichier ou un répertoire :
 
-`git annex get {{chemin/vers/fichier_ou_repertoire}}`
+`git annex get {{chemin/vers/fichier_ou_répertoire}}`
 
 - Affiche l'aide :
 

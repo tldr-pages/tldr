@@ -1,6 +1,6 @@
 # pr
 
-> Pagineer of kolomeer bestanden voor afdrukken.
+> Pagineer of kolommeer bestanden voor afdrukken.
 > Meer informatie: <https://www.gnu.org/software/coreutils/manual/html_node/pr-invocation.html>.
 
 - Toon meerdere bestanden met een standaardkop- en voettekst:
@@ -25,4 +25,4 @@
 
 - Toon met een offset voor elke regel en een afkappende aangepaste paginabreedte:
 
-`pr {{[-o|--indent]}} {{offset}} {{[-W|--page_width]}} {{breedte}} {{pad/naar/bestand1 pad/naar/bestand2 ...}}`
+`pr {{[-o|--indent]}} {{offset}} {{[-W|--page-width]}} {{breedte}} {{pad/naar/bestand1 pad/naar/bestand2 ...}}`

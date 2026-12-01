@@ -10,7 +10,7 @@
 
 - 현재 디렉터리에서 최신 TOML 구성 파일 (`frps.ini` 대신 `frps.toml`)을 사용하여 서비스를 시작:
 
-`frpc {{[-c|--config]}} ./frps.toml`
+`frpc {{[-c|--config]}} {{경로/대상/frpc.toml}}`
 
 - 특정 구성 파일을 사용하여, 서비스를 시작:
 
@@ -24,6 +24,6 @@
 
 `frpc completion {{bash|fish|powershell|zsh}}`
 
-- 버전 정보 표시:
+- 버전 표시:
 
 `frpc {{[-v|--version]}}`

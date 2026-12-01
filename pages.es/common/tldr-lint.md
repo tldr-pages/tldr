@@ -10,11 +10,11 @@
 
 - Ignora códigos de error específicos de `tldr-lint` durante la verificación:
 
-`tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}}`
+`tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}} {{ruta/a/página_o_directorio}}`
 
 - Formatea una página específica a `stdout`:
 
-`tldr-lint {{[-f|--format]}} {{path/to/page.md}}`
+`tldr-lint {{[-f|--format]}} {{ruta/a/página.md}}`
 
 - Formatea una página en el mismo lugar:
 

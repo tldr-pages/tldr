@@ -4,7 +4,7 @@
 > Voir aussi : `git am`.
 > Plus d'informations : <https://git-scm.com/docs/git-apply>.
 
-- Afficher les messages à propos des fichiers corrigés :
+- Affiche les messages à propos des fichiers corrigés :
 
 `git apply {{[-v|--verbose]}} {{chemin/vers/fichier}}`
 
@@ -26,4 +26,4 @@
 
 - Stocke le résultat du correctif dans l'index sans modifier la branche courante :
 
-`git apply --cache {{chemin/vers/fichier}}`
+`git apply --cached {{chemin/vers/fichier}}`
