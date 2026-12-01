@@ -2,7 +2,7 @@
 
 > シンプルなプレーンテキスト形式で定義された HTTP リクエストを実行し、テストする。
 > `curl` を基盤にしている。
-> 詳細情報: <https://hurl.dev/docs/manual.html>.
+> 詳細情報: <https://hurl.dev/docs/manual.html>。
 
 - ファイルから HTTP リクエストを実行する:
 
