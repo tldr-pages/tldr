@@ -1,7 +1,7 @@
 # gobuster
 
 > Web サーバー上の隠しパスなどを総当たりで探す。
-> 詳細情報: <https://github.com/OJ/gobuster#modes>.
+> 詳細情報: <https://github.com/OJ/gobuster#modes>。
 
 - ワードリストに一致するディレクトリとファイルを発見する:
 
