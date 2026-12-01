@@ -1,7 +1,7 @@
 # drill
 
 > さまざまな DNS クエリを実行する。
-> 詳細情報: <https://manned.org/drill>.
+> 詳細情報: <https://manned.org/drill>。
 
 - ホスト名に関連付けられた IP を調べる（A レコード）:
 
