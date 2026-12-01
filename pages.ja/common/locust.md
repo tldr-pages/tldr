@@ -1,7 +1,7 @@
 # locust
 
 > システムが処理できる同時ユーザー数を測定する負荷テストツール。
-> 詳細情報: <https://docs.locust.io/en/stable/configuration.html#configuration>.
+> 詳細情報: <https://docs.locust.io/en/stable/configuration.html#configuration>。
 
 - `locustfile.py` を使い、Web インターフェースで "example.com" を負荷テストする:
 
