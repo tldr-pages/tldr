@@ -1,6 +1,6 @@
 # mount
 
-> Fornisce accesso a un intero filesystem in una directory specifica.
+> Accedi a un intero filesystem in una directory.
 > Vedi anche: `udisksctl`.
 > Maggiori informazioni: <https://manned.org/mount.8>.
 
@@ -10,19 +10,27 @@
 
 - Monta un dispositivo in una directory:
 
-`mount {{[-t|--types]}} {{tipo_di_filesystem}} {{percorso/del/dispositivo}} {{percorso/della/directory_desiderata}}`
+`mount {{percorso/del/file_dispositivo}} {{percorso/della/directory_di_destinazione}}`
 
-- Monta un CD-ROM (con il filetypo ISO9660) a `/cdrom` (sola lettura):
+- Crea una specifica directory se non esiste e monta un dispositivo in essa:
 
-`mount {{[-t|--types]}} {{iso9660}} {{[-o|--options]}} ro {{/dev/cdrom}} {{/cdrom}}`
+`mount {{[-m|--mkdir]}} {{percorso/del/file_dispositivo}} {{percorso/della/directory_di_destinazione}}`
+
+- Monta un dispositivo in una directory per uno specifico utente:
+
+`mount {{[-o|--options]}} uid={{id_utente}},gid={{id_gruppo}} {{percorso/del/file_dispositivo}} {{percorso/della/directory_di_destinazione}}`
+
+- Monta un CD-ROM (con file system ISO9660) in `/cdrom` (sola lettura):
+
+`mount {{[-t|--types]}} iso9660 {{[-o|--options]}} ro {{/dev/cdrom}} /cdrom`
 
 - Monta tutti i filesystem definiti in `/etc/fstab`:
 
 `mount {{[-a|--all]}}`
 
-- Monta un filesystem specifico descritto in `/etc/fstab` (ad esempio `/dev/sda1 /my_drive ext2 defaults 0 2`):
+- Monta uno specifico filesystem descritto in `/etc/fstab` (ad esempio `/dev/sda1 /percorso/del/punto_di_mount ext2 defaults 0 2`):
 
-`mount {{/my_drive}}`
+`mount {{percorso/del/punto_di_mount}}`
 
 - Monta una directory in un'altra directory:
 
