@@ -1,7 +1,7 @@
 # siege
 
 > HTTP 負荷テストおよびベンチマークツール。
-> 詳細情報: <https://www.joedog.org/siege/manual/>.
+> 詳細情報: <https://www.joedog.org/siege/manual/>。
 
 - デフォルト設定で URL をテストする:
 
