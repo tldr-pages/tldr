@@ -1,7 +1,7 @@
 # nuclei
 
 > シンプルな YAML ベースの DSL を使う、高速でカスタマイズ可能な脆弱性スキャナー。
-> 詳細情報: <https://docs.projectdiscovery.io/opensource/nuclei/running>.
+> 詳細情報: <https://docs.projectdiscovery.io/opensource/nuclei/running>。
 
 - `nuclei` テンプレートを最新のリリース版に更新する（macOS/Linux では `~/nuclei-templates`、Windows では `%USERPROFILE%\nuclei-templates` にダウンロードされる）:
 
