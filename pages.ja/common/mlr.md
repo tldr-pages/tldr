@@ -1,7 +1,7 @@
 # mlr
 
 > Miller は、CSV、TSV、表形式 JSON のような名前インデックス付きデータに対する `awk`、`sed`、`cut`、`join`、`sort` のようなものです。
-> 詳細情報: <https://miller.readthedocs.io/en/latest/manpage/>.
+> 詳細情報: <https://miller.readthedocs.io/en/latest/manpage/>。
 
 - CSV ファイルを表形式で整形表示する:
 
