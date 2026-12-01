@@ -2,7 +2,7 @@
 
 > バージョン管理システム Jujutsu。
 > `log`、`describe`、`new`、`git` などの一部のサブコマンドには、独自の使用ドキュメントがあります。
-> 詳細情報: <https://docs.jj-vcs.dev/latest/cli-reference/>.
+> 詳細情報: <https://docs.jj-vcs.dev/latest/cli-reference/>。
 
 - 指定したリビジョンセット（例：`B::D`、`A..D`、`B|C|D` など）のリビジョンの説明を更新する:
 
