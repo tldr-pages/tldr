@@ -2,7 +2,7 @@
 
 > Web サイトの有効なサブドメインを発見する。
 > バグバウンティに役立ち、ペネトレーションテストでも安全に使えるパッシブなフレームワークとして設計されている。
-> 詳細情報: <https://docs.projectdiscovery.io/opensource/subfinder/usage>.
+> 詳細情報: <https://docs.projectdiscovery.io/opensource/subfinder/usage>。
 
 - 特定のドメインのサブドメインを見つける:
 
