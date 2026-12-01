@@ -9,7 +9,7 @@
 
 - 2열 , 4열의 모든 정보 출력:
 
-`csvstat -c {{2,4}} {{데이터.csv}}`
+`csvstat {{[-c|--columns]}} 2,4 {{데이터.csv}}`
 
 - 모든 열의 합계 출력:
 
@@ -17,8 +17,8 @@
 
 - 3열에 대한 최대값 길이 출력:
 
-`csvstat -c {{3}} --len {{데이터.csv}}`
+`csvstat {{[-c|--columns]}} 3 --len {{데이터.csv}}`
 
-- "이름" 열에 고유 값의 수 출력:
+- "name" 열에 고유 값의 수 출력:
 
-`csvstat -c {{이름}} --unique {{데이터.csv}}`
+`csvstat {{[-c|--columns]}} name --unique {{데이터.csv}}`

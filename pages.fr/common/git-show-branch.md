@@ -33,4 +33,4 @@
 
 - Continue l'affichage d'un certain nombre de validations au-delà de l'ancêtre commun :
 
-`git show-branch --more {{5}} {{nom_branche1|ref1|validation1 nom_branche2|ref2|validation2 ...}}`
+`git show-branch --more={{5}} {{nom_branche1|ref1|validation1 nom_branche2|ref2|validation2 ...}}`
