@@ -2,7 +2,7 @@
 
 > Typst ファイルを PDF にコンパイルする。
 > 注記：出力先の指定は任意です。
-> 詳細情報: <https://manned.org/typst>.
+> 詳細情報: <https://manned.org/typst>。
 
 - テンプレート（例：`@preview/charged-ieee`）を使って、指定したディレクトリに新しい Typst プロジェクトを初期化する:
 
