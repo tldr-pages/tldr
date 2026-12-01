@@ -1,7 +1,7 @@
 # minikube
 
 > Kubernetes をローカルで実行する。
-> 詳細情報: <https://minikube.sigs.k8s.io/docs/>.
+> 詳細情報: <https://minikube.sigs.k8s.io/docs/>。
 
 - クラスターを起動する:
 
