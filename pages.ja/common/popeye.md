@@ -1,7 +1,7 @@
 # popeye
 
 > Kubernetes デプロイメントマニフェストの潜在的な問題を報告する。
-> 詳細情報: <https://github.com/derailed/popeye>.
+> 詳細情報: <https://github.com/derailed/popeye>。
 
 - 現在の Kubernetes クラスターをスキャンする:
 
