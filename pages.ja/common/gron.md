@@ -1,7 +1,7 @@
 # gron
 
 > `JSON` を個別の代入文に変換し、管理しやすくする。
-> 詳細情報: <https://manned.org/gron>.
+> 詳細情報: <https://manned.org/gron>。
 
 - `JSON` ファイルを個別の代入文に処理する:
 
