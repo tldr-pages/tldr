@@ -9,7 +9,7 @@
 
 - Exporta o banco de dados para um arquivo de script SQL, usando um usuário específico:
 
-`pg_dump {{[-U|--username]}} {{usuário}} {{nome_do_banco_de_dados}} >{{arquivo_de_saida.sql}}`
+`pg_dump {{[-U|--username]}} {{usuario}} {{nome_do_banco_de_dados}} >{{arquivo_de_saida.sql}}`
 
 - Exporta o banco de dados para um arquivo de script SQL, usando um host e uma porta específicos:
 
