@@ -1,7 +1,7 @@
 # ncspot
 
 > クロスプラットフォームの TUI Spotify クライアント。
-> 詳細情報: <https://github.com/hrkfdn/ncspot/blob/main/doc/users.md>.
+> 詳細情報: <https://github.com/hrkfdn/ncspot/blob/main/doc/users.md>。
 
 - `ncspot` を起動する:
 
