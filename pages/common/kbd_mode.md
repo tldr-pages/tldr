@@ -15,7 +15,7 @@
 
 - Set the keyboard to Unicode mode (UNICODE):
 
-`kbd_mode -u`
+`kbd_mode {{[-u|--unicode]}}`
 
 - Set the keyboard to keycode mode (MEDIUMRAW):
 
