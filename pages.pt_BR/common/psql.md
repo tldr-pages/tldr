@@ -9,11 +9,11 @@
 
 - Conecta ao banco de dados em um host e porta específicos, com um usuário específico, sem pedir senha:
 
-`psql {{[-h|--host]}} {{host}} {{[-p|--port]}} {{porta}} {{[-U|--username]}} {{usuário}} {{nome_do_banco_de_dados}}`
+`psql {{[-h|--host]}} {{host}} {{[-p|--port]}} {{porta}} {{[-U|--username]}} {{usuario}} {{nome_do_banco_de_dados}}`
 
 - Conecta ao banco de dados, pedindo a senha do usuário:
 
-`psql {{[-h|--host]}} {{host}} {{[-p|--port]}} {{porta}} {{[-U|--username]}} {{usuário}} {{[-W|--password]}} {{nome_do_banco_de_dados}}`
+`psql {{[-h|--host]}} {{host}} {{[-p|--port]}} {{porta}} {{[-U|--username]}} {{usuario}} {{[-W|--password]}} {{nome_do_banco_de_dados}}`
 
 - Executa uma única consulta SQL ou comando do PostgreSQL no banco de dados (útil em scripts de shell):
 
