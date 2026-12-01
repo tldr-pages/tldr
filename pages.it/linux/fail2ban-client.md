@@ -1,16 +1,20 @@
 # fail2ban-client
 
-> Configurare e controllare il server fail2ban.
+> Configura e controlla il server fail2ban.
 > Maggiori informazioni: <https://manned.org/fail2ban-client>.
 
-- Ottiene lo stato corrente del servizio jail:
+- Mostra lo stato generale del server fail2ban ed elenca le jail attive:
+
+`fail2ban-client status`
+
+- Mostra lo stato di una specifica jail:
 
 `fail2ban-client status {{jail}}`
 
-- Rimuove l'IP specificato dalla lista ban del servizio jail:
+- Rimuovi uno specifico IP dalla lista dei ban di una jail:
 
-`fail2ban-client set {{jail}} unbanip {{ip_address}}`
+`fail2ban-client set {{jail}} unbanip {{indirizzo_ip}}`
 
-- Verifica che il server fail2ban sia attivo:
+- Verifica che il server fail2ban sia in esecuzione:
 
 `fail2ban-client ping`
