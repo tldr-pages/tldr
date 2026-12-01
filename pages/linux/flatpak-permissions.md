@@ -14,4 +14,4 @@
 
 - List permission entries for a specific ID in a table:
 
-`flatpak permissions {{notifications|screenshot|background|...}} {{notification}}`
+`flatpak permissions {{notifications|screenshot|background|...}} {{id}}`
