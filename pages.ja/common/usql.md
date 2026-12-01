@@ -1,7 +1,7 @@
 # usql
 
 > SQL データベース用の汎用 CLI インターフェース。
-> 詳細情報: <https://github.com/xo/usql#using>.
+> 詳細情報: <https://github.com/xo/usql#using>。
 
 - 特定のデータベースに接続する:
 
