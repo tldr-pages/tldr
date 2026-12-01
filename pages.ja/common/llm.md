@@ -1,7 +1,7 @@
 # llm
 
 > リモート API や、自分のマシンにインストールして実行できるモデルを通じて、大規模言語モデル（LLM）と対話する。
-> 詳細情報: <https://llm.datasette.io/en/stable/help.html>.
+> 詳細情報: <https://llm.datasette.io/en/stable/help.html>。
 
 - OpenAI API キーを設定する:
 
