@@ -2,7 +2,7 @@
 
 > HTTP 負荷テスト用のユーティリティおよびライブラリ。
 > 参照: `ab`。
-> 詳細情報: <https://github.com/tsenart/vegeta#usage-manual>.
+> 詳細情報: <https://github.com/tsenart/vegeta#usage-manual>。
 
 - 30秒間の攻撃を開始する:
 
