@@ -1,7 +1,7 @@
 # mycli
 
 > 自動補完とシンタックスハイライトができる、MySQL、MariaDB、Percona 用の CLI。
-> 詳細情報: <https://manned.org/mycli>.
+> 詳細情報: <https://manned.org/mycli>。
 
 - 現在のユーザーのユーザー名を使い、ポート 3306 のローカルデータベースに接続する:
 
