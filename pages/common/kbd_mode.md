@@ -19,7 +19,7 @@
 
 - Set the keyboard to keycode mode (MEDIUMRAW):
 
-`kbd_mode -k`
+`kbd_mode {{[-k|--keycode]}}`
 
 - Set the keyboard to scancode mode (RAW):
 
