@@ -13,4 +13,4 @@
 
 - 丢弃设备的前 100 MB：
 
-`blkdiscard {{[-l|--length]}} {{100MB}} {{/dev/设备名}}`
+`blkdiscard {{[-l|--length]}} 100MB {{/dev/设备名}}`

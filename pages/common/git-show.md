@@ -11,7 +11,7 @@
 
 `git show {{commit|tag|branch}}`
 
-- Show only the list of added, renamed, or deleted files:
+- Show a summary of changes in a specific commit:
 
 `git show --summary {{commit}}`
 
