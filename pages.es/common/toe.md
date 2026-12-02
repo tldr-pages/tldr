@@ -1,7 +1,7 @@
 # toe
 
 > Enumera los tipos de terminal y sus descripciones de la base de datos terminfo.
-> Véase también: `infocmp`, `tic`.
+> Vea también: `infocmp`, `tic`.
 > Más información: <https://manned.org/toe>.
 
 - Enumera las entradas del primer directorio de la base de datos de terminales encontrado (normalmente `/usr/share/terminfo`):
