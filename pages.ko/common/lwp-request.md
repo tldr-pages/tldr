@@ -14,7 +14,7 @@
 
 - 사용자 지정 에이전트로 요청 만들기:
 
-`lwp-request -H 'User-Agent: {{사용자_에이전트}} -m {{METHOD}} {{http://example.com/some/path}}`
+`lwp-request -H 'User-Agent: {{사용자_에이전트}}' -m {{METHOD}} {{http://example.com/some/path}}`
 
 - HTTP 인증으로 요청 만들기:
 

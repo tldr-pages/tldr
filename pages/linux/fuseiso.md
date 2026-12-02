@@ -1,6 +1,6 @@
 # fuseiso
 
-> FUSE module to mount ISO, BIN, NRG, MDF and IMG filesystem images.
+> FUSE module to mount ISO, BIN, NRG, MDF, and IMG filesystem images.
 > More information: <https://manned.org/fuseiso>.
 
 - Mount an ISO image to a given directory:
