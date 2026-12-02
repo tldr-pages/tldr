@@ -16,6 +16,10 @@
 
 `sudo tripwire {{[-m c|--check]}} {{path/to/file_or_directory}}`
 
+- Update the database using an integrity report:
+
+`sudo tripwire {{[-m u|--update]}} {{[-r|--twrfile]}} {{path/to/report.twr}}`
+
 - Update the policy using a text policy file:
 
 `sudo tripwire {{[-m p|--update-policy]}} {{path/to/policy.txt}}`
