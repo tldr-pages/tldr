@@ -17,4 +17,4 @@
 
 - Mark all reflog entries for deletion via garbage collection:
 
-`git reflog --expire now --all`
+`git reflog --all --expire now`
