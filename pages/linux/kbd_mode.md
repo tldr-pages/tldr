@@ -29,4 +29,4 @@
 
 - Force a keyboard mode change even if it makes the keyboard unusable:
 
-`kbd_mode -f -u`
+`kbd_mode {{[-f|--force]}} {{[-u|--unicode]}}`
