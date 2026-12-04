@@ -7,7 +7,7 @@
 
 `git stash`
 
-- 贮藏当前更改，包括新建的未跟踪文件：
+- 贮藏当前更改，包括新增的未跟踪文件：
 
 `git stash {{[-u|--include-untracked]}}`
 
