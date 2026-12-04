@@ -32,6 +32,7 @@
 
 `sudo bootctl remove`
 
-- Check whether `systemd-boot` is installed:
+- Check whether `systemd-boot` is installed in the EFI system partition:
 
 `bootctl is-installed`
+
