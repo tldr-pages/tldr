@@ -31,3 +31,7 @@
 - Remove all installed versions of `systemd-boot` from the EFI system partition:
 
 `sudo bootctl remove`
+
+- Check whether `systemd-boot` is installed:
+
+`bootctl is-installed`
