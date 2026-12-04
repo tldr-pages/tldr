@@ -10,4 +10,4 @@
 
 - Look up an exported file by its path in the document portal:
 
-`flatpak document-info {{/run/user/1000/doc/document_id/file}}`
+`flatpak document-info /run/user/$UID/doc/{{document_id}}/{{filename}}`

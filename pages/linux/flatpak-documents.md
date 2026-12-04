@@ -11,3 +11,7 @@
 - List only files exported to a specific application:
 
 `flatpak documents {{com.example.app}}`
+
+- Display output in JSON format:
+
+`flatpak documents {{[-j|--json]}}`
