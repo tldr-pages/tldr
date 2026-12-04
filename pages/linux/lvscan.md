@@ -8,13 +8,9 @@
 
 `sudo lvscan`
 
-- List only active logical volumes:
+- List logical volumes, including internal ones such as mirror components:
 
-`sudo lvscan --active`
-
-- List only inactive logical volumes:
-
-`sudo lvscan --inactive`
+`sudo lvscan {{[-a|--all]}}`
 
 - Display logical volumes in JSON format:
 

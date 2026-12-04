@@ -30,8 +30,8 @@
 
 - 传输目录到运行 `rsyncd` 的远端，并删除目标目录中源目录中不存在的文件：
 
-`rsync {{[-r|--recursive]}} --delete rsync://{{host}}:{{路径/到/来源}} {{路径/到/目标}}`
+`rsync {{[-r|--recursive]}} --delete rsync://{{host}}/{{路径/到/来源}} {{路径/到/目标}}`
 
 - 指定本地和远程之间通信方式，使用指定端口，并显示进度条：
 
-`rsync {{[-e|--rsh]}} 'ssh -p {{端口}}' --info=progress2 {{host}}:{{路径/到/来源}} {{路径/到/目标}}`
+`rsync {{[-e|--rsh]}} 'ssh -p {{端口}}' --info progress2 {{host}}:{{路径/到/来源}} {{路径/到/目标}}`

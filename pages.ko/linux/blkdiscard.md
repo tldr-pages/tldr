@@ -13,4 +13,4 @@
 
 - 디바이스의 처음 100MB를 폐기:
 
-`blkdiscard {{[-l|--length]}} {{100MB}} {{/dev/디바이스}}`
+`blkdiscard {{[-l|--length]}} 100MB {{/dev/디바이스}}`
