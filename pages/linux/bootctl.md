@@ -34,4 +34,4 @@
 
 - Check whether `systemd-boot` is installed in the EFI system partition:
 
-`bootctl is-installed'
+`bootctl is-installed`
