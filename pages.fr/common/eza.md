@@ -21,7 +21,7 @@
 
 - Affiche une arborescence de fichiers, sur trois niveaux de profondeur :
 
-`eza {{[-lT|--long --tree]}} {{[-L|--level]}} {{3}}`
+`eza {{[-lT|--long --tree]}} {{[-L|--level]}} 3`
 
 - Liste les fichiers par date de modification (les plus âgés en premier) :
 
