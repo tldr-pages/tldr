@@ -3,22 +3,34 @@
 > Termux için paket yönetim aracı.
 > Daha fazla bilgi için: <https://wiki.termux.com/wiki/Package_Management>.
 
-- İndirilmiş tüm paketleri yükselt:
+- Kurulu tüm paketleri yükselt:
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
-- Belirtilen paketi indir:
+- Kurulu paketleri listele:
 
-`pkg install {{paket}}`
+`pkg {{[list-i|list-installed]}}`
 
-- Belirtilen paketi kaldır:
+- Bir paket kur:
 
-`pkg uninstall {{paket}}`
+`pkg {{[i|install]}} {{paket}}`
 
-- Belirtilen paketi yeniden indir:
+- Bir paketi kaldır:
 
-`pkg reinstall {{paket}}`
+`pkg {{[un|uninstall]}} {{paket}}`
 
-- Belirtilen paketi ara:
+- Bir paketi yeniden kur:
 
-`pkg search {{paket}}`
+`pkg {{[rei|reinstall]}} {{paket}}`
+
+- Bir paket ara:
+
+`pkg {{[se|search]}} {{paket}}`
+
+- Belirli bir paket hakkında bilgi göster:
+
+`pkg {{[sh|show]}} {{paket}}`
+
+- Yardımı görüntüle:
+
+`pkg {{[h|help]}}`

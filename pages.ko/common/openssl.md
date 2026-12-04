@@ -6,7 +6,7 @@
 
 - 개인 키 생성 및 AES-256으로 출력 파일 암호화:
 
-`openssl genpkey -algorithm {{rsa|ec}} -out {{경로/대상/개인키.key}} -aes256`
+`openssl genpkey -algorithm {{rsa|ed25519|...}} -out {{경로/대상/개인키.key}} -aes256`
 
 - `rsa`를 사용해 개인키(`private.key`)로부터 공개 키 생성:
 

@@ -1,26 +1,30 @@
 # git status
 
 > Mostra as alterações nos arquivos em um repositório Git.
-> Lista os arquivos alterados, adicionados e excluídos em comparação com o atual commit do checkout.
+> Lista os arquivos alterados, adicionados e excluídos em comparação com o commit atualmente em checkout.
 > Mais informações: <https://git-scm.com/docs/git-status>.
 
-- Mostra arquivos alterados que ainda não foram adicionados para commit:
+- Mostra arquivos não rastreados e alterados que ainda não foram adicionados para commit:
 
 `git status`
 
-- Fornece a saída em formato curto:
+- Mostra a saída em formato curto:
 
 `git status {{[-s|--short]}}`
-
-- Mostra informação verbosa em alterações tanto na área de preparação e no diretório de trabalho:
-
-`git status {{[-vv|--verbose --verbose]}}`
 
 - Mostra a saída em formato curto junto com as informações da branch:
 
 `git status {{[-sb|--short --branch]}}`
 
-- Mostra o número de entradas atualmente armazenadas:
+- Mostra as alterações nos arquivos preparados (como `git diff --cached`):
+
+`git status {{[-v|--verbose]}}`
+
+- Mostra as alterações em todos os arquivos rastreados (como `git diff HEAD`):
+
+`git status {{[-vv|--verbose --verbose]}}`
+
+- Mostra o número de entradas atualmente guardadas no stash:
 
 `git status --show-stash`
 

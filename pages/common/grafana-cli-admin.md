@@ -5,15 +5,15 @@
 
 - Reset the admin password:
 
-`grafana cli admin reset-admin-password {{new_password}}`
+`sudo grafana cli admin reset-admin-password {{new_password}}`
 
 - Reset the password for a specific user:
 
-`grafana cli admin reset-admin-password --user-id {{user_id}} {{new_password}}`
+`sudo grafana cli admin reset-admin-password --user-id {{user_id}} {{new_password}}`
 
 - Reset the password using a specific Grafana home directory:
 
-`grafana cli --homepath {{path/to/grafana}} admin reset-admin-password {{new_password}}`
+`sudo grafana cli --homepath {{path/to/grafana}} admin reset-admin-password {{new_password}}`
 
 - Display help:
 

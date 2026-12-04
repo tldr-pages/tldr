@@ -7,10 +7,14 @@
 
 `git rm {{yol/dosya}}`
 
-- Dizini sil:
+- Dizini özyinelemeli olarak ([r]ecursive) sil:
 
 `git rm -r {{yol/dizin}}`
 
 - Dizin indeksinden dosyayı sil lakin yerelde dosyaya dokunma:
 
 `git rm --cached {{yol/dosya}}`
+
+- Depoyu yalnızca `.git` dizinine indirge:
+
+`git rm -r .`
