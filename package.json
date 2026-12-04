@@ -8,7 +8,7 @@
   "dependencies": {
     "glob": "14.0.6",
     "markdownlint-cli": "^0.50.1",
-    "tldr-lint": "^0.0.23"
+    "tldr-lint": "^0.0.24"
   },
   "devDependencies": {
     "husky": "^9.1.7"
