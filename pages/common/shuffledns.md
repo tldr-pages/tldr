@@ -1,6 +1,6 @@
 # shuffledns
 
-> Fast subdomain enumeration tool that wraps `massdns` for active bruteforcing and resolving.
+> Bruteforce, resolve, or filter subdomains using a `massdns` wrapper with wildcard handling.
 > Note: Requires `massdns` and a list of valid DNS resolvers, available at <https://public-dns.info/nameservers.txt>.
 > More information: <https://github.com/projectdiscovery/shuffledns>.
 
