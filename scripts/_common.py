@@ -177,7 +177,7 @@ def test_get_pages_dirs():
     # Call the function and verify the result
     result = get_pages_dirs(root)
     expected = [root / "pages", root / "pages.fr"]
-    assert result.sort() == expected.sort()  # the order differs on Unix / macOS
+    assert sorted(result) == sorted(expected)  # the order differs on Unix / macOS
 
     shutil.rmtree(root, True)
 
@@ -232,11 +232,12 @@ def test_get_target_paths():
         pass
 
     target_paths = get_target_paths("common/tldr", get_pages_dirs(root))
-    for path in target_paths:
-        rel_path = "/".join(path.parts[-3:])
-        print(rel_path)
 
     shutil.rmtree(root, True)
+    assert target_paths == [
+        root / "pages" / "common" / "tldr.md",
+        root / "pages.fr" / "common" / "tldr.md",
+    ]
 
 
 def get_locale(path: Path) -> str:
