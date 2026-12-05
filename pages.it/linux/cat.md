@@ -10,13 +10,13 @@
 
 - Concatena diversi file in un file di output:
 
-`cat {{percorso/del/file1 percorso/del/file2 ...}} >{{percorso/dell/output}}`
+`cat {{percorso/del/file1 percorso/del/file2 ...}} >{{percorso/del/file_di_output}}`
 
-- Aggiunge diversi file a un file di output:
+- Aggiungi diversi file in coda a un file di output:
 
-`cat {{percorso/del/file1 percorso/del/file2 ...}} >>{{percorso/dell/output}}`
+`cat {{percorso/del/file1 percorso/del/file2 ...}} >>{{percorso/del/file_di_output}}`
 
-- Scrive in un file in modo interattivo:
+- Scrivi in un file in modo interattivo:
 
 `cat >{{percorso/del/file}}`
 
@@ -24,10 +24,14 @@
 
 `cat {{[-n|--number]}} {{percorso/del/file}}`
 
-- Visualizza tutti i caratteri, inclusi tabulazioni, terminazioni di riga e caratteri non stampabili:
+- Mostra tutti i caratteri, inclusi tabulazioni, terminazioni di riga e caratteri non stampabili:
 
 `cat {{[-A|--show-all]}} {{percorso/del/file}}`
 
-- Passa il contenuto del file a un altro programma tramite `stdin`:
+- Ometti le righe vuote ripetute:
+
+`cat {{[-s|--squeeze-blank]}} {{percorso/del/file}}`
+
+- Passa il contenuto di un file a un altro programma tramite `stdin`:
 
 `cat {{percorso/del/file}} | {{programma}}`
