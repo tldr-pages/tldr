@@ -23,6 +23,6 @@
 
 `sudo virt-admin daemon-shutdown`
 
-- Display available commands:
+- Display help:
 
 `virt-admin help`
