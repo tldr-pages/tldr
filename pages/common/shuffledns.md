@@ -1,7 +1,7 @@
 # shuffledns
 
 > Bruteforce, resolve, or filter subdomains using a `massdns` wrapper with wildcard handling.
-> Note: Requires `massdns` and a list of valid DNS resolvers, available at <https://public-dns.info/nameservers.txt>.
+> Note: Requires `massdns` and a file containing valid DNS resolvers.
 > More information: <https://github.com/projectdiscovery/shuffledns>.
 
 - Bruteforce subdomains of a domain using a wordlist and resolvers:
