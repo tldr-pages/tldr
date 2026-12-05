@@ -1,0 +1,24 @@
+# resolvectl query
+
+Resolve domain names, IPv4 and IPv6 addresses, and DNS resource records.
+More information: <https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html>.
+
+- Resolve a domain name to its IPv4 and IPv6 addresses:
+
+`resolvectl query {{example.com}}`
+
+- Perform a reverse DNS lookup for an IP address:
+
+`resolvectl query {{1.1.1.1}}`
+
+- Query a specific DNS record type (e.g. `MX`, `TXT`, `AAAA`):
+
+`resolvectl query {{[-t|--type]}} {{MX}} {{example.com}}`
+
+- Query a domain name over a specific network interface:
+
+`resolvectl query {{[-i|--interface]}} {{eth0}} {{example.com}}`
+
+- Query without using the local cache:
+
+`resolvectl query --cache=no {{example.com}}`
