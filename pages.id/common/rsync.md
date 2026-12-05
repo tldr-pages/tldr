@@ -30,8 +30,8 @@
 
 - Transfer direktori dari host jarak jauh yang menjalankan `rsyncd` dan hapus file di tujuan yang tidak ada di sumber:
 
-`rsync {{[-r|--recursive]}} --delete rsync://{{host}}:{{jalan/menuju/sumber}} {{jalan/menuju/tujuan}}`
+`rsync {{[-r|--recursive]}} --delete rsync://{{host}}/{{jalan/menuju/sumber}} {{jalan/menuju/tujuan}}`
 
 - Transfer file melalui SSH menggunakan port yang berbeda dari default (22) dan tampilkan kemajuan proses secara global:
 
-`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info=progress2 {{host}}:{{jalan/menuju/sumber}} {{jalan/menuju/tujuan}}`
+`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info progress2 {{host}}:{{jalan/menuju/sumber}} {{jalan/menuju/tujuan}}`

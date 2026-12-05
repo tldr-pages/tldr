@@ -8,9 +8,9 @@
 
 `yes`
 
-- Wypisuj bez końca "wiadomość":
+- Wypisuj bez końca określoną wartość:
 
-`yes {{wiadomość}}`
+`yes {{wartość}}`
 
 - Wysyłaj potwierdzenie dla każdego pytania zadanego przez `apt-get`:
 
