@@ -13,24 +13,24 @@
 
 - Create and run a container from a bundle directory:
 
-`runc run {{[-b|--bundle]}} {{path/to/bundle}} {{container_id}}`
+`sudo runc run {{[-b|--bundle]}} {{path/to/bundle}} {{container_id}}`
 
 - Start a container previously created with `runc create`:
 
-`runc start {{container_id}}`
+`sudo runc start {{container_id}}`
 
 - List containers:
 
-`runc list`
+`sudo runc list`
 
 - Execute a command inside a running container:
 
-`runc exec {{container_id}} {{command}}`
+`sudo runc exec {{container_id}} {{command}}`
 
-- Send a signal to a container's init process:
+- Send a signal (name or number, default: SIGTERM) to a container's init process:
 
-`runc kill {{container_id}} {{signal_name}}`
+`sudo runc kill {{container_id}} {{signal}}`
 
-- Delete a stopped container:
+- Delete a container (forcibly if it is still running):
 
-`runc delete {{container_id}}`
+`sudo runc delete {{[-f|--force]}} {{container_id}}`
