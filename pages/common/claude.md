@@ -3,25 +3,25 @@
 > An agent-based coding tool that understands your code base and helps you code faster through natural language commands.
 > More information: <https://code.claude.com/docs/en/cli-reference>.
 
-- Execute with prompt:
+- Start an interactive session with an initial prompt:
 
-`claude prompt`
+`claude "{{prompt}}"`
 
-- Update `claude`:
+- Print a response non-interactively and exit:
 
-`claude update`
+`claude {{[-p|--print]}} "{{prompt}}"`
 
-- Get the list of specified MCP servers:
+- Start a session using a specific model:
 
-`claude mcp list`
+`claude --model {{sonnet|opus|haiku}}`
 
-- Create commit with command:
+- Start a session in a specific permission mode:
 
-`claude commit`
+`claude --permission-mode {{default|acceptEdits|plan|auto|bypassPermissions}}`
 
-- Get the list of configurations:
+- Allow access to additional directories:
 
-`claude config list`
+`claude --add-dir {{path/to/directory1 path/to/directory2 ...}}`
 
 - Continue the most recent session:
 
@@ -30,3 +30,7 @@
 - Interactively select a session to continue:
 
 `claude {{[-r|--resume]}}`
+
+- Update `claude`:
+
+`claude update`
