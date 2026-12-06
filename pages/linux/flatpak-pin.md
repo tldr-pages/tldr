@@ -2,7 +2,7 @@
 
 > Pin runtimes so they are not removed automatically when they become unused.
 > See also: `flatpak`, `flatpak uninstall`.
-> More information: <https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-pin>.
+> More information: <https://manned.org/flatpak-pin>.
 
 - List pinned patterns:
 
