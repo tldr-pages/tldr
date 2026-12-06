@@ -5,7 +5,7 @@
 
 - Display the client version and the version of the local server:
 
-`sudo lxc version`
+`lxc version`
 
 - Display the client version and the version of a remote server:
 
