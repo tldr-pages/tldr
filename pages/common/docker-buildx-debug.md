@@ -20,7 +20,7 @@
 
 `docker buildx debug --on always --invoke "args=/bin/sh,env={{NAME=value}},cwd=/{{path/to/directory}}" build .`
 
-- [Interactive] Switch between the debug shell and the monitor console:
+- Switch between the debug shell and the monitor console:
 
 `<Ctrl a><c>`
 
