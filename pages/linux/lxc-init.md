@@ -9,9 +9,11 @@
 
 - Create a container with configuration from a YAML file:
 
-`sudo lxc init {{ubuntu:24.04}} {{instance_name}} <{{path/to/config.yaml}}`
+`lxc init {{ubuntu:24.04}} {{instance_name}} < {{path/to/config.yaml}}`
 
 - Create a virtual machine:
+
+`lxc init {{ubuntu:24.04}} {{instance_name}} --vm`
 
 - Create a container with specific profiles:
 
