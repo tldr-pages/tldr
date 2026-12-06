@@ -5,8 +5,8 @@
 
 - 모든 PHP 버전의 모든 SAPI에서 JSON 확장 비활성화:
 
-`sudo phpdismod {{json}}`
+`sudo phpdismod json`
 
 - PHP 7.3 버전의 cli SAPI에서 JSON 확장 비활성화:
 
-`sudo phpdismod -v {{7.3}} -s {{cli}} {{json}}`
+`sudo phpdismod -v 7.3 -s cli json`
