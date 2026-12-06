@@ -5,7 +5,7 @@
 
 - Create a container from an image without starting it:
 
-`sudo lxc init {{ubuntu:24.04}} {{instance_name}}`
+`lxc init {{ubuntu:24.04}} {{instance_name}}`
 
 - Create a container with configuration from a YAML file:
 
@@ -13,8 +13,10 @@
 
 - Create a virtual machine:
 
-`sudo lxc init {{ubuntu:24.04}} {{instance_name}} --vm`
+- Create a container with specific profiles:
+
+`lxc init {{ubuntu:24.04}} {{instance_name}} {{[-p|--profile]}} {{profile1}} {{[-p|--profile]}} {{profile2}}`
 
 - Create a virtual machine with a number of vCPUs and an amount of memory:
 
-`sudo lxc init {{ubuntu:24.04}} {{instance_name}} --vm {{[-c|--config]}} limits.cpu={{4}} {{[-c|--config]}} limits.memory={{4GiB}}`
+`lxc init {{ubuntu:24.04}} {{instance_name}} --vm {{[-c|--config]}} limits.cpu={{4}} {{[-c|--config]}} limits.memory={{4GiB}}`
