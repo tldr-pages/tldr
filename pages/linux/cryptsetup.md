@@ -6,24 +6,24 @@
 
 - Initialize a LUKS volume with a passphrase (overwrites all data on the partition):
 
-`cryptsetup luksFormat {{/dev/sdXY}}`
+`sudo cryptsetup luksFormat {{/dev/sdXY}}`
 
 - Open a LUKS volume and create a decrypted mapping at `/dev/mapper/mapping_name`:
 
-`cryptsetup open {{/dev/sdXY}} {{mapping_name}}`
+`sudo cryptsetup open {{/dev/sdXY}} {{mapping_name}}`
 
 - Display information about a mapping:
 
-`cryptsetup status {{mapping_name}}`
+`sudo cryptsetup status {{mapping_name}}`
 
 - Remove an existing mapping:
 
-`cryptsetup close {{mapping_name}}`
+`sudo cryptsetup close {{mapping_name}}`
 
 - Change a LUKS volume's passphrase:
 
-`cryptsetup luksChangeKey {{/dev/sdXY}}`
+`sudo cryptsetup luksChangeKey {{/dev/sdXY}}`
 
 - Display LUKS header information and key slot metadata of an encrypted device:
 
-`cryptsetup luksDump {{/dev/sdXY}}`
+`sudo cryptsetup luksDump {{/dev/sdXY}}`

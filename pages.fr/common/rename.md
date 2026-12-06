@@ -9,7 +9,7 @@
 
 `rename 's/{{depuis}}/{{vers}}/' {{*.txt}}`
 
-- Effectue une simulation — affiche les modifications qui seraient effectuées sans les appliquer :
+- Effectue une simulation - affiche les modifications qui seraient effectuées sans les appliquer :
 
 `rename -n 's/{{depuis}}/{{vers}}/' {{*.txt}}`
 
