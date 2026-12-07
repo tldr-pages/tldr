@@ -1,8 +1,8 @@
 # gxl2dot
 
 > Convert a graph from `gxl` to `dot` format.
-> Converter paired with `dot2gxl`.
-> More information: <https://web.mit.edu/spin_v4.2.5/share/graphviz/doc/pdf/gxl2dot.pdf>.
+> See also: `dot2gxl`.
+> More information: <https://graphviz.org/pdf/gxl2gv.1.pdf>.
 
 - Convert a graph from `gxl` to `dot` format:
 
