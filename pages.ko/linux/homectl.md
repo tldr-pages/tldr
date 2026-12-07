@@ -29,7 +29,7 @@
 
 - 특정 홈 디렉토리에 할당된 디스크 공간을 100 GiB로 변경:
 
-`sudo homectl resize {{사용자_이름}} {{100G}}`
+`sudo homectl resize {{사용자_이름}} 100G`
 
 - 도움말 표시:
 

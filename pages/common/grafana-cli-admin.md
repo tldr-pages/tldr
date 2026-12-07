@@ -18,7 +18,3 @@
 - Display help:
 
 `grafana cli admin {{[-h|--help]}}`
-
-- Display version:
-
-`grafana cli admin {{[-v|--version]}}`
