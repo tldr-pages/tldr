@@ -18,7 +18,7 @@
 
 - Include 5 GHz channels in the scan:
 
-`sudo wifite --5ghz`
+`sudo wifite [-5|--5ghz]`
 
 - Target a single network by name:
 
