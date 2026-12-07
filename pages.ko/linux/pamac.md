@@ -2,7 +2,7 @@
 
 > GUI 패키지 관리자 pamac의 명령줄 도구.
 > AUR 패키지가 보이지 않으면 `/etc/pamac.conf` 또는 GUI에서 활성화하세요.
-> 더 많은 정보: <https://wiki.manjaro.org/index.php/Pamac>.
+> 더 많은 정보: <https://wiki.manjaro.org/index.php?title=Pamac>.
 
 - 새 패키지 설치:
 
