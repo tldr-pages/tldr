@@ -10,7 +10,7 @@
 
 - Convert a graph using `stdin` and `stdout`:
 
-`cat {{input.gxl}} | gxl2dot > {{output.dot}}`
+`gxl2dot <{{input.gxl}} >{{output.dot}}`
 
 - Force the input to be treated as GXL and generate DOT output:
 
