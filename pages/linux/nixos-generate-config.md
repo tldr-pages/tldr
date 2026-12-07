@@ -1,7 +1,7 @@
 # nixos-generate-config
 
 > Generate NixOS configuration files based on the detected hardware.
-> Note: Without `sudo`, it can silently omit root-only mount points (e.g. the EFI system partition) from the hardware configuration.
+> Note: Without `sudo`, mount points the current user cannot access are silently omitted from the hardware configuration.
 > More information: <https://nixos.org/manual/nixos/stable/#sec-installation-manual-installing>.
 
 - Generate `configuration.nix` and `hardware-configuration.nix` in `/etc/nixos`:
@@ -31,3 +31,7 @@
 - Generate the hardware configuration without file system and swap entries:
 
 `sudo nixos-generate-config --no-filesystems`
+
+- Generate a configuration that uses the latest kernel instead of the LTS one:
+
+`sudo nixos-generate-config --kernel latest`
