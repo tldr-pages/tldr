@@ -1,7 +1,7 @@
 # pio update
 
 > Update geïnstalleerde PlatformIO Core pakketten, ontwikkelplatformen en globale bibliotheken.
-> Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/cmd_update.html>.
+> Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/pkg/cmd_update.html>.
 
 - Voer een volledige update uit van alle pakketten, ontwikkelplatformen en globale bibliotheken:
 
