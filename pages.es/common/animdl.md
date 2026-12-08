@@ -32,6 +32,6 @@
 
 `animdl stream "{{nombre_anime}}"`
 
-- Vea la transmisión del último episodio de un anime específico:
+- Muestra la transmisión del último episodio de un anime específico:
 
 `animdl stream "{{nombre_anime}}" {{[-s|--special]}} latest`
