@@ -28,7 +28,7 @@
 
 `animdl search "{{nombre_anime}}"`
 
-- Vea un anime específico en transmisión:
+- Muestra un anime específico en transmisión:
 
 `animdl stream "{{nombre_anime}}"`
 
