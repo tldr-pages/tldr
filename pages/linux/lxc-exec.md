@@ -12,7 +12,7 @@
 
 `lxc exec {{instance_name}} -- sh -c "{{command1 && command2}}"`
 
-- Open a login shell in an instance:
+- Open an interactive shell in an instance:
 
 `lxc exec {{instance_name}} -- bash`
 
