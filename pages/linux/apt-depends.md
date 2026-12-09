@@ -9,7 +9,7 @@
 
 - Display only important dependencies (`Depends` and `PreDepends`):
 
-`apt depends --important {{package}}`
+`apt depends {{[-i|--important]}} {{package}}`
 
 - Display only installed dependencies:
 
