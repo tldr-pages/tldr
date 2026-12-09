@@ -1,7 +1,7 @@
 # pio lib
 
 > PlatformIO 라이브러리 관리.
-> 더 많은 정보: <https://docs.platformio.org/en/latest/core/userguide/lib/>.
+> 더 많은 정보: <https://docs.platformio.org/en/latest/core/userguide/pkg/index.html>.
 
 - 설치된 라이브러리 나열:
 

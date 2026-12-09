@@ -10,7 +10,7 @@
 
 - Sposta permanentemente l'interfaccia nella zona block, bloccando effettivamente tutte le comunicazioni:
 
-`firewall-cmd --permanent --zone {{block}} --change-interface {{enp1s0}}`
+`firewall-cmd --permanent --zone block --change-interface {{enp1s0}}`
 
 - Apre permanentemente la porta per un servizio nella zona specificata (come la porta 443 nella zona `public`):
 
