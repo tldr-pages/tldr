@@ -1,7 +1,7 @@
 # docker image
 
 > Gére les images Docker.
-> Voir aussi : `docker build`, `docker image pull`, `docker image rm`.
+> Voir aussi : `docker build`.
 > Plus d'informations : <https://docs.docker.com/reference/cli/docker/image/>.
 
 - Liste les images Docker locales :

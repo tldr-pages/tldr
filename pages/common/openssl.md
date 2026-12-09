@@ -6,7 +6,7 @@
 
 - Generate a private key and encrypt the output file using AES-256:
 
-`openssl genpkey -algorithm {{rsa|ec}} -out {{path/to/private.key}} -aes256`
+`openssl genpkey -algorithm {{rsa|ed25519|...}} -out {{path/to/private.key}} -aes256`
 
 - Generate the corresponding public key from the private key `private.key` using `rsa`:
 
@@ -18,7 +18,7 @@
 
 - Convert a certificate to `.pem` or `.der` format:
 
-`openssl x509 -in {{path/to/certificate.crt}} -out {{path/to/certificate.pem|path/to/certificate.der}} -outform {{pem|der}}`
+`openssl x509 -in {{path/to/certificate.crt}} -out {{path/to/certificate}}.{{pem|der}} -outform {{pem|der}}`
 
 - Check certificate details:
 

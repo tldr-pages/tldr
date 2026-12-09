@@ -19,7 +19,7 @@
 
 - 지정한 디렉터리([d]irectory)가 존재하지 않는지 확인:
 
-`test ! -d "{{경로/대상/디렉터리}}"`
+`test ! -d "{{경로/대상/폴더}}"`
 
 - A가 참이면, B를 실행하고, 오류가 발생하면 C 실행 (A가 실패한 경우에도 C가 실행될 수 있음):
 
@@ -28,3 +28,7 @@
 - 조건문에서 `test` 사용:
 
 `if test -f "{{경로/대상/파일}}"; then echo "File exists"; else echo "File does not exist"; fi`
+
+- 도움말 표시:
+
+`help test`

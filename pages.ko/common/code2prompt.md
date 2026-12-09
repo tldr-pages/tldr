@@ -1,7 +1,7 @@
 # code2prompt
 
 > 코드베이스에서 AI용 프롬프트를 생성 (LLM을 위해 코드를 추출, 필터링, 포맷팅).
-> 더 많은 정보: <https://code2prompt.dev/docs/how_to/filter_files/>.
+> 더 많은 정보: <https://code2prompt.dev/docs/tutorials/learn_filters/>.
 
 - 현재 프로젝트에 대한 프롬프트를 생성하고 클립보드에 복사 (기본 동작):
 
