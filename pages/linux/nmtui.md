@@ -21,7 +21,7 @@
 
 `nmtui edit`
 
-- Edit a specific connection:
+- Edit a given connection:
 
 `nmtui edit {{name|id}}`
 
