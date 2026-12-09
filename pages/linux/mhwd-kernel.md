@@ -1,7 +1,7 @@
 # mhwd-kernel
 
 > Manage and install Linux kernels in Manjaro.
-> More information: <https://wiki.manjaro.org/index.php/Manjaro_Kernels>.
+> More information: <https://wiki.manjaro.org/index.php?title=Manjaro_Kernels>.
 
 - List all available kernels:
 
