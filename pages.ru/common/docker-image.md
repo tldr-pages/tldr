@@ -1,7 +1,7 @@
 # docker image
 
 > Управлять образами Docker.
-> Смотрите также: `docker build`, `docker image pull`, `docker image rm`.
+> Смотрите также: `docker build`.
 > Больше информации: <https://docs.docker.com/reference/cli/docker/image/>.
 
 - Вывести список локальных образов Docker:
