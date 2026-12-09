@@ -24,6 +24,6 @@
 
 `wacli send status --file {{path/to/file}} --message "{{caption}}"`
 
-- Create a new text status with a specific background color and font size:
+- Create a new text status with a specific background color and font type (in number):
 
-`wacli send status --message "{{Hello World!}}" --background-color "{{#008888}}" --font {{1}}`
+`wacli send status --message "{{Hello World!}}" --background-color "{{#008888}}" --font {{0}}`
