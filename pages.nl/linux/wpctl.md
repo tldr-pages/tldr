@@ -21,18 +21,18 @@
 
 `wpctl get-volume {{sink_id}}`
 
-- Stel het volume van een sink in op `n` procent:
+- Stel het volume van een sink in op `n` procent of verhoog of verlaag het met `n`:
 
-`wpctl set-volume {{sink_id}} {{n}}%`
+`wpctl set-volume {{sink_id}} {{n%|n%+|n%-}}`
 
-- Verhoog/verlaag het volume van een sink met `n` procent:
+- Filter objecten op type:
 
-`wpctl set-volume {{sink_id}} {{n}}%{{+|-}}`
+`wpctl list {{audio|video}} {{devices|sinks|sources}}`
 
 - Verhoog het volume van een sink met `n` procent, maar begrens het volume onder 100%:
 
 `wpctl set-volume {{[-l|--limit]}} 1 {{sink_id}} {{n}}%-`
 
-- Dempen/Opheffen van demping van de standaard audio sink of source (1 is dempen, 0 is opheffen):
+- Demp de standaard audio sink of source of hef de demping op (1 is dempen, 0 is opheffen):
 
 `wpctl set-mute @DEFAULT_{{SINK|SOURCE}}@ {{1|0|toggle}}`

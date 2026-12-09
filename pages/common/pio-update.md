@@ -1,7 +1,7 @@
 # pio update
 
 > Update installed PlatformIO Core packages, development platforms, and global libraries.
-> More information: <https://docs.platformio.org/en/latest/core/userguide/cmd_update.html>.
+> More information: <https://docs.platformio.org/en/latest/core/userguide/pkg/cmd_update.html>.
 
 - Perform a full update of all packages, development platforms, and global libraries:
 
@@ -11,6 +11,6 @@
 
 `pio update --core-packages`
 
-- Check for new versions of packages, platforms, and libraries but do not actually update them:
+- Simulate an update, checking for new versions of packages, platforms, and libraries without updating them:
 
 `pio update --dry-run`

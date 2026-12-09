@@ -1,15 +1,15 @@
 # pkg
 
 > Manajer paket untuk FreeBSD.
-> Informasi lebih lanjut: <https://man.freebsd.org/cgi/man.cgi?pkg>.
+> Informasi lebih lanjut: <https://man.freebsd.org/cgi/man.cgi?query=pkg>.
 
 - Pasang sebuah paket:
 
-`pkg install {{nama_paket}}`
+`pkg install {{paket}}`
 
 - Hapus pemasangan paket:
 
-`pkg delete {{nama_paket}}`
+`pkg delete {{paket}}`
 
 - Perbarui seluruh paket yang terpasang ke dalam versi terbaru:
 

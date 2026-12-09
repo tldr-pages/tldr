@@ -11,7 +11,7 @@
 
 `eza {{[-a|--all]}}`
 
-- Long format list (permissions, ownership, size, and modification date) of all files:
+- List all files in long format (permissions, ownership, size, and modification date):
 
 `eza {{[-al|--all --long]}}`
 
@@ -21,7 +21,7 @@
 
 - Display a tree of files, three levels deep:
 
-`eza {{[-lT|--long --tree]}} {{[-L|--level]}} {{3}}`
+`eza {{[-lT|--long --tree]}} {{[-L|--level]}} 3`
 
 - List files sorted by modification date (oldest first):
 

@@ -1,7 +1,7 @@
 # pacman --files
 
 > Narzędzie do zarządzania pakietami w Arch Linuksie.
-> Zobacz także: `pacman`, `pkgfile`.
+> Zobacz także: `pkgfile`.
 > Więcej informacji: <https://manned.org/pacman.8>.
 
 - Zaktualizuj bazę danych pakietów:
@@ -22,7 +22,7 @@
 
 - Wyświetl pliki należące do podanego pakietu:
 
-`pacman -Fl {{nazwa_pakietu}}`
+`pacman -Fl {{pakiet}}`
 
 - Wyświetl pomoc:
 

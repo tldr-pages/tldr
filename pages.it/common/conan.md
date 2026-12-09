@@ -1,7 +1,6 @@
 # conan
 
 > Il package manager open source, decentralizzato e multipiattaforma per creare e condividere tutti i tuoi binari nativi.
-> Alcuni sottocomandi come `frogarian` hanno la loro documentazione specifica.
 > Maggiori informazioni: <https://docs.conan.io/2/reference/commands.html>.
 
 - Installa i pacchetti basandosi su `conanfile.txt`:
@@ -18,11 +17,11 @@
 
 - Cerca pacchetti installati localmente:
 
-`conan search {{package}}`
+`conan search {{pacchetto}}`
 
 - Cerca pacchetti remoti:
 
-`conan search {{package}} -r {{remote}}`
+`conan search {{pacchetto}} -r {{remote}}`
 
 - Elenca i remoti:
 

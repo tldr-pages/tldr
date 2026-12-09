@@ -21,8 +21,16 @@
 
 - Yeni bir konteynerde bağlama takılı hacimlerle komut çalıştır:
 
-`docker {{[run|container run]}} {{[-v|--volume]}} /{{örnek/host}}:/{{örnek/konteyner}} {{imge}} {{komut}}`
+`docker {{[run|container run]}} {{[-v|--volume]}} /{{yol/ana_makine_dizini}}:/{{yol/konteyner_dizini}} {{imge}} {{komut}}`
 
 - Yayınlanmış portları içeren yeni bir konteynerde komut çalıştır:
 
 `docker {{[run|container run]}} {{[-p|--publish]}} {{host_portu}}:{{konteyner_portu}} {{imge}} {{komut}}`
+
+- Yeni bir konteynerde imgenin giriş noktasını geçersiz kılarak komut çalıştır:
+
+`docker {{[run|container run]}} --entrypoint {{komut}} {{imge}}`
+
+- Yeni bir konteyneri bir ağa bağlayarak komut çalıştır:
+
+`docker {{[run|container run]}} --network {{ağ_ismi}} {{imge}}`

@@ -3,7 +3,7 @@
 > Voer een commando meerdere keren uit.
 > Meer informatie: <https://www.gnu.org/software/bash/manual/bash.html#Looping-Constructs>.
 
-- Itereer over de command line argumenten:
+- Itereer over de commandoregelargumenten:
 
 `for {{variabele}}; do {{echo $variabele}}; done`
 
@@ -26,3 +26,7 @@
 - Voer een gegeven commando uit in elke map:
 
 `for {{variabele}} in */; do (cd "${{variabele}}" || continue; {{echo "Loop wordt uitgevoerd"}}) done`
+
+- Gebruik een `for`-loop in C-stijl:
+
+`for (({{i=0; i<10; i++}})); do {{echo $i}}; done`

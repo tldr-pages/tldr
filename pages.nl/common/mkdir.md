@@ -7,13 +7,13 @@
 
 `mkdir {{pad/naar/map1 pad/naar/map2 ...}}`
 
-- Maak specifieke mappen en hun ouders aan indien nodig:
+- Maak specifieke mappen en hun bovenliggende mappen aan indien nodig:
 
 `mkdir {{[-p|--parents]}} {{pad/naar/map1 pad/naar/map2 ...}}`
 
 - Maak mappen aan met specifieke permissies:
 
-`mkdir {{[-m|--mode]}} {{rwxrw-r--}} {{pad/naar/map1 pad/naar/map2 ...}}`
+`mkdir {{[-m|--mode]}} {{u=rwx,g=rw,o=r}} {{pad/naar/map1 pad/naar/map2 ...}}`
 
 - Maak meerdere geneste mappen recursief:
 

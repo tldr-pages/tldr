@@ -10,11 +10,11 @@
 
 - Download een specifieke anime door een reeks afleveringen te specificeren:
 
-`animdl download "{{anime_titel}}" {{[-r|--range]}} {{start_aflevering}}-{{end_aflevering}}`
+`animdl download "{{anime_titel}}" {{[-r|--range]}} {{start_aflevering}}-{{eind_aflevering}}`
 
 - Download een specifieke anime door een downloadmap op te geven:
 
-`animdl download "{{anime_titel}}" {{[-d|--download-dir]}} {{pad/naar/downloadmap}}`
+`animdl download "{{anime_titel}}" {{[-d|--download-dir]}} {{pad/naar/map}}`
 
 - Pak de stream-URL voor een specifieke anime:
 

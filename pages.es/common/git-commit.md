@@ -17,7 +17,7 @@
 
 - Confirma todos los archivos preparados y los firma con una llave de GPG (o la llave en el archivo de configuración si no se especifica un argumento):
 
-`git commit {{[-S|--gpg-sign]}} {{identificador_de_llave}} {{[-m|--message]}} "{{mensaje}}"`
+`git commit {{[-S|--gpg-sign=]}}{{identificador_de_llave}} {{[-m|--message]}} "{{mensaje}}"`
 
 - Sustituye la última confirmación con los cambios marcados actualmente, cambiando el hash de la confirmación:
 

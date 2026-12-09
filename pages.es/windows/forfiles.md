@@ -15,7 +15,7 @@
 
 `forfiles /c "{{comando}}"`
 
-- Busca archivos utilizando un patrón de glob específico:
+- Busca archivos utilizando un patrón de `glob` específico:
 
 `forfiles /m {{patrón_glob}}`
 
@@ -25,4 +25,4 @@
 
 - Busca archivos más antiguos que 5 días:
 
-`forfiles /d +{{5}}`
+`forfiles /d +5`

@@ -21,7 +21,7 @@
 
 `nmap -p {{poort1,poort2,...}} {{ip_of_host1,ip_of_host2,...}}`
 
-- Voer service- en versiedetectie uit van de top 1000 poorten met standaard NSE-scripts, en schrijf resultaten (`-oA`) naar outputbestanden:
+- Voer service- en versiedetectie uit van de top 1000 poorten met standaard NSE-scripts, en schrijf resultaten (`-oA`) naar uitvoerbestanden:
 
 `nmap -sC -sV -oA {{top-1000-ports}} {{ip_of_host1,ip_of_host2,...}}`
 
@@ -29,10 +29,10 @@
 
 `nmap --script "default and safe" {{ip_of_host1,ip_of_host2,...}}`
 
-- Scan naar webservers die draaien op de standaard[p]oorten 80 en 443 met alle beschikbare `http-*` NSE-scripts:
+- Scan naar webservers die draaien op de standaard [p]oorten 80 en 443 met alle beschikbare `http-*` NSE-scripts:
 
 `nmap --script "http-*" {{ip_of_host1,ip_of_host2,...}} -p 80,443`
 
-- Probeer IDS/IPS-detectie te omzeilen door gebruik te maken van een extreem trage scan (`-T0`), [D]ecoy-bronadressen, [f]ragmentatie van pakketten, willekeurige data en andere methoden:
+- Omzeil IDS/IPS met een trage SYN-scan, 10 willekeurige [D]ecoys, bronpoort 53, [f]ragmentatie, willekeurige data, geen DNS- of hostdetectie:
 
-`sudo nmap -T0 -D {{decoy_ip1,decoy_ip2,...}} --source-port {{53}} -f --data-length {{16}} -Pn {{ip_of_host}}`
+`sudo nmap -sS -T1 -D RND:10 --source-port 53 -f --data-length {{16}} -Pn -n {{ip_of_host}}`
