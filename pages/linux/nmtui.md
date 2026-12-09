@@ -9,15 +9,15 @@
 
 `nmtui`
 
-- Activate or deactivate a connection:
+- List available connections, with the option to activate or deactivate them:
 
 `nmtui connect`
 
-- Connect to a specific network:
+- Connect to a given network:
 
 `nmtui connect {{name|uuid|device|ssid}}`
 
-- Add, edit, or delete a connection:
+- Add, edit, or delete connections:
 
 `nmtui edit`
 
