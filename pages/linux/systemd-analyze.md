@@ -28,6 +28,10 @@
 
 `systemd-analyze security`
 
+- Verify a unit file, reporting any errors or warnings in it:
+
+
+
 - View all udev rules together without showing comments:
 
 `systemd-analyze cat-config udev/rules.d --tldr`
