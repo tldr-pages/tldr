@@ -1,7 +1,7 @@
 # calligrastage
 
 > Aplikasi presentasi, bagian dari Calligra.
-> Lihat juga: `calligraflow`, `calligrawords`, `calligrasheets`.
+> Lihat juga: `calligraflow`, `calligrasheets`, `calligrawords`, `karbon`.
 > Informasi lebih lanjut: <https://manned.org/calligrastage>.
 
 - Buka aplikasi presentasi:

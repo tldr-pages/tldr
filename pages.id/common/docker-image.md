@@ -1,7 +1,7 @@
 # docker image
 
 > Atur kumpulan citra Docker.
-> Lihat juga: `docker build`, `docker image pull`, `docker image rm`.
+> Lihat juga: `docker build`.
 > Informasi lebih lanjut: <https://docs.docker.com/reference/cli/docker/image/>.
 
 - Tampilkan daftar citra Docker yang terpasang dalam lokal:

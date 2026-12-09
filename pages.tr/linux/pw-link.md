@@ -5,7 +5,7 @@
 
 - Tüm ses çıktı ve girdi portlarını sırala:
 
-`pw-link --output --input'`
+`pw-link --output --input`
 
 - Çıktı ve girdi portları arasında bir bağlantı yarat:
 
