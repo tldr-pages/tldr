@@ -1,6 +1,7 @@
 # planmaker
 
 > SoftMaker Office의 스프레드시트 애플리케이션.
+> 관련 항목: `basicmaker`, `presentations`, `textmaker`.
 > 더 많은 정보: <https://help.softmaker.com/planmaker2026/en/index.html>.
 
 - 스프레드시트 애플리케이션 실행(파일 경로를 생략하면 새로운 빈 문서 생성):

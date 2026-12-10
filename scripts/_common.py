@@ -9,7 +9,6 @@ from enum import Enum
 from pathlib import Path
 from typing import Optional
 from unittest.mock import patch
-import shutil
 import os
 import argparse
 import subprocess
@@ -153,33 +152,26 @@ def get_pages_dirs(root: Path) -> list[Path]:
     ]
 
 
-def test_get_pages_dirs():
-    # Create temporary directories with names starting with "pages"
+def test_get_pages_dirs(tmp_path):
+    root = tmp_path
 
-    root = Path("test_root")
-
-    shutil.rmtree(root, True)
-
-    root.mkdir(exist_ok=True)
-
-    # Create temporary directories with names that do not start with "pages"
-    (root / "other_dir_1").mkdir(exist_ok=True)
-    (root / "other_dir_2").mkdir(exist_ok=True)
+    # Create directories with names that do not start with "pages"
+    (root / "other_dir_1").mkdir()
+    (root / "other_dir_2").mkdir()
 
     # Call the function and verify that it returns an empty list
     result = get_pages_dirs(root)
     assert result == []
 
-    (root / "pages").mkdir(exist_ok=True)
-    (root / "pages.fr").mkdir(exist_ok=True)
-    (root / "other_dir").mkdir(exist_ok=True)
+    # Create directories with names starting with "pages"
+    (root / "pages").mkdir()
+    (root / "pages.fr").mkdir()
+    (root / "other_dir").mkdir()
 
     # Call the function and verify the result
     result = get_pages_dirs(root)
     expected = [root / "pages", root / "pages.fr"]
-    assert result.sort() == expected.sort()  # the order differs on Unix / macOS
-
-    shutil.rmtree(root, True)
+    assert sorted(result) == sorted(expected)  # the order differs on Unix / macOS
 
 
 def get_target_paths(
@@ -213,30 +205,20 @@ def get_target_paths(
     return target_paths
 
 
-def test_get_target_paths():
-    root = Path("test_root")
+def test_get_target_paths(tmp_path):
+    root = tmp_path
 
-    shutil.rmtree(root, True)
+    (root / "pages" / "common").mkdir(parents=True)
+    (root / "pages.fr" / "common").mkdir(parents=True)
 
-    root.mkdir(exist_ok=True)
-
-    (root / "pages" / "common").mkdir(parents=True, exist_ok=True)
-    (root / "pages.fr" / "common").mkdir(parents=True, exist_ok=True)
-
-    file_path = root / "pages" / "common" / "tldr.md"
-    with open(file_path, "w"):
-        pass
-
-    file_path = root / "pages.fr" / "common" / "tldr.md"
-    with open(file_path, "w"):
-        pass
+    (root / "pages" / "common" / "tldr.md").touch()
+    (root / "pages.fr" / "common" / "tldr.md").touch()
 
     target_paths = get_target_paths("common/tldr", get_pages_dirs(root))
-    for path in target_paths:
-        rel_path = "/".join(path.parts[-3:])
-        print(rel_path)
-
-    shutil.rmtree(root, True)
+    assert target_paths == [
+        root / "pages" / "common" / "tldr.md",
+        root / "pages.fr" / "common" / "tldr.md",
+    ]
 
 
 def get_locale(path: Path) -> str:
