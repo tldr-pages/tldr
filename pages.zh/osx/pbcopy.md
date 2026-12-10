@@ -6,8 +6,8 @@
 
 - 将文件的内容放入剪贴板：
 
-`pbcopy < {{路径/到/文件}}`
+`pbcopy <{{路径/到/文件}}`
 
 - 将命令的执行结果放入剪贴板：
 
-`find . -type t -name "*.png" | pbcopy`
+`find . -type f -name "*.png" | pbcopy`

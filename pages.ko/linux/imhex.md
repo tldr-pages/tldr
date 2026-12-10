@@ -1,7 +1,7 @@
 # imhex
 
 > 리버스 엔지니어링과 프로그래밍을 위한 Hex 편집기.
-> 더 많은 정보: <https://docs.werwolv.net/imhex/>.
+> 더 많은 정보: <https://docs.werwolv.net/imhex>.
 
 - ImHex에서 파일 열기:
 
@@ -27,6 +27,6 @@
 
 `imhex --hexdump {{경로/대상/파일}}`
 
-- 버전 정보 표시:
+- 버전 표시:
 
 `imhex --version`

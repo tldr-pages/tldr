@@ -8,14 +8,14 @@
 
 `amass {{intel|enum}} {{opties}}`
 
-- Toon de generieke help pagina:
+- Toon de help:
 
 `amass -help`
 
-- Toon de help pagina van een subcommando:
+- Toon de helppagina van een subcommando:
 
 `amass {{intel|enum}} -help`
 
-- Toon de huidige versie:
+- Toon de versie:
 
 `amass -version`

@@ -5,7 +5,7 @@
 
 - 여러 JSON 파일의 객체 데이터를 헤더와 큰따옴표가 포함된 CSV 파일로 변환 (`-oh`):
 
-`trdsql -ocsv -oh "SELECT * FROM {{경로/대상/directory/*.json}}" | sed 's/\([^,]*\)/"&"/g' > {{경로/대상/파일.csv}}`
+`trdsql -ocsv -oh "SELECT * FROM {{경로/대상/directory/*.json}}" | sed 's/\([^,]*\)/"&"/g' >{{경로/대상/파일.csv}}`
 
 - JSON 리스트를 테이블로 해석하고 내부 객체의 필드를 열로 사용 (`경로/대상/파일.json: {"list":[{"age":"26","name":"Tanaka"}]}`):
 
@@ -25,7 +25,7 @@
 
 - CSV 파일의 데이터를 사용하여 MySQL 데이터베이스에 테이블 생성:
 
-`trdsql -driver mysql -dsn "{{사용자명}}:{{비밀번호}}@{{호스트명}}/{{데이터베이스}}" -ih "CREATE TABLE {{테이블}} ({{열1}} int, {{열2}} varchar(20)) AS SELECT {{열3}} AS {{열1}},{{열2}} FROM {{경로/대상/헤더_파일.csv}}"`
+`trdsql -driver mysql -dsn "{{사용자_이름}}:{{비밀번호}}@{{호스트명}}/{{데이터베이스}}" -ih "CREATE TABLE {{테이블}} ({{열1}} int, {{열2}} varchar(20)) AS SELECT {{열3}} AS {{열1}},{{열2}} FROM {{경로/대상/헤더_파일.csv}}"`
 
 - 압축된 로그 파일의 데이터 표시:
 

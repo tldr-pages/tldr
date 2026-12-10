@@ -9,11 +9,11 @@
 
 - Baixa um runtime do Simulador:
 
-`xcodes runtimes download {{nome-do-runtime}}`
+`xcodes runtimes download {{nome_do_runtime}}`
 
 - Baixa e instala um runtime do Simulador:
 
-`xcodes runtimes install {{nome-do-runtime}}`
+`xcodes runtimes install {{nome_do_runtime}}`
 
 - Baixa/instala um runtime do Simulador para a versão iOS/watchOS/tvOS/visionOS especificada (diferencia maiúsculo de minúsculo):
 
@@ -21,7 +21,7 @@
 
 - Define um local específico para onde o pacote do runtime será baixado primeiro (o padrão é `~/Downloads`):
 
-`xcodes runtimes {{download|install}} {{nome_runtime}} --directory {{caminho/para/diretório}}`
+`xcodes runtimes {{download|install}} {{nome_runtime}} --directory {{caminho/para/diretorio}}`
 
 - Não exclui o pacote baixado quando o Simulador é instalado com sucesso:
 

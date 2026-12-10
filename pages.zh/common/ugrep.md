@@ -21,13 +21,13 @@
 
 - 模糊搜索文件，允许模式中多达 3 个额外、缺失或不匹配的字符：
 
-`ugrep {{[-Z|--fuzzy=]}}{{3}} "{{search_pattern}}"`
+`ugrep {{[-Z|--fuzzy=]}}3 "{{search_pattern}}"`
 
 - 也递归搜索压缩文件、Zip 和 `.tar` 存档：
 
 `ugrep {{[-z|--decompress]}} "{{search_pattern}}"`
 
-- 仅搜索文件名匹配特定 glob 模式的文件：
+- 仅搜索文件名匹配特定 `glob` 模式的文件：
 
 `ugrep {{[-g |--glob=]}}"{{glob_pattern}}" "{{search_pattern}}"`
 

@@ -3,7 +3,7 @@
 > Ultrasnelle bestandszoeker met interactieve TUI.
 > Meer informatie: <https://github.com/Genivia/ugrep#man-page>.
 
-- Open een interactieve TUI om recursief bestanden te zoeken (`<Ctrl z>` voor hulp):
+- Open een interactieve TUI om recursief bestanden in de huidige map te zoeken (`<Ctrl z>` voor hulp):
 
 `ugrep {{[-Q|--query]}}`
 
@@ -21,13 +21,13 @@
 
 - Zoek "fuzzy" met maximaal 3 extra, missende of verwisselende karakters in het patroon:
 
-`ugrep {{[-Z|--fuzzy=]}}{{3}} "{{zoekpatroon}}"`
+`ugrep {{[-Z|--fuzzy=]}}3 "{{zoekpatroon}}"`
 
-- Zoek passende gecomprimeerde bestanden, zip en `.tar` archieven recursief in de huidige map:
+- Doorzoek ook gecomprimeerde bestanden, zip- en `.tar`-archieven recursief:
 
 `ugrep {{[-z|--decompress]}} "{{zoekpatroon}}"`
 
-- Zoek alleen naar bestanden met namen die overeenkomen met een specifieke glob patroon:
+- Zoek alleen naar bestanden met namen die overeenkomen met een specifiek `glob`-patroon:
 
 `ugrep {{[-g |--glob=]}}"{{glob_patroon}}" "{{zoekpatroon}}"`
 

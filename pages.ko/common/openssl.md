@@ -6,7 +6,7 @@
 
 - 개인 키 생성 및 AES-256으로 출력 파일 암호화:
 
-`openssl genpkey -algorithm {{rsa|ec}} -out {{경로/대상/개인키.key}} -aes256`
+`openssl genpkey -algorithm {{rsa|ed25519|...}} -out {{경로/대상/개인키.key}} -aes256`
 
 - `rsa`를 사용해 개인키(`private.key`)로부터 공개 키 생성:
 
@@ -18,7 +18,7 @@
 
 - 인증서를 `.pem` 또는 `.der` 형식으로 변환:
 
-`openssl x509 -in {{경로/대상/인증서.crt}} -out {{경로/대상/인증서.pem|경로/대상/인증서.der}} -outform {{pem|der}}`
+`openssl x509 -in {{경로/대상/인증서.crt}} -out {{경로/대상/인증서}}.{{pem|der}} -outform {{pem|der}}`
 
 - 인증서 상세 정보 확인:
 
@@ -32,6 +32,6 @@
 
 `openssl help`
 
-- 버전 정보 표시:
+- 버전 표시:
 
 `openssl version`

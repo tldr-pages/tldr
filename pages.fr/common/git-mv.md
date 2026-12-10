@@ -1,16 +1,16 @@
 # git mv
 
-> Déplacer ou renommer des fichiers inscrits dans l'index.
+> Déplace ou renomme des fichiers et met à jour l'index Git.
 > Plus d'informations : <https://git-scm.com/docs/git-mv>.
 
-- Déplace les fichiers dans l'index Git, valide au prochain commit :
+- Déplace un fichier dans le dépôt et ajoute le déplacement à la prochaine validation :
 
-`git mv {{chemin/vers/fichier}} {{new/path/to/file}}`
+`git mv {{chemin/vers/fichier}} {{chemin/vers/destination}}`
 
-- Renome un fichier et met a jour l'index, valide au prochain commit :
+- Renomme un fichier ou un répertoire et ajoute le renommage à la prochaine validation :
 
-`git mv {{filename}} {{new_filename}}`
+`git mv {{chemin/vers/fichier_ou_répertoire}} {{chemin/vers/destination}}`
 
-- Force l'écrasement d'un fichier :
+- Écrase le fichier ou le répertoire situé dans le chemin de destination s’il existe déjà :
 
-`git mv {{[-f|--force]}} {{file}} {{cible}}`
+`git mv {{[-f|--force]}} {{chemin/vers/fichier_ou_répertoire}} {{chemin/vers/destination}}`

@@ -7,7 +7,7 @@
 
 - Abre un archivo o directorio:
 
-`atom {{ruta/a/archivo_o_directorio}}`
+`atom {{ruta/al/archivo_o_directorio}}`
 
 - Abre un archivo o directorio en una ventana nueva:
 
@@ -21,7 +21,7 @@
 
 `atom --safe`
 
-- Evitar que Atom se bifurque en segundo plano, manteniendo Atom unido al terminal:
+- Evita que Atom se bifurque en segundo plano, manteniendo Atom unido al terminal:
 
 `atom {{[-f|--foreground]}}`
 

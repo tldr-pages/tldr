@@ -2,16 +2,15 @@
 
 > Mit der Arch Linux Paketdatenbank arbeiten.
 > Verschiedene Attribute von installierten Paketen bearbeiten.
-> Siehe auch: `pacman`.
 > Weitere Informationen: <https://manned.org/pacman.8>.
 
 - Markiere ein Paket als implizit installiert:
 
-`sudo pacman -D --asdeps {{paketname}}`
+`sudo pacman -D --asdeps {{paket}}`
 
 - Markiere ein Paket als explizit installiert:
 
-`sudo pacman -D --asexplicit {{paketname}}`
+`sudo pacman -D --asexplicit {{paket}}`
 
 - Überprüfe, dass alle Paketabhängigkeiten installiert sind:
 
