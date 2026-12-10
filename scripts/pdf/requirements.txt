@@ -1,2 +1,3 @@
 markdown
 weasyprint
+pypdf
