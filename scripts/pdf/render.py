@@ -21,9 +21,9 @@ from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime
 from io import BytesIO
 
-from pypdf import PdfReader, PdfWriter
-from pypdf.generic import Fit
+from pikepdf import ObjectStreamMode, OutlineItem, PageLocation, Pdf
 from weasyprint import CSS, HTML
+from weasyprint.text.fonts import FontConfiguration
 
 PAGE_BREAK = '<p style="page-break-before: always" ></p>'
 
@@ -65,13 +65,19 @@ def collect_items(loc, platform):
 
 def split_items(items, chunk_count):
     """Split the items in `chunk_count` consecutive chunks of (nearly) equal size."""
+    if not items:
+        return [items]
     size = math.ceil(len(items) / chunk_count)
     return [items[i : i + size] for i in range(0, len(items), size)]
 
 
-def render_chunk(items, cover, csslist):
+def render_chunk(items, cover, csslist, first=True, last=True):
     """Render the items to a PDF. Returns the PDF, its bookmark tree and the number of
-    top-level bookmarks that continue a directory started in a previous chunk."""
+    top-level bookmarks that continue a directory started in a previous chunk.
+
+    Every page is followed by a page break. To get the same layout as a single process, the break
+    between two chunks is moved from the end of a chunk to the start of the next one: otherwise the
+    end of a chunk would get an extra empty page."""
     # Reuse a single Markdown instance: markdown.markdown() builds a new one on every call, which is
     # slow when converting line by line. reset() restores it to a clean state between lines.
     md_converter = markdown.Markdown()
@@ -79,6 +85,8 @@ def render_chunk(items, cover, csslist):
     html = ['<!doctype html><html><head><meta charset="utf-8"></head><body>']
     if cover:
         html.append(cover)
+    elif not first:
+        html.append(PAGE_BREAK)
 
     # Pages that are listed before the first directory title belong to a directory that started
     # in the previous chunk, so their bookmarks have no parent in this chunk.
@@ -89,7 +97,8 @@ def render_chunk(items, cover, csslist):
         if item[0] == "dir":
             seen_dir = True
             # Required string to create directory title pages
-            html.append("<h1 class=title-dir>" + item[1].capitalize() + "</h1>" + PAGE_BREAK)
+            html.append("<h1 class=title-dir>" + item[1].capitalize() + "</h1>")
+            html.append(PAGE_BREAK)
             continue
 
         _, operating_sys, md, page_number = item
@@ -110,69 +119,85 @@ def render_chunk(items, cover, csslist):
         html.append(PAGE_BREAK)
         print(f"Rendered page {page_number} of the directory {operating_sys}", flush=True)
 
+    if not last:
+        assert html[-1] == PAGE_BREAK
+        html.pop()
     html.append("</body></html>")
 
+    # The same font configuration has to be used for the stylesheets and the rendering,
+    # otherwise the fonts that are loaded with @font-face are not available.
+    font_config = FontConfiguration()
     document = HTML(string="".join(html)).render(
-        stylesheets=[CSS(filename=css) for css in csslist]
+        stylesheets=[CSS(filename=css, font_config=font_config) for css in csslist],
+        font_config=font_config,
     )
     return document.write_pdf(), document.make_bookmark_tree(), continued
 
 
-def add_bookmarks(writer, nodes, parent, page_offset, page_heights):
-    """Recursively add WeasyPrint bookmark nodes to the outline of the merged PDF.
-    Returns the number of bookmarks added."""
-    count = 0
+def build_outline(nodes, page_heights, page_offset):
+    """Convert WeasyPrint bookmark nodes to pikepdf outline items.
+    Returns a list of items; the page positions are made absolute with `page_offset`."""
+    items = []
     for label, (page, x, y), children, _state in nodes:
-        top = page_heights[page] - y * PX_TO_PT
-        item = writer.add_outline_item(
-            label, page_offset + page, parent=parent, fit=Fit.xyz(x * PX_TO_PT, top, None)
+        item = OutlineItem(
+            label,
+            page_offset + page,
+            PageLocation.XYZ,
+            left=x * PX_TO_PT,
+            top=page_heights[page] - y * PX_TO_PT,
         )
-        count += 1 + add_bookmarks(writer, children, item, page_offset, page_heights)
-    return count
+        item.children.extend(build_outline(children, page_heights, page_offset))
+        items.append(item)
+    return items
 
 
 def count_bookmarks(nodes):
     return sum(1 + count_bookmarks(children) for _, _, children, _ in nodes)
 
 
+def count_outline(items):
+    return sum(1 + count_outline(item.children) for item in items)
+
+
 def merge_chunks(results):
     """Merge the rendered chunks into one PDF and rebuild the bookmark hierarchy."""
-    writer = PdfWriter()
-    expected_bookmarks = 0
-    added_bookmarks = 0
+    merged = Pdf.new()
+    sources = []  # the source PDFs have to stay open until the merged PDF is saved
+    root = []  # top-level items of the outline
     directory_item = None  # outline item of the directory that is currently being processed
+    expected_bookmarks = 0
 
     for pdf, tree, continued in results:
-        reader = PdfReader(BytesIO(pdf))
-        page_offset = len(writer.pages)
-        writer.append(reader, import_outline=False)
-        page_heights = [float(page.mediabox.height) for page in reader.pages]
+        source = Pdf.open(BytesIO(pdf))
+        sources.append(source)
+        page_offset = len(merged.pages)
+        merged.pages.extend(source.pages)
+        page_heights = [float(page.mediabox[3]) - float(page.mediabox[1]) for page in source.pages]
 
         expected_bookmarks += count_bookmarks(tree)
 
         # Bookmarks of pages in a directory that started in a previous chunk
-        added_bookmarks += add_bookmarks(
-            writer, tree[:continued], directory_item, page_offset, page_heights
-        )
-        # Every remaining top-level bookmark is the title of a directory (or the book).
-        for node in tree[continued:]:
-            directory_item = writer.add_outline_item(
-                node[0],
-                page_offset + node[1][0],
-                fit=Fit.xyz(node[1][1] * PX_TO_PT, page_heights[node[1][0]] - node[1][2] * PX_TO_PT, None),
-            )
-            added_bookmarks += 1 + add_bookmarks(
-                writer, node[2], directory_item, page_offset, page_heights
-            )
+        continuation = build_outline(tree[:continued], page_heights, page_offset)
+        if continuation:
+            # A chunk can only continue a directory if a previous chunk started it.
+            assert directory_item is not None
+            directory_item.children.extend(continuation)
 
-    if added_bookmarks != expected_bookmarks:
-        raise RuntimeError(
-            f"Merging lost bookmarks: expected {expected_bookmarks}, got {added_bookmarks}"
-        )
+        # Every remaining top-level bookmark is the title of a directory (or the book).
+        for item in build_outline(tree[continued:], page_heights, page_offset):
+            root.append(item)
+            directory_item = item
+
+    total = count_outline(root)
+    if total != expected_bookmarks:
+        raise RuntimeError(f"Merging lost bookmarks: expected {expected_bookmarks}, got {total}")
+
+    with merged.open_outline() as outline:
+        outline.root.extend(root)
 
     output = BytesIO()
-    writer.write(output)
-    return output.getvalue(), len(writer.pages)
+    merged.save(output, object_stream_mode=ObjectStreamMode.generate)
+    return output.getvalue(), len(merged.pages)
 
 
 def main(loc, colorscheme, output_filename, platform, jobs):
@@ -202,15 +227,23 @@ def main(loc, colorscheme, output_filename, platform, jobs):
     else:
         with ProcessPoolExecutor(max_workers=len(chunks)) as executor:
             futures = [
-                executor.submit(render_chunk, chunk, cover if index == 0 else None, csslist)
+                executor.submit(
+                    render_chunk,
+                    chunk,
+                    cover if index == 0 else None,
+                    csslist,
+                    index == 0,
+                    index == len(chunks) - 1,
+                )
                 for index, chunk in enumerate(chunks)
             ]
             # result() re-raises any exception of a worker, which aborts the build.
             results = [future.result() for future in futures]
         print("\nMerging the PDFs...", flush=True)
         pdf, page_count = merge_chunks(results)
-        if page_count != sum(len(PdfReader(BytesIO(r[0])).pages) for r in results):
-            raise RuntimeError("Merging lost pages")
+        expected_pages = sum(len(Pdf.open(BytesIO(r[0])).pages) for r in results)
+        if page_count != expected_pages:
+            raise RuntimeError(f"Merging lost pages: expected {expected_pages}, got {page_count}")
 
     with open(output_filename, "wb") as out:
         out.write(pdf)
