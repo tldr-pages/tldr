@@ -28,8 +28,12 @@ def main(loc, colorscheme, output_filename, platform):
     if colorscheme != "basic":
         csslist.append(f"{colorscheme}.css")
 
-    # A string that stores all pages in HTML format
-    html = (
+    # Reuse a single Markdown instance: markdown.markdown() builds a new one on every call, which is
+    # slow when converting line by line. reset() restores it to a clean state between lines.
+    md_converter = markdown.Markdown()
+
+    # The HTML of all pages, as a list of chunks that are joined once at the end
+    html = [
         '<!doctype html><html><head><meta charset="utf-8"></head>'
         + "<body><h1 class=title-main>tldr pages book</h1>"
         + "<div class=title-sub>Simplified and community-driven man pages</div>"
@@ -39,7 +43,7 @@ def main(loc, colorscheme, output_filename, platform):
         + "<div class=title-sub>Website: <a href=https://tldr.sh>https://tldr.sh</a></div><br>"
         + "<div class=title-sub>GitHub: <a href=https://github.com/tldr-pages/tldr>https://github.com/tldr-pages/tldr</a></div><br>"
         + '<p style="page-break-before: always" ></p>'
-    )
+    ]
 
     # Writing names of all directories inside 'pages' to a list
     for operating_sys in sorted(os.listdir(loc)):
@@ -47,7 +51,7 @@ def main(loc, colorscheme, output_filename, platform):
             continue
 
         # Required string to create directory title pages
-        html += (
+        html.append(
             "<h1 class=title-dir>"
             + operating_sys.capitalize()
             + "</h1>"
@@ -66,18 +70,19 @@ def main(loc, colorscheme, output_filename, platform):
                 for line in text:
                     if line.startswith(">"):
                         line = "####" + line[1:]
-                    html += markdown.markdown(line)
-            html += '<p style="page-break-before: always" ></p>'
+                    md_converter.reset()
+                    html.append(md_converter.convert(line))
+            html.append('<p style="page-break-before: always" ></p>')
             print(f"Rendered page {page_number} of the directory {operating_sys}")
 
-    html += "</body></html>"
+    html.append("</body></html>")
 
     # Writing the PDF to disk
     if platform:
         output_filename = f"{output_filename[:-4]}-{'+'.join(platform)}.pdf"
 
     print("\nConverting all pages to PDF...")
-    HTML(string=html).write_pdf(output_filename, stylesheets=csslist)
+    HTML(string="".join(html)).write_pdf(output_filename, stylesheets=csslist)
 
     if os.path.exists(output_filename):
         print(f"\nCreated {output_filename} in the current directory!\n")
