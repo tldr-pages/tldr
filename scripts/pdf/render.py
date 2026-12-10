@@ -117,7 +117,9 @@ def render_chunk(items, cover, csslist, first=True, last=True):
                 md_converter.reset()
                 html.append(md_converter.convert(line))
         html.append(PAGE_BREAK)
-        print(f"Rendered page {page_number} of the directory {operating_sys}", flush=True)
+        print(
+            f"Rendered page {page_number} of the directory {operating_sys}", flush=True
+        )
 
     if not last:
         assert html[-1] == PAGE_BREAK
@@ -164,7 +166,8 @@ def merge_chunks(results):
     merged = Pdf.new()
     sources = []  # the source PDFs have to stay open until the merged PDF is saved
     root = []  # top-level items of the outline
-    directory_item = None  # outline item of the directory that is currently being processed
+    # outline item of the directory that is currently being processed
+    directory_item = None
     expected_bookmarks = 0
 
     for pdf, tree, continued in results:
@@ -172,7 +175,9 @@ def merge_chunks(results):
         sources.append(source)
         page_offset = len(merged.pages)
         merged.pages.extend(source.pages)
-        page_heights = [float(page.mediabox[3]) - float(page.mediabox[1]) for page in source.pages]
+        page_heights = [
+            float(page.mediabox[3]) - float(page.mediabox[1]) for page in source.pages
+        ]
 
         expected_bookmarks += count_bookmarks(tree)
 
@@ -190,7 +195,9 @@ def merge_chunks(results):
 
     total = count_outline(root)
     if total != expected_bookmarks:
-        raise RuntimeError(f"Merging lost bookmarks: expected {expected_bookmarks}, got {total}")
+        raise RuntimeError(
+            f"Merging lost bookmarks: expected {expected_bookmarks}, got {total}"
+        )
 
     with merged.open_outline() as outline:
         outline.root.extend(root)
@@ -221,7 +228,9 @@ def main(loc, colorscheme, output_filename, platform, jobs):
     if platform:
         output_filename = f"{output_filename[:-4]}-{'+'.join(platform)}.pdf"
 
-    print(f"\nConverting all pages to PDF using {len(chunks)} process(es)...", flush=True)
+    print(
+        f"\nConverting all pages to PDF using {len(chunks)} process(es)...", flush=True
+    )
     if len(chunks) == 1:
         pdf, _, _ = render_chunk(chunks[0], cover, csslist)
     else:
@@ -243,7 +252,9 @@ def main(loc, colorscheme, output_filename, platform, jobs):
         pdf, page_count = merge_chunks(results)
         expected_pages = sum(len(Pdf.open(BytesIO(r[0])).pages) for r in results)
         if page_count != expected_pages:
-            raise RuntimeError(f"Merging lost pages: expected {expected_pages}, got {page_count}")
+            raise RuntimeError(
+                f"Merging lost pages: expected {expected_pages}, got {page_count}"
+            )
 
     with open(output_filename, "wb") as out:
         out.write(pdf)
