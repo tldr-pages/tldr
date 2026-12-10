@@ -9,8 +9,8 @@
 
 - 신호를 받았을 때 명령 실행:
 
-`trap 'echo "신호 {{SIGHUP}} 수신"' {{HUP}}`
+`trap 'echo "신호 {{SIGHUP}} 수신"' {{[HUP|SIGHUP]}}`
 
 - 명령 제거:
 
-`trap - {{HUP}} {{INT}}`
+`trap - {{[HUP|SIGHUP]}} {{[INT|SIGINT]}}`

@@ -5,11 +5,11 @@
 
 - 从 nixpkgs 向默认配置集中安装软件包：
 
-`nix profile install {{nixpkgs#软件包1 nixpkgs#软件包2 ...}}`
+`nix profile add {{nixpkgs#软件包1 nixpkgs#软件包2 ...}}`
 
 - 将 GitHub 上某个 flake 中的软件包安装到自定义配置集：
 
-`nix profile install {{github:作者/仓库/软件包}} --profile {{目录路径}}`
+`nix profile add {{github:作者/仓库/软件包}} --profile {{目录路径}}`
 
 - 列出默认配置集中当前已安装的软件包：
 
@@ -21,7 +21,7 @@
 
 - 将默认配置集中的软件包升级到最新可用版本：
 
-`nix profile upgrade`
+`nix profile upgrade --all`
 
 - 回滚（撤销）默认配置集上的最近一次操作：
 
