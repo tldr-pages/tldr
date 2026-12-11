@@ -1,6 +1,7 @@
 # apt depends
 
 > Show a listing of each dependency a package has and all the possible other packages that can fulfill that dependency.
+> See also: `apt rdepends`.
 > More information: <https://manned.org/apt-cache.8>.
 
 - Display all dependencies for a specific package:
