@@ -1,13 +1,13 @@
 # git remote
 
-> Gerencia repositórios monitorados ("remotes").
+> Gerencia o conjunto de repositórios monitorados ("remotes").
 > Mais informações: <https://git-scm.com/docs/git-remote>.
 
-- Lista remotes existentes com seus nomes e URLs:
+- Lista os remotes existentes com seus nomes e URLs:
 
 `git remote {{[-v|--verbose]}}`
 
-- Mostra infomação de um remote específico:
+- Mostra informações sobre um remote:
 
 `git remote show {{nome_do_remote}}`
 
@@ -18,6 +18,10 @@
 - Muda a URL de um remote (use `--add` para manter a URL existente):
 
 `git remote set-url {{nome_do_remote}} {{nova_url}}`
+
+- Define um remote de envio (push) diferente do remote de busca (fetch):
+
+`git remote set-url {{nome_do_remote}} {{nova_url}} --push`
 
 - Mostra a URL de um remote:
 

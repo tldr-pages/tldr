@@ -14,7 +14,7 @@
 
 - Make a request with a custom user agent:
 
-`lwp-request -H 'User-Agent: {{user_agent}} -m {{METHOD}} {{http://example.com/some/path}}`
+`lwp-request -H 'User-Agent: {{user_agent}}' -m {{METHOD}} {{http://example.com/some/path}}`
 
 - Make a request with HTTP authentication:
 

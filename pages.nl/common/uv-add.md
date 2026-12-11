@@ -14,7 +14,7 @@
 
 - Voeg een pakket toe met een versievereiste:
 
-`uv add {{pakket>=1.2.3}}`
+`uv add "{{pakket>=1.2.3}}"`
 
 - Voeg pakketten toe aan een optionele afhankelijkheidsgroep, die wordt opgenomen wanneer ze worden gepubliceerd:
 

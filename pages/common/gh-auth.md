@@ -23,7 +23,7 @@
 
 `gh auth login {{[-h|--hostname]}} {{github.example.com}}`
 
-- Refresh the session to ensure authentication credentials have the correct minimum scopes (removes additional scopes requested previously):
+- Refresh stored credentials while keeping previously added scopes:
 
 `gh auth refresh`
 
