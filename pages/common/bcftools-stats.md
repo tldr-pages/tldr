@@ -6,7 +6,7 @@
 
 - Generate statistics for a file and save them:
 
-`bcftools stats {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}`
+`bcftools stats {{path/to/input.vcf.gz}} >{{path/to/stats.txt}}`
 
 - Display the summary numbers (samples, records, SNPs, indels, etc.):
 
@@ -14,19 +14,19 @@
 
 - Include per-sample statistics for all samples:
 
-`bcftools stats {{[-s|--samples]}} - {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}`
+`bcftools stats {{[-s|--samples]}} - {{path/to/input.vcf.gz}} >{{path/to/stats.txt}}`
 
 - Compare two indexed files, reporting statistics for shared and unique sites:
 
-`bcftools stats {{path/to/a.vcf.gz}} {{path/to/b.vcf.gz}} > {{path/to/stats.txt}}`
+`bcftools stats {{path/to/a.vcf.gz}} {{path/to/b.vcf.gz}} >{{path/to/stats.txt}}`
 
 - Generate statistics only for sites whose `FILTER` column is `PASS`:
 
-`bcftools stats {{[-f|--apply-filters]}} PASS {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}`
+`bcftools stats {{[-f|--apply-filters]}} PASS {{path/to/input.vcf.gz}} >{{path/to/stats.txt}}`
 
 - Generate statistics with a reference genome to report indel context:
 
-`bcftools stats {{[-F|--fasta-ref]}} {{path/to/reference.fa}} {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}`
+`bcftools stats {{[-F|--fasta-ref]}} {{path/to/reference.fa}} {{path/to/input.vcf.gz}} >{{path/to/stats.txt}}`
 
 - Plot the statistics into a directory of charts:
 
