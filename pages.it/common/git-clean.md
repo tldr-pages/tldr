@@ -1,28 +1,32 @@
 # git clean
 
-> Elimina i file non tracciati dall'albero di lavoro.
+> Elimina i file non tracciati da Git dall'albero di lavoro.
 > Maggiori informazioni: <https://git-scm.com/docs/git-clean>.
 
-- Elimina i file che non sono tracciati da Git:
-
-`git clean`
-
-- Elimina in modo interattivo i file non tracciati da Git:
+- Elimina in modo interattivo i file non tracciati:
 
 `git clean {{[-i|--interactive]}}`
 
-- Mostra quali file non tracciati sarebbero eliminati, senza però eliminarli davvero:
+- Simula la pulizia, mostrando quali file verrebbero eliminati:
 
 `git clean {{[-n|--dry-run]}}`
 
-- Forza l'eliminazione dei file non tracciati da Git:
+- Forza l'eliminazione immediata di tutti i file non tracciati:
 
 `git clean {{[-f|--force]}}`
 
-- Forza l'eliminazione delle directory non tracciate da Git:
+- Elimina le [d]irectory non tracciate:
 
 `git clean {{[-f|--force]}} -d`
 
-- Elimina i file non tracciati, compresi quelli da ignorare elencati in `.gitignore` e `.git/info/exclude`:
+- Elimina solo i file non tracciati che corrispondono a percorsi o pattern `glob` specifici:
 
-`git clean -x`
+`git clean {{[-f|--force]}} -- {{percorso/della/directory}} '{{*.ext}}'`
+
+- Elimina i file non tracciati tranne quelli che corrispondono ai pattern indicati:
+
+`git clean {{[-f|--force]}} {{[-e|--exclude]}} '{{*.ext}}' {{[-e|--exclude]}} {{percorso/della/directory}}/`
+
+- Elimina i file non tracciati e quelli esclusi (elencati in `.gitignore` e `.git/info/exclude`):
+
+`git clean {{[-f|--force]}} -x`
