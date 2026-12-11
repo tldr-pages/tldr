@@ -3,30 +3,34 @@
 > L'interprete dei comandi di Windows.
 > Maggiori informazioni: <https://learn.microsoft.com/windows-server/administration/windows-commands/cmd>.
 
-- Lancia una nuova istanza dell'interprete dei comandi:
+- Avvia una sessione di shell interattiva:
 
 `cmd`
 
-- Esegue il comando specificato e poi esce:
+- Esegui [c]omandi specifici:
 
 `cmd /c {{echo cmd è eseguito}}`
 
-- Esegue il comando specificato e poi apre una shell interattiva:
+- Esegui uno script specifico:
+
+`cmd {{percorso\dello\script.bat}}`
+
+- Esegui comandi specifici e poi apri una shell interattiva:
 
 `cmd /k {{echo cmd è eseguito}}`
 
-- Disabilita l'uso di `echo` nell'output di un comando:
+- Avvia una sessione di shell interattiva con `echo` disabilitato nell'output dei comandi:
 
 `cmd /q`
 
-- Abilita o disabilita le estensioni ai comandi:
-
-`cmd /e:{{on|off}}`
-
-- Abilita o disabilita l'espansione delle variabili d'ambiente:
+- Avvia una sessione di shell interattiva con l'espansione ritardata delle [v]ariabili abilitata o disabilitata:
 
 `cmd /v:{{on|off}}`
 
-- Forza l'encoding delle stringhe in Unicode per l'output:
+- Avvia una sessione di shell interattiva con le [e]stensioni dei comandi abilitate o disabilitate:
+
+`cmd /e:{{on|off}}`
+
+- Avvia una sessione di shell interattiva usando la codifica [u]nicode:
 
 `cmd /u`

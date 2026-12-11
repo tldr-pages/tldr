@@ -1,21 +1,37 @@
 # choco
 
-> Interfaccia a linea di comando per il gestore pacchetti Chocolatey.
-> Alcuni sottocomandi come `install` hanno la loro documentazione.
+> Il gestore di pacchetti Chocolatey.
+> Alcuni sottocomandi come `install`, `upgrade`, `pin`, ecc. hanno la propria documentazione.
 > Maggiori informazioni: <https://docs.chocolatey.org/en-us/choco/commands/>.
 
-- Esegui comandi Chocolatey:
+- Installa un pacchetto:
 
-`choco {{comando}}`
+`choco install {{nome_pacchetto}}`
 
-- Mostra l'aiuto:
+- Aggiorna uno specifico pacchetto installato:
 
-`choco -?`
+`choco upgrade {{nome_pacchetto}}`
 
-- Guarda il messaggio d'aiuto di un comando specifico:
+- Aggiorna tutti i pacchetti obsoleti confermando automaticamente tutte le richieste:
 
-`choco {{command}} -?`
+`choco upgrade all {{[-y|--yes]}}`
 
-- Mostra la versione:
+- Disinstalla un pacchetto confermando automaticamente tutte le richieste:
 
-`choco --version`
+`choco uninstall {{nome_pacchetto}} {{[-y|--yes]}}`
+
+- Cerca pacchetti per nome o parola chiave:
+
+`choco search {{ricerca}}`
+
+- Elenca tutti i pacchetti installati sulla macchina:
+
+`choco list`
+
+- Mostra i pacchetti per cui sono disponibili versioni più recenti:
+
+`choco outdated`
+
+- Installa un pacchetto da una specifica sorgente:
+
+`choco install {{nome_pacchetto}} {{[-s|--source]}} {{sorgente}}`
