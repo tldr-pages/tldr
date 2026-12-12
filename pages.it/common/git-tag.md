@@ -1,7 +1,7 @@
 # git tag
 
 > Crea, elenca, cancella o verifica tag.
-> Un tag è un riferimento statico a uno specifico commit.
+> Un tag è un riferimento statico a un commit.
 > Maggiori informazioni: <https://git-scm.com/docs/git-tag>.
 
 - Mostra tutti i tag:
@@ -12,11 +12,11 @@
 
 `git tag {{nome_tag}}`
 
-- Crea un tag con un nome, puntandolo ad un dato commit:
+- Crea un tag con un nome, puntandolo a un dato commit:
 
 `git tag {{nome_tag}} {{commit}}`
 
-- Crea un tag annotandolo con un messaggio:
+- Crea un tag annotato con un messaggio:
 
 `git tag {{nome_tag}} {{[-m|--message]}} {{messaggio_tag}}`
 
@@ -24,10 +24,14 @@
 
 `git tag {{[-d|--delete]}} {{nome_tag}}`
 
-- Scarica tag aggiornati da upstream:
+- Scarica i tag aggiornati dal repository remoto:
 
 `git fetch {{[-t|--tags]}}`
 
-- Mostra tutti i tag i cui predecessori includono uno specifico commit:
+- Invia tutti i tag a un repository remoto:
+
+`git push --tags`
+
+- Mostra tutti i tag che contengono un dato commit (`HEAD` se non specificato):
 
 `git tag --contains {{commit}}`

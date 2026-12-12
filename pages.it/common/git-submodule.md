@@ -1,20 +1,32 @@
 # git submodule
 
-> Ispeziona, aggiorna e gestisce moduli secondari (submodule).
+> Ispeziona, aggiorna e gestisci moduli secondari (submodule).
 > Maggiori informazioni: <https://git-scm.com/docs/git-submodule>.
 
-- Installa specifici moduli secondari di un repository:
+- Mostra i moduli secondari esistenti e il commit estratto per ciascuno:
+
+`git submodule`
+
+- Installa i moduli secondari di un repository (elencati in `.gitmodules`):
 
 `git submodule update --init --recursive`
 
-- Aggiungi un repository Git come modulo secondario:
+- Aggiungi un repository Git come modulo secondario di quello corrente:
 
 `git submodule add {{url_repository}}`
 
-- Aggiungi un repository Git come modulo secondario alla directory specificata:
+- Aggiungi un repository Git come modulo secondario di quello corrente, in una directory specifica:
 
 `git submodule add {{url_repository}} {{percorso/della/directory}}`
 
-- Aggiorna tutti i moduli secondari al loro commit più recente:
+- Aggiorna i moduli secondari al loro commit più recente:
 
-`git submodule foreach git pull`
+`git submodule update --remote`
+
+- Modifica l'URL di un modulo secondario:
+
+`git submodule set-url {{percorso/del/modulo_secondario}} {{nuovo_url}}`
+
+- Annulla la registrazione di un modulo secondario (ad esempio prima di rimuoverlo dal repository con `git rm`):
+
+`git submodule deinit {{percorso/del/modulo_secondario}}`
