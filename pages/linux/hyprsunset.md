@@ -2,7 +2,7 @@
 
 > A blue light filter for Hyprland.
 > Optionally configured via `~/.config/hypr/hyprsunset.conf`.
-> More information: <https://wiki.hypr.land/Hypr-Ecosystem/hyprsunset/>.
+> More information: <https://wiki.hypr.land/hypr-ecosystem/user/hyprsunset/>.
 
 - Start the hyprsunset service:
 

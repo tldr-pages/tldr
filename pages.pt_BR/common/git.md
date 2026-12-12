@@ -1,29 +1,37 @@
 # git
 
-> Sistema de versionamento distribuído.
-> Alguns subcomandos como `commit` tem sua própia documentação de uso.
+> Sistema de controle de versão distribuído.
+> Alguns subcomandos como `commit`, `add`, `branch`, `switch`, `push` etc. têm sua própria documentação de uso.
 > Mais informações: <https://git-scm.com/docs/git>.
 
-- Execute um subcomando Git:
+- Cria um repositório Git vazio:
 
-`git {{subcomando}}`
+`git init`
 
-- Execute um subcomando Git no caminho raíz de um repositório específico:
+- Clona um repositório Git remoto da internet:
 
-`git -C {{caminho/para/repo}} {{subcomando}}`
+`git clone {{https://example.com/repo.git}}`
 
-- Execute um subcomando Git com uma dada configuração:
+- Mostra o status do repositório local:
 
-`git -c '{{config.chave}}={{valor}}' {{subcomando}}`
+`git status`
 
-- Mostre ajuda geral:
+- Prepara todas as alterações para um commit:
 
-`git --help`
+`git add {{[-A|--all]}}`
 
-- Mostre ajuda de um subcomando do Git (como `commit`, `log`, etc.):
+- Faz um commit das alterações no histórico de versões:
 
-`git help {{subcomando}}`
+`git commit {{[-m|--message]}} {{texto_da_mensagem}}`
 
-- Verifique a versão do Git:
+- Envia os commits locais para um repositório remoto:
 
-`git --version`
+`git push`
+
+- Baixa as alterações feitas em um remote:
+
+`git pull`
+
+- Restaura tudo para o estado do último commit:
+
+`git reset --hard; git clean {{[-f|--force]}}`

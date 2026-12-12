@@ -6,20 +6,20 @@
 
 - Cerca una stringa nei file tracciati:
 
-`git grep {{stringa_ricercata}}`
+`git grep "{{stringa_ricercata}}"`
 
 - Cerca una stringa nei file tracciati che soddisfano un dato pattern:
 
-`git grep {{stringa_ricercata}} -- {{file_glob_pattern}}`
+`git grep "{{stringa_ricercata}}" -- "{{file_glob_pattern}}"`
 
 - Cerca una stringa nei file tracciati, sottomoduli inclusi:
 
-`git grep --recurse-submodules {{stringa_ricercata}}`
+`git grep --recurse-submodules "{{stringa_ricercata}}"`
 
 - Cerca una stringa in uno dato momento della cronologia del repository:
 
-`git grep {{stringa_ricercata}} {{HEAD~2}}`
+`git grep "{{stringa_ricercata}}" {{HEAD~2}}`
 
 - Cerca una stringa in tutti i rami:
 
-`git grep {{stringa_ricercata}} $(git rev-list --all)`
+`git grep "{{stringa_ricercata}}" $(git rev-list --all)`

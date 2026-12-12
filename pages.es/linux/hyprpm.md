@@ -1,7 +1,7 @@
 # hyprpm
 
 > Complementos de control para el compositor Hyprland Wayland.
-> Más información: <https://wiki.hypr.land/Plugins/Using-Plugins/#hyprpm>.
+> Más información: <https://wiki.hypr.land/hyprland-plugins/using-plugins/>.
 
 - Añade un complemento:
 

@@ -1,16 +1,24 @@
 # logcat
 
-> Sistem mesajlarının kaydını görüntüle.
+> Hata oluştuğunda alınan yığın izleri ve uygulama iletileri dahil sistem iletilerinin dökümünü al.
 > Daha fazla bilgi için: <https://developer.android.com/tools/logcat>.
 
-- Sistem kaydını görüntüle:
+- Sistem kayıtlarını görüntüle:
 
 `logcat`
 
-- Sistem kayıtlarını bir dosyaya yaz:
+- Sistem kayıtlarını bir dosyaya ([f]ile) yaz:
 
 `logcat -f {{yol/dosya}}`
 
-- Düzenli ifadeye uyan satırları görüntüle:
+- Bir `regex` ile eşleşen satırları görüntüle:
 
-`logcat --regex {{düzenli_ifade}}`
+`logcat --regex {{regex}}`
+
+- Belirli bir PID'nin kayıtlarını görüntüle:
+
+`logcat --pid {{süreç_kimliği}}`
+
+- Belirli bir paketin işlemine ait kayıtları görüntüle:
+
+`logcat --pid $(pidof -s {{paket}})`

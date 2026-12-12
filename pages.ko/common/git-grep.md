@@ -6,20 +6,20 @@
 
 - 추적된 파일에서 문자열 검색:
 
-`git grep {{검색_문자열}}`
+`git grep "{{검색_문자열}}"`
 
 - 추적된 파일 중 일치하는 패턴의 파일에서 문자열 검색:
 
-`git grep {{검색_문자열}} -- {{파일_글로브_패턴}}`
+`git grep "{{검색_문자열}}" -- "{{파일_글로브_패턴}}"`
 
 - 서브모듈을 포함하여 추적된 파일에서 문자열 검색:
 
-`git grep --recurse-submodules {{검색_문자열}}`
+`git grep --recurse-submodules "{{검색_문자열}}"`
 
 - 특정 히스토리 지점에서 문자열 검색:
 
-`git grep {{검색_문자열}} {{HEAD~2}}`
+`git grep "{{검색_문자열}}" {{HEAD~2}}`
 
 - 모든 브랜치에서 문자열 검색:
 
-`git grep {{검색_문자열}} $(git rev-list --all)`
+`git grep "{{검색_문자열}}" $(git rev-list --all)`
