@@ -16,14 +16,22 @@
 
 `cat {{caminho/para/arquivo1 caminho/para/arquivo2 ...}} >>{{caminho/para/arquivo_de_saída}}`
 
-- Escreve a `stdin` em um arquivo:
+- Escreve em um arquivo interativamente:
 
-`cat - >{{caminho/para/arquivo}}`
+`cat >{{caminho/para/arquivo}}`
 
 - [n]umera todas as linhas de saída:
 
 `cat {{[-n|--number]}} {{caminho/para/arquivo}}`
 
-- Exibe caracteres não imprimíveis e espaço em branco (com o prefixo `M-` se não for ASCII):
+- Exibe todos os caracteres, inclusive tabs, quebras de linha e caracteres não imprimíveis:
 
-`cat {{[-vte|--show-nonprinting -t -e]}} {{caminho/para/arquivo}}`
+`cat {{[-A|--show-all]}} {{caminho/para/arquivo}}`
+
+- Omite linhas em branco sequenciais:
+
+`cat {{[-s|--squeeze-blank]}} {{caminho/para/arquivo}}`
+
+- Manda conteúdo de um arquivo para um programa através da `stdin`:
+
+`cat {{caminho/para/arquivo}} | {{programa}}`

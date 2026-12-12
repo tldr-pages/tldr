@@ -7,6 +7,22 @@
 
 `archinstall`
 
-- Inicia um instalador predefinido:
+- Simula uma instalação, passando pelo instalador interativo e gerando um arquivo de configuração, sem instalar:
 
-`archinstall {{minimal|unattended}}`
+`archinstall --dry-run`
+
+- Ativa opções avançadas:
+
+`archinstall --advanced`
+
+- Instala utilizando os arquivos de configuração predefinidos:
+
+`archinstall --config {{caminho/para/configurações.json}} --creds {{caminho/para/credenciais.json}}`
+
+- Instala utilizando arquivos de configuração a partir de um servidor remoto:
+
+`archinstall --config-url {{https://exemplo.com/configurações.json}} --creds-url {{https://exemplo.com/credenciais.json}}`
+
+- Instala utilizando um script predefinido:
+
+`archinstall --script {{minimal|only_hd}}`

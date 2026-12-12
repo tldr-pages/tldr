@@ -7,6 +7,10 @@
 
 `sudo mkfs.ext4 {{/dev/sdb1}}`
 
-- Cria um sistema de arquivo ext4 com um rótulo de volume:
+- Cria um sistema de arquivos ext4 com um rótulo de volume:
 
 `sudo mkfs.ext4 -L {{rótulo_de_volume}} {{/dev/sdb1}}`
+
+- Cria um sistema de arquivos ext4 pertencente a um usuário e grupo específicos:
+
+`sudo mkfs.ext4 -E root_owner={{id_do_usuário}}:{{id_do_grupo}} {{/dev/sdb1}}`
