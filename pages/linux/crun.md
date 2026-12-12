@@ -33,4 +33,4 @@
 
 - Delete a stopped container:
 
-`crun delete {{container_id}}`
+`sudo crun delete {{[-f|--force]}} {{container_id}}`
