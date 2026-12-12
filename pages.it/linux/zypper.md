@@ -1,24 +1,29 @@
 # zypper
 
-> Sistema di Gestione dei Pacchetti di SUSE e openSUSE.
+> Strumento di gestione dei pacchetti di SUSE e openSUSE.
+> Per i comandi equivalenti in altri gestori di pacchetti, vedi <https://wiki.archlinux.org/title/Pacman/Rosetta>.
 > Maggiori informazioni: <https://en.opensuse.org/SDB:Zypper_manual>.
 
-- Sincronizza il database dei pacchetti e delle versioni disponibili:
+- Sincronizza l'elenco dei pacchetti e delle versioni disponibili:
 
-`zypper refresh`
+`sudo zypper {{[ref|refresh]}}`
 
 - Installa un nuovo pacchetto:
 
-`zypper install {{pacchetto}}`
+`sudo zypper {{[in|install]}} {{pacchetto}}`
 
 - Rimuovi un pacchetto:
 
-`zypper remove {{pacchetto}}`
+`sudo zypper {{[rm|remove]}} {{pacchetto}}`
 
-- Aggiorna i pacchetti installati alle ultime versioni disponibili:
+- Aggiorna i pacchetti installati alle versioni più recenti disponibili:
 
-`zypper update`
+`sudo zypper {{[up|update]}}`
 
-- Cerca usando nome o parola chiave:
+- Cerca un pacchetto tramite parola chiave:
 
-`zypper search {{nome|parole_chiave}}`
+`zypper {{[se|search]}} {{parola_chiave}}`
+
+- Mostra informazioni sui repository configurati:
+
+`zypper {{[lr|repos]}} --sort-by-priority`
