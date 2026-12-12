@@ -27,9 +27,9 @@
 
 `crun exec {{container_id}} {{command}}`
 
-- Send a signal to a container's init process (defaults to SIGTERM):
+- Send a signal by name or number to a container's init process (defaults to SIGTERM):
 
-`crun kill {{container_id}} {{signal_name}}`
+`sudo crun kill {{container_id}} {{signal}}`
 
 - Delete a stopped container:
 
