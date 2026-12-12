@@ -17,7 +17,7 @@
 
 - Start a previously created container:
 
-`crun start {{container_id}}`
+`sudo crun start {{container_id}}`
 
 - List known containers:
 
