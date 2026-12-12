@@ -1,6 +1,7 @@
 # apt distclean
 
-> Remove all downloaded package lists, except for the release files.
+> Remove all downloaded package files and package lists, except for the release files.
+> Note: Run `apt update` afterwards to download the package lists again.
 > The `Release`, `Release.gpg` and `InRelease` files in `/var/lib/apt/lists` are kept for security reasons.
 > See also: `apt clean`, `apt autoclean`.
 > More information: <https://manned.org/apt.8>.
