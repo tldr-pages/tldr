@@ -21,7 +21,7 @@
 
 - Display a progress circle with the progress as the caption:
 
-`terminal-widget --target {{widget1}} --progress {{72}} --progress-format {{circle}} --chart-bar-style {{glass}} --fg "{{#4a9eff"}} --caption`
+`terminal-widget --target {{widget1}} --progress {{72}} --progress-format {{circle}} --chart-bar-style {{glass}} --fg "{{#4a9eff}}" --caption`
 
 - Create a table using csv data:
 
