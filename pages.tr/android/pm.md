@@ -1,24 +1,36 @@
 # pm
 
-> Android cihazındaki uygulamalar ile ilgili bilgi göster.
+> Android Paket Yöneticisi aracı.
 > Daha fazla bilgi için: <https://developer.android.com/tools/adb#pm>.
 
-- İndirilen tüm uygulamaların sırala:
+- Kurulu paketleri listele:
 
 `pm list packages`
 
-- İndirilen tüm sistem uygulamalarını sırala:
+- Belirtilen yoldan bir uygulama paketi kur:
 
-`pm list packages -s`
+`pm install /{{yol/uygulama}}.apk`
 
-- İndirilen tüm üçüncü el uygulamaları sırala:
+- Bir paketi cihazdan kaldır:
 
-`pm list packages -3`
+`pm uninstall {{paket}}`
 
-- Belirtilen anahtar kelimelere uyan uygulamaları sırala:
+- Bir paketin tüm uygulama verilerini temizle:
 
-`pm list packages {{anahtar_kelimeler}}`
+`pm clear {{paket}}`
 
-- Belirtilen uygulamanın APK'sine giden yolu görüntüle:
+- Bir paketi veya bileşeni etkinleştir:
 
-`pm path {{uygulama}}`
+`pm enable {{paket_veya_sınıf}}`
+
+- Bir paketi veya bileşeni devre dışı bırak:
+
+`pm disable-user {{paket_veya_sınıf}}`
+
+- Bir uygulamaya bir izin ver:
+
+`pm grant {{paket}} {{android.permission.CAMERA|android.permission.ACCESS_FINE_LOCATION|android.permission.READ_CONTACTS|...}}`
+
+- Bir uygulamanın bir iznini geri al:
+
+`pm revoke {{paket}} {{android.permission.CAMERA|android.permission.ACCESS_FINE_LOCATION|android.permission.READ_CONTACTS|...}}`

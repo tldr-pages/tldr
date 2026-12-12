@@ -19,3 +19,7 @@
 - Belirtilen araç için resmi dokümentasyonu göster:
 
 `go tool {{komut}} --help`
+
+- Kullanılabilir tüm çapraz derleme hedeflerini listele:
+
+`go tool dist list`

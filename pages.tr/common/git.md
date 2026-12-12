@@ -1,28 +1,37 @@
 # git
 
-> Dağıtım sürüö kontrol sistemi.
+> Dağıtık sürüm kontrol sistemi.
+> `commit`, `add`, `branch`, `switch`, `push` gibi bazı alt komutların kendi kullanım dokümantasyonu vardır.
 > Daha fazla bilgi için: <https://git-scm.com/docs/git>.
 
-- Bit Git alt komutunu çalıştır:
+- Boş bir Git deposu oluştur:
 
-`git {{alt_komut}}`
+`git init`
 
-- Bit Git alt komutunu belirtilen depoda çalıştır:
+- İnternetteki uzak bir Git deposunu klonla:
 
-`git -C {{örnek/depo}} {{alt_komut}}`
+`git clone {{https://example.com/repo.git}}`
 
-- Bir Git alt komutunu belirtilen biçimlendirmeye uygun olarak çalıştır:
+- Yerel deponun durumunu görüntüle:
 
-`git -c '{{config.key}}={{değer}}' {{alt_komut}}`
+`git status`
 
-- Genel yardım sayfasını görüntüle:
+- Tüm değişiklikleri commit için sahnele:
 
-`git --help`
+`git add {{[-A|--all]}}`
 
-- Bir Git alt komutu (`commit`, `log` gibi) için yardım sayfasını görüntüle:
+- Değişiklikleri sürüm geçmişine commit'le:
 
-`git help {{alt_komut}}`
+`git commit {{[-m|--message]}} {{mesaj_metni}}`
 
-- Git sürümünü kontrol et:
+- Yerel commit'leri uzak depoya gönder:
 
-`git --version`
+`git push`
+
+- Uzak depoda yapılan değişiklikleri çek:
+
+`git pull`
+
+- Her şeyi son commit'teki haline geri döndür:
+
+`git reset --hard; git clean {{[-f|--force]}}`

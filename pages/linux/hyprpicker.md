@@ -2,7 +2,7 @@
 
 > Minimal Wayland color picker for wlroots compositors (e.g., Hyprland).
 > Requires a Wayland session. For clipboard autocopy, `wl-copy` must be installed.
-> More information: <https://wiki.hypr.land/Hypr-Ecosystem/hyprpicker/>.
+> More information: <https://wiki.hypr.land/hypr-ecosystem/user/hyprpicker/>.
 
 - Pick a color in the default (hex) format:
 

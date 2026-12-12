@@ -1,6 +1,7 @@
 # basicmaker
 
 > SoftMaker Office의 BASIC 매크로 편집기 애플리케이션.
+> 관련 항목: `planmaker`, `presentations`, `textmaker`.
 > 더 많은 정보: <https://help.softmaker.com/basicmaker2026/en/index.html>.
 
 - 매크로 편집기 실행(파일 경로를 생략하면 새로운 빈 파일 생성):
