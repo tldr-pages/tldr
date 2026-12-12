@@ -45,6 +45,7 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 [th](#th) •
 [tr](#tr) •
 [uk](#uk) •
+[ur](#ur) •
 [uz](#uz) •
 [vi](#vi) •
 [zh](#zh) •
@@ -360,6 +361,14 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 ```markdown
 > Більше інформації: <https://example.com>.
+```
+
+---
+
+### ur
+
+```markdown
+> مزید معلومات: <https://example.com>.
 ```
 
 ---
