@@ -25,7 +25,7 @@
 
 - Execute a command inside a running container:
 
-`crun exec {{container_id}} {{command}}`
+`sudo crun exec {{container_id}} {{command}}`
 
 - Send a signal by name or number to a container's init process (defaults to SIGTERM):
 
