@@ -15,6 +15,10 @@
 
 `busctl monitor {{service1 service2 ...}}`
 
+- Capture messages being exchanged in pcapng format for analysis with Wireshark:
+
+`busctl capture {{service1 service2 ...}} > {{path/to/file.pcapng}}`
+
 - Show an object tree of one or more services (or all services if no service is specified):
 
 `busctl tree {{service1 service2 ...}}`
