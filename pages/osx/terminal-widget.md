@@ -13,7 +13,7 @@
 
 - Display a random image on widget3:
 
-`terminal-widget --target {{widget3}} --image "{{https://picsum.photos/800/400}}" --fullsize'`
+`terminal-widget --target {{widget3}} --image "{{https://picsum.photos/800/400}}" --fullsize`
 
 - Display a sparkline chart with some data:
 
