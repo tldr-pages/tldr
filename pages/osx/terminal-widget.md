@@ -5,7 +5,7 @@
 
 - Put the text "Build Complete" onto widget1 with specified foreground and background colors:
 
-`terminal-widget --target {{widget1}} --text "{{Build complete}}" --fg "{{#EAF6FF}}" --bg "{{#1F2A44}}"'`
+`terminal-widget --target {{widget1}} --text "{{Build complete}}" --fg "{{#EAF6FF}}" --bg "{{#1F2A44}}"`
 
 - Append some text to a widget named tldr:
 
