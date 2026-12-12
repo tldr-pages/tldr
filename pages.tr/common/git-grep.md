@@ -6,20 +6,20 @@
 
 - İzlenen dosyalarda belirtilen söz dizisini ara:
 
-`git grep {{söz_dizisi}}`
+`git grep "{{söz_dizisi}}"`
 
 - İzlenen dosyalarda belirtilen desene uygun, belirtilen söz dizisini ara:
 
-`git grep {{söz_dizisi}} -- {{file_glob_pattern}}`
+`git grep "{{söz_dizisi}}" -- "{{file_glob_pattern}}"`
 
 - Alt modüller de dahil olmak üzere izlenen dosyalarda belirtilen söz dizisini ara:
 
-`git grep --recurse-submodules {{söz_dizisi}}`
+`git grep --recurse-submodules "{{söz_dizisi}}"`
 
 - Belirtilen depo geçmişinde belirtilen söz dizisini ara:
 
-`git grep {{söz_dizisi}} {{HEAD~2}}`
+`git grep "{{söz_dizisi}}" {{HEAD~2}}`
 
 - Belirtilen söz dizisini tüm dallarda ara:
 
-`git grep {{söz_dizisi}} $(git rev-list --all)`
+`git grep "{{söz_dizisi}}" $(git rev-list --all)`
