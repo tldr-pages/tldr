@@ -13,7 +13,7 @@
 
 - Create and run a container from a bundle directory:
 
-`crun run {{[-b|--bundle]}} {{path/to/bundle}} {{container_id}}`
+`sudo crun run {{[-b|--bundle]}} {{path/to/bundle}} {{container_id}}`
 
 - Start a previously created container:
 
