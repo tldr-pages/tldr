@@ -1,21 +1,37 @@
 # git
 
 > Sistema di controllo versione distribuito.
-> Alcuni comandi aggiuntivi, come `commit`, hanno la propria documentazione.
+> Alcuni comandi aggiuntivi, come `commit`, `add`, `branch`, `switch`, `push`, ecc., hanno la propria documentazione.
 > Maggiori informazioni: <https://git-scm.com/docs/git>.
 
-- Mostra la versione:
+- Crea un repository Git vuoto:
 
-`git --version`
+`git init`
 
-- Mostra l'aiuto:
+- Clona un repository Git remoto da internet:
 
-`git --help`
+`git clone {{https://example.com/repo.git}}`
 
-- Mostra aiuto per uno specifico comando:
+- Mostra lo stato del repository locale:
 
-`git help {{command}}`
+`git status`
 
-- Esegui un comando Git:
+- Aggiungi tutte le modifiche all'area di stage per un commit:
 
-`git {{command}}`
+`git add {{[-A|--all]}}`
+
+- Committa le modifiche nella cronologia delle versioni:
+
+`git commit {{[-m|--message]}} {{testo_messaggio}}`
+
+- Invia i commit locali a un repository remoto:
+
+`git push`
+
+- Scarica le modifiche effettuate su un repository remoto:
+
+`git pull`
+
+- Ripristina tutto com'era nell'ultimo commit:
+
+`git reset --hard; git clean {{[-f|--force]}}`
