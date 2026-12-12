@@ -1,29 +1,37 @@
 # git config
 
-> Configura le impostazioni di uno o piu repository Git.
-> Le configurazioni possono essere sia locali (per il repository corrente) che globali (per l'utente corrente).
+> Gestisci le opzioni di configurazione personalizzate dei repository Git.
+> Le configurazioni possono essere locali (per il repository corrente) o globali (per l'utente corrente).
 > Maggiori informazioni: <https://git-scm.com/docs/git-config>.
 
-- Elenca solo le opzioni di configurazione locali (salvate in `.git/config` nel repository corrente):
+- Imposta globalmente il tuo nome o la tua email (informazioni necessarie per committare e incluse in tutti i commit):
 
-`git config {{[-l|--list]}} --local`
+`git config --global {{user.name|user.email}} "{{Il tuo nome|email@example.com}}"`
 
-- Elenca solo le opzioni di configurazione globali (salvate in `~/.gitconfig`):
+- Elenca le opzioni di configurazione locali, globali o di sistema, mostrando il file in cui sono salvate:
 
-`git config {{[-l|--list]}} --global`
+`git config --{{local|global|system}} {{[-l|--list]}} --show-origin`
 
-- Elenca tutte le opzioni di configurazione impostate, sia locali che globali:
+- Imposta il valore globale di una data opzione di configurazione (in questo caso un alias):
 
-`git config {{[-l|--list]}}`
+`git config --global {{alias.unstage}} "reset HEAD --"`
 
 - Mostra il valore di una data opzione di configurazione:
 
-`git config alias.unstage`
+`git config {{alias.unstage}}`
 
-- Imposta il valore globale di una data opzione di configurazione:
+- Usa un alias:
 
-`git config --global alias.unstage "reset HEAD --"`
+`git {{unstage}}`
 
-- Ripristina una opzione di configurazione globale al suo valore di default:
+- Ripristina un'opzione di configurazione globale al suo valore predefinito:
 
-`git config --global --unset alias.unstage`
+`git config --global --unset {{alias.unstage}}`
+
+- Modifica la configurazione Git locale (`.git/config`) nell'editor predefinito:
+
+`git config {{[-e|--edit]}}`
+
+- Modifica la configurazione Git globale (`~/.gitconfig` di default, o `$XDG_CONFIG_HOME/git/config` se tale file esiste) nell'editor predefinito:
+
+`git config --global {{[-e|--edit]}}`
