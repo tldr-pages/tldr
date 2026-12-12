@@ -21,7 +21,7 @@
 
 - List known containers:
 
-`crun list`
+`sudo crun list`
 
 - Execute a command inside a running container:
 
