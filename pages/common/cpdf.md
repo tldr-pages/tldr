@@ -1,7 +1,7 @@
 # cpdf
 
 > Manipulate PDF files.
-> More information: <https://www.coherentpdf.com/cpdfmanual/cpdfmanual.html>.
+> More information: <https://www.coherentpdf.com/cpdfmanual/>.
 
 - Select pages 1, 2, 3, and 6 from a source document and write those to a destination document:
 

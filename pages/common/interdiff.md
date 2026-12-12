@@ -1,7 +1,7 @@
 # interdiff
 
 > Show differences between two diff files.
-> More information: <https://sourceforge.net/directory/software-development/>.
+> More information: <https://manned.org/interdiff>.
 
 - Compare diff files:
 
