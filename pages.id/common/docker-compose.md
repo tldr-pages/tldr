@@ -34,4 +34,4 @@
 
 - Ikuti log untuk kontainer tertentu:
 
-`docker compose logs {{[-f|--follow]}} {{container_name}}`
+`docker compose logs {{[-f|--follow]}} {{nama_kontainer}}`
