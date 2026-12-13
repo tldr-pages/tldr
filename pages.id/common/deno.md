@@ -34,4 +34,4 @@
 
 - Bangunkan suatu berkas menjadi suatu berkas program executable, termasuk modul-modul yang tergantung, dan program pejalan berkas program (runtime):
 
-`deno compile {{path/to/file.ts}}`
+`deno compile {{jalan/menuju/berkas.ts}}`
