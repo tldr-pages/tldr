@@ -9,7 +9,7 @@
 
 - Look up several specific records for a domain at the same time:
 
-`q {{example.com}} {{TYPE1 TYPE2 ...}} `
+`q {{example.com}} {{TYPE1 TYPE2 ...}}`
 
 - Look up a record for a domain querying a specific server over HTTPS version 3:
 
