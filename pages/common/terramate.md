@@ -1,6 +1,6 @@
 # terramate
 
-> Code orchestration, observability and visibility tool for Terraform, OpenTofu and Terragrunt.
+> Code orchestration, observability, and visibility tool for Terraform, OpenTofu, and Terragrunt.
 > More information: <https://terramate.io/docs/cli/reference/cmdline/>.
 
 - Create a new stack:
