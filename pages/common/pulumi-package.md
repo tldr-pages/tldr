@@ -10,7 +10,7 @@
 
 - Generate a SDK from a package schema or provider:
 
-`pulumi package gen-sdk {{path/to/schema.json|provider_name}} --language {{typescript|python|go|dotnet|java}}`
+`pulumi package gen-sdk {{path/to/schema.json|provider_name}} --language {{nodejs|python|go|dotnet|java}}`
 
 - Generate a SDK into a specific directory:
 
