@@ -26,7 +26,7 @@
 
 - Only attack networks above a minimum signal strength (in dB):
 
-`sudo wifite --power {{50}}`
+`sudo wifite {{[-pow|--power]}} {{50}}`
 
 - Only use the clientless PMKID attack:
 
