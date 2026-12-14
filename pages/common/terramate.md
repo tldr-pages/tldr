@@ -17,7 +17,7 @@
 
 - List stacks with changed files:
 
-`terramate list --changed`
+`terramate list {{[-c|--changed]}}`
 
 - Generate code across stacks:
 
