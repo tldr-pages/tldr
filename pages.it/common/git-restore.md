@@ -1,17 +1,33 @@
 # git restore
 
-> Ripristina i file dell'albero di lavoro. Richiede versioni di Git successive alla 2.23.
+> Ripristina i file dell'albero di lavoro. Richiede Git 2.23 o successivo.
 > Vedi anche: `git checkout`, `git reset`.
 > Maggiori informazioni: <https://git-scm.com/docs/git-restore>.
 
-- Ripristina un file cancellato dal contenuto del commit corrente (HEAD):
+- Ripristina un file non nell'area di stage alla versione presente nell'area di stage:
 
 `git restore {{percorso/del/file}}`
 
-- Ripristina un file alla versione di un commit differente:
+- Ripristina un file non nell'area di stage alla versione di uno specifico commit:
 
-`git restore --source {{commit}} {{percorso/del/file}}`
+`git restore {{[-s|--source]}} {{commit}} {{percorso/del/file}}`
 
-- Annulla le modifiche ai file nell'area di stage, ripristinandoli all'HEAD:
+- Annulla tutte le modifiche ai file tracciati non aggiunte all'area di stage:
 
-`git restore .`
+`git restore :/`
+
+- Rimuovi un file dall'area di stage:
+
+`git restore {{[-S|--staged]}} {{percorso/del/file}}`
+
+- Rimuovi tutti i file dall'area di stage:
+
+`git restore {{[-S|--staged]}} :/`
+
+- Annulla tutte le modifiche ai file, sia nell'area di stage che fuori:
+
+`git restore {{[-W|--worktree]}} {{[-S|--staged]}} :/`
+
+- Seleziona in modo interattivo le parti di file da ripristinare:
+
+`git restore {{[-p|--patch]}}`
