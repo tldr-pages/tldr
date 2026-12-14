@@ -22,7 +22,7 @@
 
 - Target a single network by name:
 
-`sudo wifite --essid "{{network_name}}"`
+`sudo wifite {{[-e|--essid]}} "{{network_name}}"`
 
 - Only attack networks above a minimum signal strength (in dB):
 
