@@ -1,7 +1,7 @@
 # zint
 
 > Genera códigos de barras y códigos QR.
-> Más información: <https://zint.org.uk/manual/chapter/4>.
+> Más información: <https://zint.org.uk/manual/chapter/4/>.
 
 - Genera un código de barras y lo guarda:
 
