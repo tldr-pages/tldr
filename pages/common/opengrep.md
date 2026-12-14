@@ -1,7 +1,7 @@
 # opengrep
 
 > Static code analysis engine that matches code patterns and tracks data flow across functions and files.
-> More information: <https://opengrep.dev/docs>.
+> More information: <https://opengrep.dev/docs/commands.html>.
 
 - Scan a file or directory with rules from Semgrep's community repository:
 
