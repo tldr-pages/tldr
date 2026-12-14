@@ -8,6 +8,7 @@ The templates can be changed when necessary.
 
 [en](#en) •
 [ar](#ar) •
+[be](#be) •
 [bg](#bg) •
 [bn](#bn) •
 [bs](#bs) •
@@ -74,6 +75,20 @@ The templates can be changed when necessary.
 > هذا الأمر هو اسم مستعار لـ `example`.
 
 - اعرض التوثيقات للأمر الأصلي:
+
+`tldr example`
+```
+
+---
+
+### be
+
+```markdown
+# example
+
+> Гэтая каманда з'яўляецца псеўданімам для `example`.
+
+- Глядзіце дакументацыю для зыходнай каманды:
 
 `tldr example`
 ```

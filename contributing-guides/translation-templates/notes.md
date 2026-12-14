@@ -7,6 +7,7 @@ This file contains the translation templates of this label.
 
 [en](#en) •
 [ar](#ar) •
+[be](#be) •
 [bg](#bg) •
 [bn](#bn) •
 [bs](#bs) •
@@ -62,6 +63,14 @@ This file contains the translation templates of this label.
 
 ```markdown
 > ملاحظة: لم يعد يُنصح باستخدام هذا الأمر، استخدم `example` بدلًا منه.
+```
+
+---
+
+### be
+
+```markdown
+> Заўвага: This command is deprecated, use `example` instead.
 ```
 
 ---

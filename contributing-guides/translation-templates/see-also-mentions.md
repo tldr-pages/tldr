@@ -9,6 +9,7 @@ This file contains the translation templates of this notice.
 
 [en](#en) •
 [ar](#ar) •
+[be](#be) •
 [bg](#bg) •
 [bn](#bn) •
 [bs](#bs) •
@@ -64,6 +65,14 @@ This file contains the translation templates of this notice.
 
 ```markdown
 > انظر أيضًا: `example`.
+```
+
+---
+
+### be
+
+```markdown
+> Глядзіце таксама: `example`.
 ```
 
 ---

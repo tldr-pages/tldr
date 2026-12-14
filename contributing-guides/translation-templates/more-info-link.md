@@ -8,6 +8,7 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 [en](#en) •
 [ar](#ar) •
+[be](#be) •
 [bg](#bg) •
 [bn](#bn) •
 [bs](#bs) •
@@ -64,6 +65,14 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 ```markdown
 > لمزيد من التفاصيل: <https://example.com>.
+```
+
+---
+
+### be
+
+```markdown
+> Больш інфармацыі: <https://example.com>.
 ```
 
 ---

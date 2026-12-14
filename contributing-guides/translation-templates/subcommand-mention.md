@@ -7,6 +7,7 @@ This file contains the translation templates of this notice.
 
 [en](#en) •
 [ar](#ar) •
+[be](#be) •
 [bg](#bg) •
 [bn](#bn) •
 [bs](#bs) •
@@ -62,6 +63,14 @@ This file contains the translation templates of this notice.
 
 ```markdown
 > بعض الأوامر الفرعية لديها توثيقات الاستخدام الخاصة بها مثل: `example`.
+```
+
+---
+
+### be
+
+```markdown
+> Некаторыя падкаманды, напрыклад `example`, маюць уласную дакументацыю.
 ```
 
 ---
