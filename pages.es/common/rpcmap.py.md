@@ -6,11 +6,11 @@
 
 - Se conecta a una interfaz MSRPC utilizando una cadena de enlace (por ejemplo, `ncacn_ip_tcp:host[port]`):
 
-`rpcmap.py {cadena_de_enlace}`
+`rpcmap.py {{cadena_de_enlace}}`
 
 - Realiza un ataque de fuerza bruta a los UUID incluso si la interfaz MGMT está disponible:
 
-`rpcmap.py -brute-uuids {cadena_de_enlace}`
+`rpcmap.py -brute-uuids {{cadena_de_enlace}}`
 
 - Realiza un ataque de fuerza bruta sobre los números de operación (opnums) de los UUID detectados:
 
