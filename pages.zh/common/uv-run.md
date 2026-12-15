@@ -19,7 +19,7 @@
 
 `uv run --with-requirements {{path/to/requirements.txt}} {{path/to/script.py}}`
 
-- 在隔离环境中运行脚本，不安装项目依赖：
+- 在新的隔离环境中运行脚本，不复用现有的项目环境：
 
 `uv run --isolated {{path/to/script.py}}`
 
