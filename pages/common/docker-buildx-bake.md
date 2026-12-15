@@ -27,9 +27,9 @@
 
 `docker buildx bake --print`
 
-- List the available targets:
+- List the available targets or variables:
 
-`docker buildx bake --list targets`
+`docker buildx bake --list {{targets|variables}}`
 
 - Set the value of a variable:
 
