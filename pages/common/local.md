@@ -24,6 +24,10 @@
 
 `local -r {{variable}}="{{value}}"`
 
+- Have the shell options defined after this only apply inside the current function:
+
+`local -`
+
 - Display help:
 
 `local --help`
