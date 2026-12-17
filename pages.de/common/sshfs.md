@@ -13,11 +13,11 @@
 
 - Hänge ein externes Verzeichnis unter einem bestimmten Port ein:
 
-`sshfs {{benutzername}}@{{externer_server}}:{{externes_verzeichnis}} -p {{2222}}`
+`sshfs {{benutzername}}@{{externer_server}}:{{externes_verzeichnis}} -p {{2222}} {{lokales_einhänge_verzeichnis}}`
 
 - Verwende Komprimierung:
 
-`sshfs {{benutzername}}@{{externer_server}}:{{externes_verzeichnis}} -C`
+`sshfs {{benutzername}}@{{externer_server}}:{{externes_verzeichnis}} -C {{lokales_einhänge_verzeichnis}}`
 
 - Folge symbolischen Links:
 
