@@ -1,6 +1,6 @@
 # git graph
 
-> Show clear Git graphs arranged for your branching model.
+> Visualize Git history graphs following a branching model.
 > More information: <https://github.com/git-bahn/git-graph>.
 
 - Show the commit graph of the current repository:
