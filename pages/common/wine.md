@@ -1,11 +1,17 @@
 # wine
 
 > Run Windows executables on Unix-based systems.
+> Some subcommands such as `net`, `reg`, `sc`, `start`, and `uninstaller` have their own usage documentation.
+> See also: `wineboot`, `winecfg`, `winepath`, `wineserver`, `winetricks`.
 > More information: <https://gitlab.winehq.org/wine/wine/-/wikis/Commands>.
 
 - Run a specific program inside the `wine` environment:
 
 `wine {{command}}`
+
+- Run a specific program in a custom Wine prefix:
+
+`WINEPREFIX={{path/to/prefix}} wine {{path/to/program.exe}}`
 
 - Run a specific program in background:
 
@@ -15,13 +21,9 @@
 
 `wine msiexec /{{i|x}} {{path/to/package.msi}}`
 
-- Run `File Explorer`, `Notepad`, or `WordPad`:
+- Run a built-in Windows application:
 
-`wine {{explorer|notepad|write}}`
-
-- Run `Registry Editor`, `Control Panel`, or `Task Manager`:
-
-`wine {{regedit|control|taskmgr}}`
+`wine {{explorer|notepad|write|regedit|control|taskmgr}}`
 
 - Open a virtual Wine desktop:
 
