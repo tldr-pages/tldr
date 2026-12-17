@@ -24,7 +24,7 @@
 
 `local -r {{variable}}="{{value}}"`
 
-- Have the shell options defined after this only apply inside the current function:
+- Make `set` shell options changed after this point only apply inside the current function:
 
 `local -`
 
