@@ -31,6 +31,6 @@
 
 `{{cat yol/dosya.json}} | jq '.[] | select((.anahtar1=="değer1") and .anahtar2=="değer2")'`
 
-- Belirli anahtarları kaldır:
+- Belirli anahtarları ekle/kaldır:
 
-`{{cat yol/dosya.json}} | jq 'del({{.anahtar1, .anahtar2, ...}})'`
+`{{cat yol/dosya.json}} | jq '. {{+|-}} {{{"anahtar1": "değer1", "anahtar2": "değer2", ...}}}'`

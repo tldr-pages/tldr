@@ -27,6 +27,6 @@
 
 `{{cat chemin/vers/fichier.json}} | jq '.[]'`
 
-- Supprime des clés spécifiques :
+- Ajoute/supprime des clés spécifiques :
 
-`{{cat chemin/vers/fichier.json}} | jq 'del({{.clé1, .clé2, ...}})'`
+`{{cat chemin/vers/fichier.json}} | jq '. {{+|-}} {{{"clé1": "valeur1", "clé2": "valeur2", ...}}}'`
