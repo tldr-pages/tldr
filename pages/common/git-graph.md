@@ -23,6 +23,10 @@
 
 `git graph {{[-f|--format]}} "{{%h%d %s (%an, %as)}}"`
 
+- Show the graph using a specific branching model for this run only:
+
+`git graph {{[-m|--model]}} {{simple|git-flow|none}}`
+
 - Permanently set the branching model for the current repository:
 
 `git graph model {{simple|git-flow|none}}`
