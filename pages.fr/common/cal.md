@@ -1,6 +1,6 @@
 # cal
 
-> Afficher un calendrier en surlignant le jour actuel.
+> Affiche un calendrier en surlignant le jour actuel.
 > Voir aussi : `gcal`.
 > Plus d'informations : <https://manned.org/cal.1p>.
 

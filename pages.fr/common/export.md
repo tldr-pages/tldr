@@ -1,6 +1,6 @@
 # export
 
-> Exporter des variables du shell vers les processus enfants.
+> Exporte des variables du shell vers les processus enfants.
 > Plus d'informations : <https://manned.org/export.1posix>.
 
 - Définit une variable d'environnement :
