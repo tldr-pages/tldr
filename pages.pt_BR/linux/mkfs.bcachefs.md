@@ -10,4 +10,4 @@
 
 - Cria um sistema de arquivos bcachefs com um rótulo de volume:
 
-`sudo mkfs.bcachefs {{[-L|--fs_label]}} {{rótulo_de_volume}} {{/dev/sdb1}}`
+`sudo mkfs.bcachefs {{[-L|--fs_label]}} {{rotulo_de_volume}} {{/dev/sdb1}}`

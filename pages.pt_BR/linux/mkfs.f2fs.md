@@ -9,4 +9,4 @@
 
 - Cria um sistema de arquivos F2FS com um rótulo de volume:
 
-`sudo mkfs.f2fs -l {{rótulo_de_volume}} {{/dev/sdb1}}`
+`sudo mkfs.f2fs -l {{rotulo_de_volume}} {{/dev/sdb1}}`

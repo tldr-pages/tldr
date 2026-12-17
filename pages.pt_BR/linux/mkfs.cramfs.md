@@ -9,4 +9,4 @@
 
 - Cria um sistema de arquivos ROM com um rótulo de volume:
 
-`sudo mkfs.cramfs -n {{rótulo_de_volume}} {{caminho/para/pasta}} {{/dev/sdb1}}`
+`sudo mkfs.cramfs -n {{rotulo_de_volume}} {{caminho/para/pasta}} {{/dev/sdb1}}`

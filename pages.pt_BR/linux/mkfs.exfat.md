@@ -9,7 +9,7 @@
 
 - Cria um sistema de arquivos exfat com um rótulo de volume:
 
-`sudo mkfs.exfat {{[-L|--volume-label]}} {{rótulo_de_volume}} {{/dev/sdb1}}`
+`sudo mkfs.exfat {{[-L|--volume-label]}} {{rotulo_de_volume}} {{/dev/sdb1}}`
 
 - Cria um sistema de arquivos exfat com um ID de volume:
 

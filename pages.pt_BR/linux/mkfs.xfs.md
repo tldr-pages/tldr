@@ -9,4 +9,4 @@
 
 - Cria um sistema de arquivos XFS com um rótulo de volume:
 
-`sudo mkfs.xfs -L {{rótulo_de_volume}} {{/dev/sdb1}}`
+`sudo mkfs.xfs -L {{rotulo_de_volume}} {{/dev/sdb1}}`
