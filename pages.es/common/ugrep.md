@@ -1,6 +1,6 @@
 # ugrep
 
-> Herramienta de búsqueda ultrarrápida con interfaz de usuario de consulta (TUI).
+> Herramienta de búsqueda ultrarrápida con interfaz de usuario de consulta.
 > Más información: <https://github.com/Genivia/ugrep#man-page>.
 
 - Inicia una interfaz de usuario de consulta (TUI) para buscar archivos en el directorio actual de forma recursiva (`<Ctrl z>` para obtener ayuda):
