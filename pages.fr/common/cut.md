@@ -1,6 +1,6 @@
 # cut
 
-> Extraire des champs de `stdin` ou de fichiers.
+> Extrait des champs de `stdin` ou de fichiers.
 > Plus d'informations : <https://www.gnu.org/software/coreutils/manual/html_node/cut-invocation.html>.
 
 - Affiche le cinquième caractère de chaque ligne :

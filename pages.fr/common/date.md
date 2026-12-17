@@ -1,6 +1,6 @@
 # date
 
-> Définir ou afficher la date du système.
+> Définit ou affiche la date du système.
 > Plus d'informations : <https://www.gnu.org/software/coreutils/manual/html_node/date-invocation.html>.
 
 - Affiche la date actuelle au format de la locale par défaut :
