@@ -29,4 +29,4 @@
 
 - Permanently set the branching model for the current repository:
 
-`git graph model {{simple|git-flow|none}}`
+`git graph {{[-m|--model]}} {{simple|git-flow|none}}`
