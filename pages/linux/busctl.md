@@ -30,3 +30,7 @@
 - Invoke a method and show the response:
 
 `busctl call {{service}} {{path/to/object}} {{interface_name}} {{method_name}}`
+
+- Set the value of one or more object properties:
+
+`busctl set-property {{service}} {{path/to/object}} {{interface_name}} {{property_name}} {{value}}`
