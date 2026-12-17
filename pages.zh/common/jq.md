@@ -31,6 +31,6 @@
 
 `{{cat 路径/到/文件.json}} | jq '.[] | select((.key1=="value1") and .key2=="value2")'`
 
-- 添加/移除特定的键：
+- 移除特定的键：
 
-`{{cat 路径/到/文件.json}} | jq '. {{+|-}} {{{"key1": "value1", "key2": "value2", ...}}}'`
+`{{cat 路径/到/文件.json}} | jq 'del({{.key1, .key2, ...}})'`

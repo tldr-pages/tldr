@@ -27,6 +27,6 @@
 
 `{{cat pfad/zu/datei.json}} | jq '.[]'`
 
-- Füge bestimmte Schlüssel hinzu/lösche bestimmte Schlüssel:
+- Lösche bestimmte Schlüssel:
 
-`{{cat pfad/zu/datei.json}} | jq '. {{+|-}} {{{"schlüssel1": "wert1", "schlüssel2": "wert2", ...}}}'`
+`{{cat pfad/zu/datei.json}} | jq 'del({{.schlüssel1, .schlüssel2, ...}})'`
