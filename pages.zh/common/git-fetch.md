@@ -7,7 +7,7 @@
 
 `git fetch`
 
-- 从指定的远程仓库（例如 `origin`）获取新分支：
+- 从指定的远程仓库获取新分支：
 
 `git fetch {{远程仓库名}}`
 
@@ -19,14 +19,14 @@
 
 `git fetch {{[-t|--tags]}}`
 
-- 清理失效的远程跟踪分支（例如远程删除 `feature/search` 后，移除本地的 `origin/feature/search`）：
+- 移除指向上游已删除分支的本地引用：
 
 `git fetch {{[-p|--prune]}}`
 
-- 将浅克隆的历史向前扩展 2 个提交：
+- 将当前浅克隆分支的历史向前扩展 2 个提交：
 
 `git fetch --deepen 2`
 
-- 不切换分支，将本地 `main` 分支快进到远程 `main` 分支的最新提交：
+- 无需切换到 `main` 分支即可更新它（相当于在该分支上用 `git pull` 进行快进更新）：
 
 `git fetch {{origin}} main:main`
