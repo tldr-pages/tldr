@@ -29,7 +29,7 @@
 
 - Busca solo archivos cuyos nombres coincidan con un patrón `glob` específico:
 
-`ugrep {{[-g | --glob=]}}"{{patrón_glob}}" "{{patrón_de_búsqueda}}"`
+`ugrep {{[-g |--glob=]}}"{{patrón_glob}}" "{{patrón_de_búsqueda}}"`
 
 - Busca solo archivos fuente de C++ (utiliza `--file-type=list` para mostrar todos los tipos de archivo):
 
