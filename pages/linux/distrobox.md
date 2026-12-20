@@ -6,15 +6,15 @@
 
 - View documentation for creating containers:
 
-`tldr distrobox-create`
+`tldr distrobox create`
 
 - View documentation for listing container's information:
 
-`tldr distrobox-list`
+`tldr distrobox list`
 
 - View documentation for entering the container:
 
-`tldr distrobox-enter`
+`tldr distrobox enter`
 
 - View documentation for executing a command on the host from inside a container:
 
@@ -26,12 +26,12 @@
 
 - View documentation for upgrading containers:
 
-`tldr distrobox-upgrade`
+`tldr distrobox upgrade`
 
 - View documentation for stopping the containers:
 
-`tldr distrobox-stop`
+`tldr distrobox stop`
 
 - View documentation for removing the containers:
 
-`tldr distrobox-rm`
+`tldr distrobox rm`
