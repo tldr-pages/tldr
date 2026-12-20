@@ -15,9 +15,9 @@
 
 `microk8s enable {{addon1 addon2 ...}}`
 
-- Disable an addon:
+- Disable one or more addons:
 
-`microk8s disable {{addon}}`
+`microk8s disable {{addon1 addon2 ...}}`
 
 - List all pods in all namespaces using the bundled `kubectl`:
 
