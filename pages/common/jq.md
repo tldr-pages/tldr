@@ -31,6 +31,6 @@
 
 `{{cat path/to/file.json}} | jq '.[] | select((.key1=="value1") and .key2=="value2")'`
 
-- Add/remove specific keys:
+- Remove specific keys:
 
-`{{cat path/to/file.json}} | jq '. {{+|-}} {{{"key1": "value1", "key2": "value2", ...}}}'`
+`{{cat path/to/file.json}} | jq 'del({{.key1, .key2, ...}})'`
