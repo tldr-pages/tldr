@@ -20,7 +20,7 @@
 
 `ping -n {{ana_bilgisayar}}`
 
-- Ana bilgisayara ping at ve bir paket alındığında zil sesi çal (terminalin destekliyorsa):
+- Ana bilgisayara ping at ve bir paket alındığında zil sesi çal (terminal destekliyorsa):
 
 `ping -a {{ana_bilgisayar}}`
 
