@@ -21,4 +21,4 @@
 
 - Vacía el contenido del archivo, pero no crear el archivo si no existe:
 
-`truncate {{[-s|--size]}} 0 {{ruta/al/archivo}}`
+`truncate {{[-s|--size]}} 0 {{[-c|--no-create]}} {{ruta/al/archivo}}`
