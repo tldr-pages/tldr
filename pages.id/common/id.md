@@ -32,6 +32,6 @@
 
 `id {{nama_pengguna}}`
 
-- Lewati pencarian nama dan tentukan nomor UID secara eksplisit:
+- Tampilkan informasi pengguna berdasarkan nomor UID secara eksplisit, bukan nama/username:
 
 `id +{{nomor_uid}}`
