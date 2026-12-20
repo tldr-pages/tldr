@@ -3,7 +3,7 @@
 > Bir GitHub çekme isteği için CI kontrollerini görüntüle.
 > Daha fazla bilgi için: <https://cli.github.com/manual/gh_pr_checks>.
 
-- Geçerli dalın çekme isteği için kontrolleri göster:
+- Mevcut dalın çekme isteği için kontrolleri göster:
 
 `gh pr checks`
 
