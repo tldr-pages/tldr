@@ -1,0 +1,28 @@
+# tree-sitter
+
+> Parser generator tool and incremental parsing library.
+> More information: <https://tree-sitter.github.io/tree-sitter/>.
+
+- Display help for a subcommand:
+
+`tree-sitter {{subcommand}} --help`
+
+- Initialize a new grammar repository:
+
+`tree-sitter init`
+
+- Generate a parser from a grammar:
+
+`tree-sitter generate`
+
+- Parse one or more source files:
+
+`tree-sitter parse {{path/to/file}}`
+
+- Run a parser's tests:
+
+`tree-sitter test`
+
+- Display version:
+
+`tree-sitter --version`
