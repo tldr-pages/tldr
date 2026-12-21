@@ -15,7 +15,7 @@
 
 `sudo btrfs {{[f|filesystem]}} {{[de|defragment]}} {{[-v|--verbose]}} {{pad/naar/bestand}}`
 
-- Defragmenteer een map recursief (overschrijdt geen subvolumegrenzen):
+- Defragmenteer een map [r]ecursief (overschrijdt geen subvolumegrenzen):
 
 `sudo btrfs {{[f|filesystem]}} {{[de|defragment]}} {{[-v|--verbose]}} -r {{pad/naar/map}}`
 
