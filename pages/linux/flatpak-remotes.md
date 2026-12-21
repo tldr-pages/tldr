@@ -1,7 +1,7 @@
 # flatpak remotes
 
 > List remote repositories configured for Flatpak.
-> See also: `flatpak`, `flatpak-remote-info`.
+> See also: `flatpak remote-info`.
 > More information: <https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-remotes>.
 
 - List configured remotes for both user and system installations:
