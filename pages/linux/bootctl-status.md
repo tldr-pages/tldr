@@ -17,7 +17,7 @@
 
 - Display status in JSON format:
 
-`bootctl status --json={{short|pretty|off}}`
+`bootctl status --json={{short|pretty}}`
 
 - Display full output without a pager:
 
