@@ -11,27 +11,27 @@
 
 - Show information about a particular virtual machine:
 
-`VBoxManage showvminfo {{name|uuid}}`
+`VBoxManage showvminfo {{vm_name|uuid}}`
 
 - Start a virtual machine:
 
-`VBoxManage startvm {{name|uuid}}`
+`VBoxManage startvm {{vm_name|uuid}}`
 
 - Start a virtual machine in headless mode:
 
-`VBoxManage startvm {{name|uuid}} --type headless`
+`VBoxManage startvm {{vm_name|uuid}} --type headless`
 
 - Shut down the virtual machine and save its current state:
 
-`VBoxManage controlvm {{name|uuid}} savestate`
+`VBoxManage controlvm {{vm_name|uuid}} savestate`
 
 - Shut down the virtual machine without saving its state:
 
-`VBoxManage controlvm {{name|uuid}} poweroff`
+`VBoxManage controlvm {{vm_name|uuid}} poweroff`
 
 - Update VBox extension packs:
 
-`VBoxManage extpack install --replace {{VboxExtensionPackFileName}}`
+`VBoxManage extpack install --replace {{path/to/extension_pack.vbox-extpack}}`
 
 - Display help:
 
