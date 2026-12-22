@@ -9,4 +9,4 @@
 
 - Copy an artifact, that is not built using Maven to the remote repository:
 
-`mvn deploy:deploy-file {{[-D|--define]}} url={{URLOfTheRemoteRepository}} {{[-D|--define]}} repositoryId={{ServerIdFromSettingsXML}} {{[-D|--define]}} file={{FileToBeDeployed}}`
+`mvn deploy:deploy-file {{[-D|--define]}} url={{repository_url}} {{[-D|--define]}} repositoryId={{server_id}} {{[-D|--define]}} file={{path/to/file}}`
