@@ -14,7 +14,7 @@
 
 - Generate a SDK into a specific directory:
 
-`pulumi package gen-sdk {{path/to/schema.json}} --out {{path/to/directory}}`
+`pulumi package gen-sdk {{path/to/schema.json}} {{[-o|--out]}} {{path/to/directory}}`
 
 - Get the schema of a package:
 
