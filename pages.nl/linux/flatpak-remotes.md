@@ -1,7 +1,7 @@
 # flatpak remotes
 
 > Toon externe repositories die voor Flatpak zijn geconfigureerd.
-> Zie ook: `flatpak`, `flatpak-remote-info`.
+> Zie ook: `flatpak remote-info`.
 > Meer informatie: <https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-remotes>.
 
 - Toon geconfigureerde remotes voor zowel gebruikers- als systeeminstallaties:
