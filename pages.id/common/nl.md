@@ -23,7 +23,7 @@
 
 `nl -i {{inkremen}} {{jalan/menuju/berkas}}`
 
-- Tentukan format penomoran baris menjadi rata kanan [r] atau rata kiri [l], dengan nol di depan [z] atau tanpa [n]:
+- Tentukan format penomoran baris menjadi rata kanan ([r]) atau rata kiri ([l]), baik dengan memasukkan nol di depan ([z]) atau tidak ([n]):
 
 `nl -n {{rz|ln|rn}}`
 
