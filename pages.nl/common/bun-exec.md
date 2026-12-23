@@ -6,19 +6,19 @@
 
 - Voer een eenvoudig commando uit:
 
-`bun exec "echo hello"`
+`bun exec "{{echo hello}}"`
 
 - Voer een commando met vlaggen uit:
 
-`bun exec "ls -la"`
+`bun exec "{{ls -la}}"`
 
 - Voer een commando met aanhalingstekens uit:
 
-`bun exec "echo \"hello friends\""`
+`bun exec "{{echo \"hello friends\"}}"`
 
 - Voer een samengesteld shellcommando uit:
 
-`bun exec "mkdir test && cd test"`
+`bun exec "{{mkdir test && cd test}}"`
 
 - Voer een scriptbestand uit:
 
