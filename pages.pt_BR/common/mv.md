@@ -1,28 +1,36 @@
 # mv
 
-> Movimentação de arquivos entre diretórios, ou renomeá-los.
+> Move ou renomeia arquivos e diretórios.
 > Mais informações: <https://www.gnu.org/software/coreutils/manual/html_node/mv-invocation.html>.
 
-- Move um arquivo para um diretório arbitrário:
+- Renomeia um arquivo ou diretório quando o destino não é um diretório existente:
 
-`mv {{percorso/del/arquivo}} {{percorso/del/destino}}`
+`mv {{caminho/para/origem}} {{caminho/para/destino}}`
 
-- Move arquivos para outro diretório, mantendo os nomes dos arquivos:
+- Move um arquivo ou diretório para dentro de um diretório existente:
 
-`mv {{percorso/del/arquivo_1 percorso/del/arquivo_2 ...}} {{percorso/del/destino}}`
+`mv {{caminho/para/origem}} {{caminho/para/diretorio_existente}}`
 
-- Não requisita confirmação para sobrescrição de arquivos:
+- Move vários arquivos para dentro de um diretório existente, mantendo os nomes dos arquivos:
 
-`mv {{[-f|--force]}} {{percorso/del/arquivo}} {{percorso/del/destino}}`
+`mv {{caminho/para/origem1 caminho/para/origem2 ...}} {{caminho/para/diretorio_existente}}`
 
-- Requisita confirmação para sobrescrição de arquivos, independentemente das permissões de arquivo:
+- Não pede confirmação antes de sobrescrever arquivos existentes:
 
-`mv {{[-i|--interactive]}} {{percorso/del/arquivo}} {{percorso/del/destino}}`
+`mv {{[-f|--force]}} {{caminho/para/origem}} {{caminho/para/destino}}`
 
-- Não sobrescrita arquivos existentes no diretório de destino:
+- Pede confirmação de forma interativa antes de sobrescrever arquivos existentes, independentemente das permissões dos arquivos:
 
-`mv {{[-n|--no-clobber]}} {{percorso/del/arquivo}} {{percorso/del/destino}}`
+`mv {{[-i|--interactive]}} {{caminho/para/origem}} {{caminho/para/destino}}`
 
-- Move os arquivos em modo Verbose, mostrando os arquivos após sua movimentação:
+- Não sobrescreve arquivos existentes no destino:
 
-`mv {{[-v|--verbose]}} {{percorso/del/arquivo}} {{percorso/del/destino}}`
+`mv {{[-n|--no-clobber]}} {{caminho/para/origem}} {{caminho/para/destino}}`
+
+- Move arquivos em modo verboso, mostrando os arquivos depois de movidos:
+
+`mv {{[-v|--verbose]}} {{caminho/para/origem}} {{caminho/para/destino}}`
+
+- Especifica o diretório de destino para poder usar ferramentas externas que reúnem os arquivos a serem movidos:
+
+`{{find /var/log -type f -name '*.log' -print0}} | {{xargs -0}} mv {{[-t|--target-directory]}} {{caminho/para/diretorio_de_destino}}`

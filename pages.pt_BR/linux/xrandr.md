@@ -5,7 +5,7 @@
 
 - Exibe o estado atual do sistema (telas conhecidas, resoluções, ...):
 
-`xrandr {{[-q|--query]}}`
+`xrandr`
 
 - Desativa saídas desconectadas e ativa as conectadas com as configurações padrão:
 

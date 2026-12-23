@@ -1,7 +1,7 @@
 # pio platform
 
 > PlatformIO 개발 플랫폼 관리.
-> 더 많은 정보: <https://docs.platformio.org/en/latest/core/userguide/platforms/>.
+> 더 많은 정보: <https://docs.platformio.org/en/latest/platforms/index.html>.
 
 - 설치된 모든 개발 플랫폼 나열:
 

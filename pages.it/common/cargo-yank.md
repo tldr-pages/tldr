@@ -1,7 +1,7 @@
 # cargo yank
 
 > Rimuovi un crate pubblicato dall'indice. Questo dovrebbe essere usato solo quando hai pubblicato accidentalmente una versione gravemente difettosa.
-> Nota: questo non rimuove alcun dato. Il crate rimane disponibile dopo uno yank — questo impedisce solo che nuovi progetti lo usino.
+> Nota: questo non rimuove alcun dato. Il crate rimane disponibile dopo uno yank - questo impedisce solo che nuovi progetti lo usino.
 > Maggiori informazioni: <https://doc.rust-lang.org/cargo/commands/cargo-yank.html>.
 
 - Rimuovi la versione specificata di un crate dall'indice:
