@@ -19,7 +19,7 @@
 
 - Unduh semua berkas yang terdaftar di dalam direktori beserta subdirektorinya (tidak mengunduh elemen halaman yang tertanam):
 
-`wget {{[-mnp|--mirror --no-parent]}} {{https://example.com/some_path/}}`
+`wget {{[-mnp|--mirror --no-parent]}} {{https://example.com/suatu_jalur/}}`
 
 - Batasi kecepatan unduhan dan jumlah percobaan ulang koneksi:
 
