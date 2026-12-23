@@ -1,6 +1,6 @@
 # fzf
 
-> Interaktive Fuzzy-Suche fürs Terminal.
+> Interaktive Fuzzy-Suche für das Terminal.
 > Siehe auch: `sk`.
 > Weitere Informationen: <https://github.com/junegunn/fzf#usage>.
 
