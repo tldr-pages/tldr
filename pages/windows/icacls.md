@@ -8,30 +8,30 @@
 
 `icacls {{path\to\file_or_directory}}`
 
-- Grant a user specific permissions (use `/grant:r` to replace previously granted explicit permissions with matching inheritance flags; prefix `(OI)(CI)` on directories for inheritance):
+- Grant permissions (`/grant:r` replaces explicit grants with matching flags; prefix `(OI)(CI)` to inherit on directories):
 
-`icacls {{path\to\file_or_directory}} /grant {{username}}:{{F|M|RX|R|W|D}}`
+`icacls {{path\to\file_or_directory}} /grant {{username}}:{{F|M|RX|R|W|D|...}}`
 
-- Explicitly deny a user specific permissions (use `F` to block all access; simple rights like `M`, `W`, and `D` also deny `SYNCHRONIZE`, so use specific rights like `(DE)` to avoid blocking read/browse access):
+- Deny permissions (`F` blocks all; `M`, `W`, and `D` also deny `SYNCHRONIZE`; prefer specific rights like `(DE)` over `D`):
 
-`icacls {{path\to\file_or_directory}} /deny {{username}}:{{F|M|RX|R|W|D}}`
+`icacls {{path\to\file_or_directory}} /deny {{username}}:{{F|M|RX|R|W|D|(DE)|...}}`
 
-- Remove all explicit occurrences of a user from the DACL (use `/remove:g` or `/remove:d` to target only granted or denied rights):
+- Remove a user's explicit DACL entries (`/remove:g` or `/remove:d` for grants or denies only):
 
 `icacls {{path\to\file_or_directory}} /remove {{username}}`
 
-- Reset ACLs on a directory and its contents (append `\*` for contents only) to default inherited permissions recursively (`/t`) and continue on errors (`/c`):
+- Reset ACLs to inherited defaults (`/t` recurses, `/c` continues on errors; append `\*` for contents only):
 
 `icacls {{path\to\directory}} /reset /t /c`
 
-- Enable inheritance (`e`), disable inheritance and copy inherited ACEs (`d`), or disable inheritance and remove inherited ACEs (`r`):
+- Enable inheritance (`e`), or disable it and copy (`d`) or remove (`r`) inherited ACEs:
 
 `icacls {{path\to\file_or_directory}} /inheritance:{{e|d|r}}`
 
-- Save the DACLs of all contents inside a directory and its subdirectories (excluding the directory itself) to an ACL file:
+- Save DACLs of a directory's recursive contents (excluding the directory itself) to a file:
 
 `icacls {{path\to\directory}}\* /save {{path\to\acl_file}} /t`
 
-- Restore stored DACLs from an ACL file to files in a directory (specify the parent directory if saved without `\*`):
+- Restore DACLs from a file to a directory's contents (use its parent if saved without `\*`):
 
 `icacls {{path\to\directory}} /restore {{path\to\acl_file}}`
