@@ -23,7 +23,7 @@
 
 - Batasi kecepatan unduhan dan jumlah percobaan ulang koneksi:
 
-`wget --limit-rate {{300k}} {{[-t|--tries]}} {{100}} {{https://example.com/some_path/}}`
+`wget --limit-rate {{300k}} {{[-t|--tries]}} {{100}} {{https://example.com/suatu_jalur/}}`
 
 - Unduh berkas dari server HTTP menggunakan Basic Auth (juga berlaku untuk FTP):
 
