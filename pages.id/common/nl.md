@@ -27,7 +27,7 @@
 
 `nl -n {{rz|ln|rn}}`
 
-- Tentukan lebar [w] penomoran baris (bawaan: 6):
+- Tentukan lebar ([w]) penomoran baris (bawaan: 6):
 
 `nl -w {{lebar_kolom}} {{jalan/menuju/berkas}}`
 
