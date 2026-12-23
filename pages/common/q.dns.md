@@ -17,12 +17,12 @@
 
 - Look up a record for a domain querying a specific server over QUIC and formatting to JSON:
 
-`q {{example.com}} {{A|MX|TXT|CNAME|NS|...}} @{{quic://ledns.eu:8853}} {{[-f|--format]}}={{JSON}}`
+`q {{example.com}} {{A|MX|TXT|CNAME|NS|...}} @{{quic://ledns.eu:8853}} {{[-f|--format]}} json`
 
 - Perform a reverse DNS lookup for an IP address:
 
-`q -x {{51.75.96.82}}`
+`q {{[-x|--reverse]}} {{51.75.96.82}}`
 
 - Request DNSSEC records by setting the DO bit:
 
-`q {{example.com}} {{A|MX|TXT|CNAME|NS|...}} --dnssec`
+`q {{example.com}} {{A|MX|TXT|CNAME|NS|...}} {{[-d|--dnssec]}}`
