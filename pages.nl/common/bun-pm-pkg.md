@@ -13,7 +13,7 @@
 
 - Toon meerdere eigenschappen:
 
-`bun pm pkg get {{eigenschap1 eigenschap2 eigenschap3 ...}}`
+`bun pm pkg get {{eigenschap1 eigenschap2 ...}}`
 
 - Toon een geneste eigenschap:
 

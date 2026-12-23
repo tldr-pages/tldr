@@ -25,7 +25,7 @@
 
 - Stel het `gzip`-compressieniveau in (0-9, standaard: 9):
 
-`bun pm pack --gzip-level 5`
+`bun pm pack --gzip-level {{5}}`
 
 - Toon alleen de bestandsnaam van de tarball en onderdruk uitgebreide logs:
 
