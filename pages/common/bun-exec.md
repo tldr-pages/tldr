@@ -6,19 +6,19 @@
 
 - Run a simple command:
 
-`bun exec "echo hello"`
+`bun exec "{{echo hello}}"`
 
 - Run a command with flags:
 
-`bun exec "ls -la"`
+`bun exec "{{ls -la}}"`
 
 - Run a command containing quotes:
 
-`bun exec "echo \"hello friends\""`
+`bun exec "{{echo \"hello friends\"}}"`
 
 - Run a combined shell command:
 
-`bun exec "mkdir test && cd test"`
+`bun exec "{{mkdir test && cd test}}"`
 
 - Run a script file:
 
