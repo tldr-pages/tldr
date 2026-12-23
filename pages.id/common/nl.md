@@ -11,7 +11,7 @@
 
 `{{perintah}} | nl -`
 
-- Beri nomor pada semua [a] baris [b]adan termasuk baris kosong, atau biarkan baris [b]adan tanpa nomor [n]:
+- Beri nomor pada semu[a] baris [b]adan termasuk baris kosong, atau biarkan baris [b]adan tanpa [n]omor:
 
 `nl -b {{a|n}} {{jalan/menuju/berkas}}`
 
