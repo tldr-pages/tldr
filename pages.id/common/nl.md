@@ -31,6 +31,6 @@
 
 `nl -w {{lebar_kolom}} {{jalan/menuju/berkas}}`
 
-- Gunakan string tertentu untuk memisahkan [s] nomor baris dari barisnya (bawaan: `TAB`):
+- Gunakan string tertentu untuk memi[s]ahkan nomor baris dari barisnya (bawaan: `TAB`):
 
 `nl -s {{pemisah}} {{jalan/menuju/berkas}}`
