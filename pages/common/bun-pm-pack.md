@@ -25,7 +25,7 @@
 
 - Set the `gzip` compression level (0-9, default: 9):
 
-`bun pm pack --gzip-level 5`
+`bun pm pack --gzip-level {{5}}`
 
 - Output only the tarball filename and suppress verbose logs:
 
