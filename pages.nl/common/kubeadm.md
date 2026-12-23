@@ -13,7 +13,7 @@
 
 - Maak een nieuw bootstrap-token aan met een TTL van 12 uur:
 
-`kubeadm token create --ttl {{12h0m0s}}`
+`kubeadm token create --ttl 12h0m0s`
 
 - Controleer of het Kubernetes-cluster geüpgraded kan worden en welke versies beschikbaar zijn:
 
@@ -27,6 +27,6 @@
 
 `kubeadm config view`
 
-- Maak wijzigingen ongedaan die door 'kubeadm init' of 'kubeadm join' aan de host zijn gemaakt:
+- Maak wijzigingen ongedaan die door `kubeadm init` of `kubeadm join` aan de host zijn gemaakt:
 
 `kubeadm reset`
