@@ -25,6 +25,7 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 [id](#id) •
 [it](#it) •
 [ja](#ja) •
+[ka](#ka) •
 [ko](#ko) •
 [lo](#lo) •
 [ml](#ml) •
@@ -201,6 +202,14 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 ```markdown
 > 詳細情報: <https://example.com>。
+```
+
+---
+
+### ka
+
+```markdown
+> დამატებითი ინფორმაცია: <https://example.com>.
 ```
 
 ---

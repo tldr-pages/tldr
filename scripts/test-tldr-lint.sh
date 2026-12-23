@@ -9,6 +9,9 @@ case $1 in
   *ar*|*bn*|*fa*|*he*|*hi*|*ja*|*ko*|*lo*|*ml*|*ne*|*si*|*ta*|*th*|*tr*|*ur*)
     checks+=",TLDR003,TLDR004,TLDR015"
   ;;
+  pages.ka|./pages.ka)
+    checks+=",TLDR015"
+  ;;
   *zh*)
     checks+=",TLDR003,TLDR004,TLDR005,TLDR015"
   ;;

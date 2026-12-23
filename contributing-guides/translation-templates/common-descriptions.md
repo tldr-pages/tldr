@@ -25,6 +25,7 @@ Only the left-alignment of the header gets lost and has to be re-added again (`|
 | id    | Tampilkan bantuan  | Tampilkan versi | [Interaktif]     |
 | it    | Mostra l'aiuto     | Mostra la versione | [Interattivo]    |
 | ja    | ヘルプを表示する     | バージョンを表示         | [対話的]          |
+| ka    | აჩვენე დახმარება   | აჩვენე ვერსია         | [ინტერაქტიული]     |
 | ko    | 도움말 표시             | 버전 표시                 | [대화형]            |
 | lo    |                    |                       |                  |
 | ml    | സഹായം കാണിക്കുക | പതിപ്പ് കാണിക്കുക | [ഇൻററാക്ടീവ്] |
