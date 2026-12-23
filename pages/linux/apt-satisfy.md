@@ -5,7 +5,11 @@
 
 - Install the packages needed to satisfy a dependency string:
 
-`sudo apt satisfy "{{package1, package2 (>= 1.0)}}"`
+`sudo apt satisfy "{{package1}}, {{package2}}"`
+
+- Satisfy a dependency with a minimum version:
+
+`sudo apt satisfy "{{package}} (>= {{version}})"`
 
 - Satisfy a dependency string with alternatives:
 
@@ -13,7 +17,7 @@
 
 - Satisfy multiple dependency strings:
 
-`sudo apt satisfy "{{package1}}" "{{package2 (>= 1.0)}}"`
+`sudo apt satisfy "{{package1}}" "{{package2}} (>= {{version}})"`
 
 - Remove packages that conflict with a dependency string, by prefixing it with `Conflicts: `:
 
