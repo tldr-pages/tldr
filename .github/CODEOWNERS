@@ -18,7 +18,7 @@
 /pages.ro/ @iamxorum
 /pages.ru/ @ivanbaluta @emmanuel-ferdman
 /pages.ta/ @kbdharun
-/pages.zh/ @BananaaaKING
+/pages.zh/ @BananaaaKING @hezhizhen
 
 /*.md @sbrl @kbdharun @sebastiaanspeck
 /.devcontainer/* @kbdharun @sebastiaanspeck
@@ -51,5 +51,5 @@
 /contributing-guides/*.ro.md @iamxorum
 /contributing-guides/*.ru.md @ivanbaluta @emmanuel-ferdman
 /contributing-guides/*.ta.md @kbdharun
-/contributing-guides/*.zh.md @BananaaaKING @Ninzero
+/contributing-guides/*.zh.md @BananaaaKING @Ninzero @hezhizhen
 /contributing-guides/*.zh_TW.md @Ninzero

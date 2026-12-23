@@ -2,7 +2,7 @@
 
 > GPU-accelerated screen locker for the Hyprland Wayland compositor.
 > Configured via `~/.config/hypr/hyprlock.conf`.
-> More information: <https://wiki.hypr.land/Hypr-Ecosystem/hyprlock/>.
+> More information: <https://wiki.hypr.land/hypr-ecosystem/user/hyprlock/>.
 
 - Lock the screen using the default configuration:
 

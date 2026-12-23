@@ -1,7 +1,7 @@
 # matlab
 
 > Numerical computation environment by MathWorks.
-> More information: <https://www.mathworks.com/help/matlab/matlab_env/startup-options/>.
+> More information: <https://www.mathworks.com/help/matlab/ref/matlablinux.html>.
 
 - Run without splash screen during startup:
 

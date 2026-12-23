@@ -3,30 +3,34 @@
 > Salva in un'area temporanea (stash) modifiche Git locali.
 > Maggiori informazioni: <https://git-scm.com/docs/git-stash>.
 
-- Salva in un'area temporanea modifiche locali, tranne i file nuovi e non tracciati:
+- Salva nello stash le modifiche correnti non committate:
 
-`git stash push {{[-m|--message]}} {{messaggio_di_stash_opzionale}}`
+`git stash`
 
-- Includi nello stash anche i file nuovi e non tracciati:
+- Salva nello stash le modifiche correnti, inclusi i file nuovi e non tracciati:
 
 `git stash {{[-u|--include-untracked]}}`
 
-- Seleziona per lo stash parti di file modificati in modo interattivo:
+- Seleziona in modo interattivo le parti di file modificati da salvare nello stash:
 
 `git stash {{[-p|--patch]}}`
 
-- Elenca tutti gli stash, mostrandone il nome, ramo relativo e messaggio:
+- Elenca tutti gli stash:
 
 `git stash list`
 
-- Applica uno stash (quello predefinito è l'ultimo, chiamato stash@{0}):
+- Mostra come patch le modifiche tra lo stash e il commit da cui è stato creato:
 
-`git stash apply {{nome_o_commit_stash_opzionale}}`
+`git stash show {{[-p|--patch]}}`
 
-- Applica uno stash (il predefinito è stash@{0}) e rimuovilo dalla lista degli stash se non ha causato conflitti:
+- Applica uno stash e rimuovilo dalla lista se l'applicazione non causa conflitti:
 
-`git stash pop {{nome_stash_opzionale}}`
+`git stash pop`
 
-- Rimuovi tutti gli stash:
+- Elimina l'ultimo stash:
+
+`git stash drop`
+
+- Elimina tutti gli stash:
 
 `git stash clear`

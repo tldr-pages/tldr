@@ -33,4 +33,4 @@
 
 - Keep going a given number of commits past the common ancestor:
 
-`git show-branch --more {{5}} {{branch_name1|ref1|commit1 branch_name2|ref2|commit2 ...}}`
+`git show-branch --more={{5}} {{branch_name1|ref1|commit1 branch_name2|ref2|commit2 ...}}`

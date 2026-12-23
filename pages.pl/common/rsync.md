@@ -30,8 +30,8 @@
 
 - Prześlij katalog ze zdalnego hosta, na którym działa `rsyncd` i usuń pliki w miejscu docelowym, które nie istnieją w źródle:
 
-`rsync {{[-r|--recursive]}} --delete rsync://{{host}}:{{ścieżka/do/źródła}} {{ścieżka/do/miejsca_docelowego}}`
+`rsync {{[-r|--recursive]}} --delete rsync://{{host}}/{{ścieżka/do/źródła}} {{ścieżka/do/miejsca_docelowego}}`
 
 - Prześlij plik poprzez SSH używając innego portu niż domyślny (22) i wyświetlaj globalny postęp:
 
-`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info=progress2 {{host}}:{{ścieżka/do/źródła}} {{ścieżka/do/miejsca_docelowego}}`
+`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info progress2 {{host}}:{{ścieżka/do/źródła}} {{ścieżka/do/miejsca_docelowego}}`
