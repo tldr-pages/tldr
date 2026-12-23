@@ -31,6 +31,6 @@
 
 `sudo crun kill {{container_id}} {{signal}}`
 
-- Delete a stopped container:
+- Delete a container, killing it first if it is running:
 
 `sudo crun delete {{[-f|--force]}} {{container_id}}`
