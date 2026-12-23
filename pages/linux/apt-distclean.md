@@ -20,4 +20,4 @@
 
 - Remove the package lists from a specific directory:
 
-`sudo apt distclean {{[-o|--option]}} {{Dir::State::Lists}}={{path/to/directory}}`
+`sudo apt distclean {{[-o|--option]}} Dir::State::Lists={{path/to/directory}}`
