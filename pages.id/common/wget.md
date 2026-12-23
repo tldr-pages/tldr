@@ -15,7 +15,7 @@
 
 - Unduh satu halaman web beserta semua sumber dayanya (skrip, stylesheet, gambar, dll.) dengan jeda 3 detik di antara setiap permintaan:
 
-`wget {{[-pkw|--page-requisites --convert-links --wait]}} 3 {{https://example.com/some_page.html}}`
+`wget {{[-pkw|--page-requisites --convert-links --wait]}} 3 {{https://example.com/suatu_halaman.html}}`
 
 - Unduh semua berkas yang terdaftar di dalam direktori beserta subdirektorinya (tidak mengunduh elemen halaman yang tertanam):
 
