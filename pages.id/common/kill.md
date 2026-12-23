@@ -4,7 +4,7 @@
 > Semua sinyal kecuali `SIGKILL` dan `SIGSTOP` dapat ditangkap oleh proses agar dapat berhenti dengan bersih.
 > Informasi lebih lanjut: <https://manned.org/kill.1posix>.
 
-- Hentikan program menggunakan sinyal bawaan `SIGTERM` (terminate):
+- Hentikan program menggunakan sinyal penghenti bawaan `SIGTERM` (terminate):
 
 `kill {{id_proses}}`
 
