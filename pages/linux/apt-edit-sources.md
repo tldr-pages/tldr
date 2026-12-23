@@ -14,4 +14,4 @@
 
 - Edit the package sources using a specific text editor:
 
-`sudo apt edit-sources -o Dir::Bin::Editor={{nano}}`
+`sudo apt edit-sources {{[-o|--option]}} Dir::Bin::Editor={{nano}}`
