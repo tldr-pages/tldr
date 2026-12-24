@@ -3,10 +3,6 @@
 > Parser generator tool and incremental parsing library.
 > More information: <https://tree-sitter.github.io/tree-sitter/>.
 
-- Display help for a subcommand:
-
-`tree-sitter {{subcommand}} --help`
-
 - Initialize a new grammar repository:
 
 `tree-sitter {{[i|init]}}`
@@ -22,6 +18,10 @@
 - Run a parser's tests:
 
 `tree-sitter {{[t|test]}}`
+
+- Display help for a subcommand:
+
+`tree-sitter {{subcommand}} --help`
 
 - Display version:
 
