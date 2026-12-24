@@ -6,19 +6,19 @@
 
 - Esegui un comando semplice:
 
-`bun exec "echo hello"`
+`bun exec "{{echo hello}}"`
 
 - Esegui un comando con flag:
 
-`bun exec "ls -la"`
+`bun exec "{{ls -la}}"`
 
 - Esegui un comando contenente virgolette:
 
-`bun exec "echo \"hello friends\""`
+`bun exec "{{echo \"hello friends\"}}"`
 
 - Esegui un comando shell combinato:
 
-`bun exec "mkdir test && cd test"`
+`bun exec "{{mkdir test && cd test}}"`
 
 - Esegui un file di script:
 
