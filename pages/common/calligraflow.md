@@ -1,7 +1,8 @@
 # calligraflow
 
 > Calligra's flowchart and diagram application.
-> See also: `calligrastage`, `calligrawords`, `calligrasheets`.
+> Note: Calligra Flow has been deprecated in favor of Karbon.
+> See also: `calligrasheets`, `calligrastage`, `calligrawords`, `karbon`.
 > More information: <https://manned.org/calligraflow>.
 
 - Launch the flowchart and diagram application:

@@ -1,24 +1,28 @@
 # btrfs property
 
-> Ottiene, imposta o elenca proprietà per oggetti BTRFS (file, directory, sottovolumi, filesystem o dispositivi).
+> Ottieni, imposta o elenca le proprietà di un oggetto di un filesystem BTRFS (file, directory, sottovolumi, filesystem o dispositivi).
 > Maggiori informazioni: <https://btrfs.readthedocs.io/en/latest/btrfs-property.html>.
 
-- Elenca le proprietà disponibili (e descrizioni) per l'oggetto btrfs dato:
+- Elenca le proprietà disponibili (e le descrizioni) per l'oggetto btrfs dato:
 
-`sudo btrfs {{[p|property]}} {{[l|list]}} {{percorso/all/oggetto_btrfs}}`
+`sudo btrfs {{[p|property]}} {{[l|list]}} {{percorso/dell/oggetto_btrfs}}`
 
-- Ottiene tutte le proprietà per l'oggetto btrfs dato:
+- Ottieni tutte le proprietà per l'oggetto btrfs dato:
 
-`sudo btrfs {{[p|property]}} {{[g|get]}} {{percorso/all/oggetto_btrfs}}`
+`sudo btrfs {{[p|property]}} {{[g|get]}} {{percorso/dell/oggetto_btrfs}}`
 
-- Ottiene la proprietà `label` per il filesystem o dispositivo btrfs dato:
+- Ottieni la proprietà `label` per il filesystem o dispositivo btrfs dato:
 
-`sudo btrfs {{[p|property]}} {{[g|get]}} {{percorso/al/filesystem_btrfs}} label`
+`sudo btrfs {{[p|property]}} {{[g|get]}} {{percorso/del/filesystem_btrfs}} label`
 
-- Ottiene tutte le proprietà specifiche del tipo di oggetto per il filesystem o dispositivo btrfs dato:
+- Ottieni tutte le proprietà specifiche del tipo di oggetto per il filesystem o dispositivo btrfs dato:
 
-`sudo btrfs {{[p|property]}} {{[g|get]}} -t {{subvol|filesystem|inode|device}} {{percorso/al/filesystem_btrfs}}`
+`sudo btrfs {{[p|property]}} {{[g|get]}} -t {{subvol|filesystem|inode|device}} {{percorso/del/filesystem_btrfs}}`
 
-- Imposta la proprietà `compression` per un inode btrfs dato (file o directory):
+- Imposta la proprietà `compression` per un dato inode btrfs (file o directory):
 
-`sudo btrfs {{[p|property]}} {{[s|set]}} {{percorso/all/inode_btrfs}} compression {{zstd|zlib|lzo|none}}`
+`sudo btrfs {{[p|property]}} {{[s|set]}} {{percorso/dell/inode_btrfs}} compression {{zstd|zlib|lzo|none}}`
+
+- Imposta la proprietà `ro` (sola lettura) per un dato sottovolume btrfs:
+
+`sudo btrfs {{[p|property]}} {{[s|set]}} {{percorso/del/sottovolume_btrfs}} ro {{true|false}}`

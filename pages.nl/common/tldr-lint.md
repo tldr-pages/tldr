@@ -10,7 +10,7 @@
 
 - Negeer specifieke `tldr-lint` foutcodes tijdens het controleren:
 
-`tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}}`
+`tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}} {{pad/naar/pagina_of_map}}`
 
 - Formatteer een specifieke pagina naar `stdout`:
 

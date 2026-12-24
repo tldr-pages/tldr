@@ -14,7 +14,7 @@
 
 - Add a package with a version requirement:
 
-`uv add {{package>=1.2.3}}`
+`uv add "{{package>=1.2.3}}"`
 
 - Add packages to an optional dependency group, which will be included when published:
 

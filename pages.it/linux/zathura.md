@@ -1,33 +1,37 @@
 # zathura
 
-> Un visualizzatore di documenti ispirato a vim, con una linea di comando integrata.
-> Assicurati che sia installata un backend (poppler, PostScript, o DjVu).
+> Un visualizzatore di documenti modale in stile Vim, con una riga di comando integrata.
+> Assicurati che sia installato un backend (poppler, PostScript o DjVu).
 > Maggiori informazioni: <https://pwmt.org/projects/zathura/>.
 
-- Aprire un file:
+- Apri un file:
 
 `zathura {{percorso/del/file}}`
 
-- Navigare sinistra/sopra/sotto/destra:
+- Spostati a sinistra/in basso/in alto/a destra:
 
 `{{<h>|<j>|<k>|<l>|<ArrowKeys>}}`
 
-- Ruotare:
+- Ruota:
 
 `<r>`
 
-- Invertire i colori:
+- Inverti i colori:
 
 `<Ctrl r>`
 
-- Ricercare all'interno del testo una stringa:
+- Cerca nel testo una data stringa:
 
-`</>{{string}}`
+`</>{{stringa}}`
 
-- Creare/eliminare i segnalibri:
+- Crea/elimina segnalibri:
 
-`<:>{{bmark|bdelete}} {{bookmark_name}}<Enter>`
+`<:>{{bmark|bdelete}} {{nome_segnalibro}}<Enter>`
 
-- Lista dei segnalibri:
+- Elenca i segnalibri:
 
 `<:>blist<Enter>`
+
+- Segui i link:
+
+`<f>{{numero_link}}<Enter>`

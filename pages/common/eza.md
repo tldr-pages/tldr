@@ -21,7 +21,7 @@
 
 - Display a tree of files, three levels deep:
 
-`eza {{[-lT|--long --tree]}} {{[-L|--level]}} {{3}}`
+`eza {{[-lT|--long --tree]}} {{[-L|--level]}} 3`
 
 - List files sorted by modification date (oldest first):
 

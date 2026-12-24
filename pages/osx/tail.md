@@ -24,6 +24,6 @@
 
 `tail -F {{path/to/file}}`
 
-- Show last `count` lines in a file and refresh every `seconds` seconds:
+- Print a whole file in reverse order, last line first:
 
-`tail -n {{count}} -s {{seconds}} -f {{path/to/file}}`
+`tail -r {{path/to/file}}`
