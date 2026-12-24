@@ -17,7 +17,7 @@
 
 - Parse one or more source files:
 
-`tree-sitter parse {{path/to/file}}`
+`tree-sitter {{[p|parse]}} {{path/to/file}}`
 
 - Run a parser's tests:
 
