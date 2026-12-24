@@ -25,7 +25,7 @@
 
 - gzip 압축 단계 설정 (0-9, 기본: 9):
 
-`bun pm pack --gzip-level 5`
+`bun pm pack --gzip-level {{5}}`
 
 - tarball 파일명만 출력하고 상세 로그 생략:
 
