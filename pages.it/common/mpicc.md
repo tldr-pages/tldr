@@ -1,7 +1,7 @@
 # mpicc
 
 > Involucro Open MPI per il compilatore di C.
-> Maggiori informazioni: <https://www.mpich.org/static/docs/latest/www1/mpicc.html>.
+> Maggiori informazioni: <https://docs.open-mpi.org/en/main/man-openmpi/man1/ompi-wrapper-compiler.1.html>.
 
 - Compila un file sorgente in un file oggetto:
 

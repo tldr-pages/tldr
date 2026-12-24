@@ -9,7 +9,7 @@
 
 - JSON 데이터를 받아 출력 형식을 보기 좋게 출력:
 
-`echo '{"hello":"world"}' | mlr --ijson --opprint cat`
+`{{echo '{"hello":"world"}'}} | mlr --ijson --opprint cat`
 
 - 특정 필드를 알파벳 순서로 정렬:
 
@@ -25,8 +25,8 @@
 
 - JSON을 받아 출력 형식을 수직 JSON으로 포맷:
 
-`echo '{"hello":"world", "foo":"bar"}' | mlr --ijson --ojson --jvstack cat`
+`{{echo '{"hello":"world", "foo":"bar"}'}} | mlr --ijson --ojson --jvstack cat`
 
 - 압축된 CSV 파일의 숫자를 문자열로 처리하여 행 필터링:
 
-`mlr --prepipe 'gunzip' --csv filter -S '${{필드명}} =~ "{{정규_표현식}}"' {{예제.csv.gz}}`
+`mlr --prepipe 'gunzip' {{[-c|--csv]}} filter {{[-S|--infer-none]}} '${{필드명}} =~ "{{정규_표현식}}"' {{예제.csv.gz}}`

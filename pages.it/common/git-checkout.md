@@ -1,32 +1,36 @@
 # git checkout
 
-> Cambia rami o ripristina i file dell'albero di lavoro.
+> Passa a un ramo o ripristina percorsi nell'albero di lavoro.
 > Maggiori informazioni: <https://git-scm.com/docs/git-checkout>.
 
-- Crea e passa ad un nuovo ramo:
+- Crea e passa a un nuovo ramo:
 
 `git checkout -b {{nome_ramo}}`
 
-- Crea e passa ad un nuovo ramo a partire dal riferimento specificato (ramo-locale, remote/ramo-remoto, tag sono alcuni esempi di riferimenti validi):
+- Crea e passa a un nuovo ramo a partire dal riferimento specificato (ramo, remote/ramo e tag sono esempi di riferimenti validi):
 
 `git checkout -b {{nome_ramo}} {{riferimento}}`
 
-- Passa ad un ramo locale esistente:
+- Passa a un ramo locale esistente:
 
 `git checkout {{nome_ramo}}`
 
-- Passa ad un ramo remoto esistente:
+- Passa al ramo su cui ci si trovava in precedenza:
+
+`git checkout -`
+
+- Passa a un ramo remoto esistente:
 
 `git checkout {{[-t|--track]}} {{nome_repository_remoto}}/{{nome_ramo}}`
 
-- Annulla tutte le modifiche nella directory corrente che non sono state aggiunte all'area di stage (vedi `git reset` per più comandi simili):
+- Annulla tutte le modifiche nella directory corrente non aggiunte all'area di stage (vedi `git reset` per altri comandi di annullamento):
 
 `git checkout .`
 
-- Annulla tutte le modifiche di un dato file non aggiunte all'area di stage:
+- Annulla le modifiche di un dato file non aggiunte all'area di stage:
 
-`git checkout {{nome_file}}`
+`git checkout {{percorso/del/file}}`
 
-- Sostituisci un file con il contenuto del suo corrispondente localizzato su un altro ramo:
+- Sostituisci un file nella directory corrente con la versione committata in un dato ramo:
 
-`git checkout {{nome_ramo}} -- {{nome_file}}`
+`git checkout {{nome_ramo}} -- {{percorso/del/file}}`

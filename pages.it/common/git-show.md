@@ -1,32 +1,36 @@
 # git show
 
-> Mostra vari tipi di oggetti Git (commit, tag, etc.).
+> Mostra vari tipi di oggetti Git (commit, tag, ecc.).
 > Maggiori informazioni: <https://git-scm.com/docs/git-show>.
 
-- Mostra informazioni sull'ultimo commit (hash, messaggio, modifiche, ed altri metadati):
+- Mostra informazioni sull'ultimo commit (hash, messaggio, modifiche e altri metadati):
 
 `git show`
 
-- Mostra informazioni su un dato commit:
+- Mostra informazioni su uno specifico commit, tag o ramo (ad esempio `HEAD` per l'ultimo commit):
 
-`git show {{commit}}`
+`git show {{commit|tag|ramo}}`
 
-- Mostra informazioni sul commit associato ad un tag specifico:
+- Mostra un riepilogo delle modifiche di uno specifico commit:
 
-`git show {{tag}}`
+`git show --summary {{commit}}`
 
-- Mostra informazioni sul terzo commit dalla cima del ramo:
+- Ignora gli spazi bianchi nel confronto delle righe:
 
-`git show {{ramo}}~{{3}}`
+`git show {{[-w|--ignore-all-space]}}`
 
-- Mostra il messaggio di commit su linea singola, senza mostrare il diff:
+- Mostra il messaggio di un commit su una sola riga, senza mostrare il diff:
 
-`git show --oneline -s {{commit}}`
+`git show --oneline {{[-s|--no-patch]}} {{commit}}`
 
-- Mostra solo la lista dei file modificati in un commit:
+- Mostra le statistiche delle modifiche ai file (ad esempio righe aggiunte e rimosse):
 
 `git show --stat {{commit}}`
 
-- Mostra il contenuto di un file ad una data revisione (ad esempio, in un ramo, tag o commit):
+- Mostra un elenco semplificato di tutti i file modificati in un commit (modificati, aggiunti e cancellati):
+
+`git show --name-only {{commit}}`
+
+- Mostra il contenuto di un file a una data revisione (ad esempio un ramo, tag o commit):
 
 `git show {{revisione}}:{{percorso/del/file}}`

@@ -1,7 +1,7 @@
 # mpicc
 
 > Open MPI C 래퍼 컴파일러.
-> 더 많은 정보: <https://www.mpich.org/static/docs/latest/www1/mpicc.html>.
+> 더 많은 정보: <https://docs.open-mpi.org/en/main/man-openmpi/man1/ompi-wrapper-compiler.1.html>.
 
 - 소스 코드 파일을 개체 파일로 컴파일:
 
