@@ -1,7 +1,9 @@
 # rgview
 
+> A read-only and restricted version of `gvim`, with shell commands disabled.
 > This command is an alias of `vim -RgZ`.
+> More information: <https://manned.org/rgview>.
 
-- View documentation for the original command:
+- Open a file:
 
-`tldr vim`
+`rgview {{path/to/file}}`

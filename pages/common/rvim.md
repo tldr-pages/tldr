@@ -1,7 +1,9 @@
 # rvim
 
+> A restricted version of `vim`, with shell commands disabled.
 > This command is an alias of `vim -Z`.
+> More information: <https://manned.org/rvim>.
 
-- View documentation for the original command:
+- Open a file:
 
-`tldr vim`
+`rvim {{path/to/file}}`

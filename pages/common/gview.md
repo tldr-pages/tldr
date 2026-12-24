@@ -1,7 +1,9 @@
 # gview
 
+> A read-only version of `gvim`.
 > This command is an alias of `vim -Rg`.
+> More information: <https://manned.org/gview>.
 
-- View documentation for the original command:
+- Open a file:
 
-`tldr vim`
+`gview {{path/to/file}}`
