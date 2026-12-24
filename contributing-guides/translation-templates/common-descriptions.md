@@ -45,6 +45,7 @@ Only the left-alignment of the header gets lost and has to be re-added again (`|
 | th    | แสดงวิธีใช้งาน     | แสดงเวอร์ชัน          | [อินเทอร์แอคทีฟ] |
 | tr    | Yardımı görüntüle  | Sürümü görüntüle      | [Etkileşimli]    |
 | uk    |                    |                       |                  |
+| ur    | مدد دکھائیں        | ورژن دکھائیں          | [انٹرایکٹو]      |
 | uz    | Yordamni ko'rsatish    | Versiyani ko'rsatish      | [Interaktiv]        |
 | vi    | Hiển thị trợ giúp  | Hiển thị phiên bản    | [Tương tác]      |
 | zh    | 显示帮助               | 显示版本                  | [交互式]            |
