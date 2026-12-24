@@ -13,7 +13,7 @@
 
 - Generate a parser from a grammar:
 
-`tree-sitter generate`
+`tree-sitter {{[g|generate]}}`
 
 - Parse one or more source files:
 
