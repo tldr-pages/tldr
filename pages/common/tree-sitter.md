@@ -9,7 +9,7 @@
 
 - Initialize a new grammar repository:
 
-`tree-sitter init`
+`tree-sitter {{[i|init]}}`
 
 - Generate a parser from a grammar:
 
