@@ -9,27 +9,27 @@
 
 - ファイルをフォーマットし、その場で上書きする:
 
-`biome format --write {{path/to/file_or_directory}}`
+`biome format --write {{ディレクトリ/サブディレクトリ/ファイルまたはディレクトリ}}`
 
 - 変更を加えずにフォーマットをチェックする:
 
-`biome format {{path/to/file_or_directory}}`
+`biome format {{ディレクトリ/サブディレクトリ/ファイルまたはディレクトリ}}`
 
 - ファイルをリントし、安全な修正を適用する:
 
-`biome lint --write {{path/to/file_or_directory}}`
+`biome lint --write {{ディレクトリ/サブディレクトリ/ファイルまたはディレクトリ}}`
 
 - フォーマット、リントおよびインポートの並び替えを行い、安全な修正を適用する:
 
-`biome check --write {{path/to/file_or_directory}}`
+`biome check --write {{ディレクトリ/サブディレクトリ/ファイルまたはディレクトリ}}`
 
 - CIモードで全てのチェックを行う (修正を適用せず、問題が見つかった場合はエラーで終了する):
 
-`biome ci {{path/to/file_or_directory}}`
+`biome ci {{ディレクトリ/サブディレクトリ/ファイルまたはディレクトリ}}`
 
 - 特定のリントルールについて説明する:
 
-`biome explain {{rule_name}}`
+`biome explain {{ルール名}}`
 
 - バージョンを出力する:
 
