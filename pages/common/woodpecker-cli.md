@@ -1,7 +1,7 @@
 # woodpecker-cli
 
 > Manage, configure, and inspect Woodpecker CI servers, and run workflows locally.
-> More information: <https://woodpecker-ci.org/docs/cli>.
+> More information: <https://woodpecker-ci.org/docs/cli/reference>.
 
 - Lint all workflows in the current project:
 

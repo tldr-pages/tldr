@@ -9,12 +9,12 @@
 
 - 反汇编并列出一个内置类文件：
 
-`javap java.{{包}}.{{类}}`
+`javap java.{{软件包}}.{{类}}`
 
 - 显示帮助：
 
 `javap -help`
 
-- 显示版本信息：
+- 显示版本：
 
 `javap -version`

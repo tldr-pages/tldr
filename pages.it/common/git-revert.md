@@ -1,20 +1,28 @@
 # git revert
 
-> Crea nuovi commit che invertano i risultati dei commit precedenti.
+> Crea nuovi commit che invertono gli effetti di commit precedenti.
 > Maggiori informazioni: <https://git-scm.com/docs/git-revert>.
 
 - Inverti il commit più recente:
 
-`git revert {{HEAD}}`
+`git revert HEAD`
 
-- Inverti il quintùltimo commit:
+- Inverti il quintultimo commit:
 
-`git revert HEAD~{{4}}`
+`git revert HEAD~4`
+
+- Inverti uno specifico commit:
+
+`git revert {{0c01a9}}`
 
 - Inverti più commit:
 
-`git revert {{nome_ramo~5..nome_ramo~2}}`
+`git revert {{nome_ramo~5}}..{{nome_ramo~2}}`
 
-- Inverti senza creare nuovi commit, ma modificando l'albero di lavoro:
+- Non creare nuovi commit, modifica solo l'albero di lavoro:
 
-`git revert -n {{0c01a9..9a1743}}`
+`git revert {{[-n|--no-commit]}} {{0c01a9}}..{{9a1743}}`
+
+- Annulla un revert dopo un conflitto di unione:
+
+`git revert --abort`

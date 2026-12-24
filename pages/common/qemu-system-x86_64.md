@@ -15,7 +15,7 @@
 
 `qemu-system-x86_64 -hda {{/dev/storage_device}} -m {{4096}}`
 
-- Do not launch a VNC server:
+- Do not launch with graphics or a VNC server:
 
 `qemu-system-x86_64 -hda {{image_name.img}} -m {{4096}} -nographic`
 

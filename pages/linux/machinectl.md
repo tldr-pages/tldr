@@ -16,6 +16,18 @@
 
 `machinectl list`
 
+- List locally installed container and virtual machine images:
+
+`machinectl list-images`
+
+- Display the status and recent logs of a machine:
+
+`machinectl status {{machine_name}}`
+
+- Display a machine's properties as key-value pairs:
+
+`machinectl show {{machine_name}}`
+
 - Open an interactive shell inside the machine:
 
 `sudo machinectl shell {{machine_name}}`

@@ -18,11 +18,11 @@
 
 - [Interactief] Maak een partitie van 16 GB aan met het gespecificeerde bestandssysteem in interactieve modus (`GPT`-partitietabel):
 
-`mkpart {{partitie_naam}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} {{16G}}`
+`mkpart {{partitie_naam}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} 16G`
 
 - [Interactief] Maak een partitie van 16 GB aan met het gespecificeerde bestandssysteem in interactieve modus (`MBR`-partitietabel):
 
-`mkpart {{primary|logical|extended}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} {{16G}}`
+`mkpart {{primary|logical|extended}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} 16G`
 
 - [Interactief] Wijzig de grootte van een partitie in interactieve modus:
 

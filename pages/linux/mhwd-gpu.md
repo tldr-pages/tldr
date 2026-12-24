@@ -1,7 +1,7 @@
 # mhwd-gpu
 
 > Configure graphics cards in Manjaro.
-> More information: <https://wiki.manjaro.org/index.php/Configure_NVIDIA_(non-free)_settings_and_load_them_on_Startup/en#Configure_The_Resolution.2FRefresh_Rate>.
+> More information: <https://wiki.manjaro.org/index.php?title=Configure_NVIDIA_(non-free)_settings_and_load_them_on_Startup/en#Configure_The_Resolution.2FRefresh_Rate>.
 
 - Show current Xorg configuration path:
 

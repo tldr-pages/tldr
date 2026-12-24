@@ -14,8 +14,8 @@
 
 - Despeja configurações do daemon em formato JSON:
 
-`transmission-daemon {{[-d|--dump-settings]}} > {{caminho/para/arquivo.json}}`
+`transmission-daemon {{[-d|--dump-settings]}} >{{caminho/para/arquivo.json}}`
 
 - Inicia com configurações específicas para a interface web:
 
-`transmission-daemon {{[-t|--auth]}} {{[-u|--username]}} {{usuario}} {{[-v|--password]}} {{senha}} {{[-p|--port]}} {{9091}} {{[-a|--allowed]}} {{127.0.0.1}}`
+`transmission-daemon {{[-t|--auth]}} {{[-u|--username]}} {{nome_do_usuario}} {{[-v|--password]}} {{senha}} {{[-p|--port]}} {{9091}} {{[-a|--allowed]}} {{127.0.0.1}}`

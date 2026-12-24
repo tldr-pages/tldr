@@ -9,7 +9,7 @@
 
 - 특정 디렉터리에서 `string`을 포함하는 파일을 찾음:
 
-`ag string {{경로/대상/디렉터리}}`
+`ag string {{경로/대상/폴더}}`
 
 - `string`을 포함하는 파일을 찾지만, 파일 이름만 출력:
 
@@ -21,7 +21,7 @@
 
 - 이름이 `file_name`과 일치하는 파일에서 `string`을 찾음:
 
-`ag string {{[-G|--file-search-regex]}} file_name`
+`ag string {{[-G|--file-search-regex]}} {{file_name}}`
 
 - 내용이 `regex`와 일치하는 파일을 찾음:
 

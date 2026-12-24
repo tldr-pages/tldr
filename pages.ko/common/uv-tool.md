@@ -5,11 +5,15 @@
 
 - 패키지를 설치하지 않고 명령 실행:
 
-`uv tool run {{명령}}`
+`uv tool run {{명령어}}`
 
 - Python 패키지를 시스템 전역에 설치:
 
 `uv tool install {{패키지}}`
+
+- Git 저장소의 특정 태그에서 설치:
+
+`uv tool install "git+{{저장소_URL}}@{{v1.2.3}}"`
 
 - 설치된 Python 패키지 업그레이드:
 

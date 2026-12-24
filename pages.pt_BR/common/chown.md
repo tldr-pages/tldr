@@ -1,29 +1,33 @@
 # chown
 
-> Muda o usuário e grupo donos de arquivos e diretórios.
+> Muda o usuário e o grupo donos de arquivos e diretórios.
 > Veja também: `chgrp`.
 > Mais informações: <https://www.gnu.org/software/coreutils/manual/html_node/chown-invocation.html>.
 
-- Muda o usuário que é dono de um arquivo ou diretório:
+- Muda o usuário dono de um arquivo/diretório:
 
-`chown {{usuario}} {{caminho/para/arquivo_ou_diretório}}`
+`sudo chown {{usuario}} {{caminho/para/arquivo_ou_diretorio}}`
 
-- Muda o usuário e grupo que são donos de um arquivo/diretório:
+- Muda o usuário e o grupo donos de um arquivo/diretório:
 
-`chown {{usuario}}:{{grupo}} {{caminho/para/arquivo_ou_diretório}}`
+`sudo chown {{usuario}}:{{grupo}} {{caminho/para/arquivo_ou_diretorio}}`
 
-- Muda o usuário dono e o grupo para que ambos tenha o nome `usuario`:
+- Muda o usuário e o grupo donos para que ambos tenham o nome `usuario`:
 
-`chown {{usuario}}: {{caminho/para/arquivo_ou_diretorio}}`
+`sudo chown {{usuario}}: {{caminho/para/arquivo_ou_diretorio}}`
 
-- Recursivamente muda o dono de um diretório e seu conteúdo:
+- Muda o grupo de um arquivo para um grupo ao qual o usuário atual pertence:
 
-`chown {{[-R|--recursive]}} {{usuario}} {{caminho/para/diretório}}`
+`chown :{{grupo}} {{caminho/para/arquivo_ou_diretorio}}`
+
+- Muda recursivamente o dono de um diretório e de seu conteúdo:
+
+`sudo chown {{[-R|--recursive]}} {{usuario}} {{caminho/para/diretorio}}`
 
 - Muda o dono de um link simbólico:
 
-`chown {{[-h|--no-dereference]}} {{usuario}} {{caminho/para/symlink}}`
+`sudo chown {{[-h|--no-dereference]}} {{usuario}} {{caminho/para/link_simbolico}}`
 
-- Muda o dono de um arquivo/diretório para ficar igual a um arquivo de referência:
+- Muda o dono de um arquivo/diretório para ficar igual ao de um arquivo de referência:
 
-`chown --reference {{caminho/para/arquivo_de_referência}} {{caminho/para/arquivo_ou_diretório}}`
+`sudo chown --reference {{caminho/para/arquivo_de_referencia}} {{caminho/para/arquivo_ou_diretorio}}`

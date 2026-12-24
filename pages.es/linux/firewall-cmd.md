@@ -10,7 +10,7 @@
 
 - Mueve permanentemente la interfaz a la zona de bloqueo, bloqueando efectivamente toda comunicación:
 
-`firewall-cmd --permanent --zone {{block}} --change-interface {{enp1s0}}`
+`firewall-cmd --permanent --zone block --change-interface {{enp1s0}}`
 
 - Abre permanentemente el puerto para un servicio en la zona especificada (como el puerto 443 cuando está en la zona `public`):
 

@@ -3,18 +3,30 @@
 > Recorta campos do `stdin` ou de arquivos.
 > Mais informações: <https://www.gnu.org/software/coreutils/manual/html_node/cut-invocation.html>.
 
-- Imprime um intervalo específico de caracteres/campos de cada linha:
+- Imprime o quinto caractere de cada linha:
 
-`{{comando}} | cut --{{characters|fields}} {{1|1,10|1-10|1-|-10}}`
+`{{comando}} | cut {{[-c|--characters]}} 5`
 
-- Imprime um intervalo de campos de cada linha com um delimitador específico:
+- Imprime do quinto ao décimo caractere de cada linha do arquivo especificado:
 
-`{{comando}} | cut --delimiter "{{,}}" --fields {{1}}`
+`cut {{[-c|--characters]}} 5-10 {{caminho/para/arquivo}}`
 
-- Imprime um intervalo de caracteres de cada linha de um arquivo específico:
+- Divide cada linha de um arquivo em campos usando um delimitador e imprime os campos dois e seis (o delimitador padrão é `TAB`):
 
-`cut --characters {{1}} {{caminho/para/arquivo}}`
+`cut {{[-f|--fields]}} 2,6 {{caminho/para/arquivo}}`
 
-- Imprime campos específicos de linhas terminadas em `NUL` (ex.: assim como em `find . -print0`) ao invés de novas linhas:
+- Divide cada linha usando o delimitador especificado e imprime tudo a partir do segundo campo:
 
-`{{comando}} | cut --zero-terminated --fields {{1}}`
+`{{comando}} | cut {{[-d|--delimiter]}} "{{delimitador}}" {{[-f|--fields]}} 2-`
+
+- Usa o espaço como delimitador e imprime apenas os 3 primeiros campos:
+
+`{{comando}} | cut {{[-d|--delimiter]}} " " {{[-f|--fields]}} -3`
+
+- Imprime apenas as linhas que contêm o delimitador:
+
+`{{comando}} | cut {{[-d|--delimiter]}} "{{:}}" {{[-f|--fields]}} {{1}} {{[-s|--only-delimited]}}`
+
+- Imprime campos específicos de linhas terminadas em `NUL` em vez de quebras de linha:
+
+`{{find . -print0}} | cut {{[-z|--zero-terminated]}} {{[-d|--delimiter]}} "{{/}}" {{[-f|--fields]}} {{2}}`

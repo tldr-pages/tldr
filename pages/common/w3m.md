@@ -2,7 +2,7 @@
 
 > A text-based web browser.
 > Supports SSL and mouse input, even over SSH.
-> More information: <https://w3m.sourceforge.net/MANUAL>.
+> More information: <https://w3m.sourceforge.net/MANUAL.html>.
 
 - Open a URL:
 
@@ -18,7 +18,7 @@
 
 - Open a new browser tab:
 
-`<Shift t>`
+`<T>`
 
 - Display your browser history:
 

@@ -9,7 +9,7 @@
 
 - 특정 레벨을 사용하여 Phan 구성 파일 생성 (1이 가장 엄격하고 5가 가장 덜 엄격함):
 
-`phan --init --init-level {{레벨}}`
+`phan --init --init-level {{1..5}}`
 
 - 현재 디렉터리 분석:
 
@@ -17,7 +17,7 @@
 
 - 하나 이상의 디렉터리 분석:
 
-`phan {{--directory 경로/대상/폴더 --directory 경로/대상/다른_폴더 ...}}`
+`phan {{--directory 경로/대상/폴더1 --directory 경로/대상/폴더2 ...}}`
 
 - 구성 파일 지정 (기본값은 `.phan/config.php`):
 

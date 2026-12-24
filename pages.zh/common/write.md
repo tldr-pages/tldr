@@ -7,12 +7,12 @@
 
 - 向指定的终端 ID 上的指定用户写入信息：
 
-`write {{username}} {{terminal_id}}`
+`write {{用户名}} {{terminal_id}}`
 
-- 向终端 "/dev/tty/5" 上的用户 "testuser" 发送信息：
+- 向终端 "/dev/tty5" 上的用户 "testuser" 发送信息：
 
-`write {{testuser}} {{tty/5}}`
+`write testuser tty5`
 
 - 向伪终端 "/dev/pts/5" 上的用户 "johndoe" 发送信息：
 
-`write {{johndoe}} {{pts/5}}`
+`write johndoe pts/5`

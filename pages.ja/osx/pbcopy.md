@@ -6,8 +6,8 @@
 
 - 指定したファイルの内容をクリップボードにコピーします:
 
-`pbcopy < {{パス/宛先/ファイル}}`
+`pbcopy <{{パス/宛先/ファイル}}`
 
 - 特定のコマンドの実行結果をクリップボードにコピーします:
 
-`find . -type t -name "*.png" | pbcopy`
+`find . -type f -name "*.png" | pbcopy`

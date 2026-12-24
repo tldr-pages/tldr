@@ -3,6 +3,10 @@
 > Komut çalıştırır.
 > Daha fazla bilgi için: <https://docs.npmjs.com/cli/npm-run/>.
 
+- Mevcut komutları listeler:
+
+`npm run`
+
 - Bir komut çalıştırır:
 
 `npm run {{komut_adı}}`
@@ -11,18 +15,18 @@
 
 `npm run {{komut_adı}} -- {{argüman}} {{--seçenek}}`
 
-- `start` isimli komudu çalıştırır:
+- `start` isimli komutu çalıştırır:
 
 `npm start`
 
-- `stop` isimli komudu çalıştırır:
+- `stop` isimli komutu çalıştırır:
 
 `npm stop`
 
-- `restart` isimli komudu çalıştırır:
+- `restart` isimli komutu çalıştırır:
 
 `npm restart`
 
-- `test` isimli komudu çalıştırır:
+- `test` isimli komutu çalıştırır:
 
-`npm test`
+`npm {{[t|test]}}`
