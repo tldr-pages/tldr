@@ -9,7 +9,7 @@
 
 - Uninstall multiple releases:
 
-`helm uninstall {{release_name1}} {{release_name2}}`
+`helm uninstall {{release_name1 release_name2 ...}}`
 
 - Uninstall a release in a specific namespace:
 
