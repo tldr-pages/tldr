@@ -30,4 +30,4 @@
 
 - List all files and directories (including hidden ones) above a certain threshold size (useful for investigating what is actually taking up the space):
 
-`du {{[-ah|--all --human-readable]}} {{[-t|--threshold]}} {{1G|1024M|1048576K}} .[^.]* *`
+`du {{[-ah|--all --human-readable]}} {{[-t|--threshold]}} {{1G|1024M|1048576K}} .`
