@@ -25,7 +25,7 @@
 
 - Export the kubeconfig to use the cluster with an external `kubectl`:
 
-`microk8s config > {{~/.kube/config}}`
+`microk8s config > {{path/to/kubeconfig}}`
 
 - Generate a token and print the command to add a new node to this cluster:
 
