@@ -15,7 +15,7 @@
 
 - Show the next 5 times an expression elapses:
 
-`systemd-analyze calendar --iterations {{5}} "{{*-*-* 00:00:00}}"`
+`systemd-analyze calendar --iterations 5 "{{*-*-* 00:00:00}}"`
 
 - Show when an expression elapses next after a given point in time:
 
