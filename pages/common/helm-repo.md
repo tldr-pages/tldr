@@ -5,15 +5,15 @@
 
 - Add a chart repository:
 
-`helm repo add {{repository_name}} {{https://example.com/charts}}`
+`helm repo add {{repository_name}} {{repository_url}}`
 
 - Add a chart repository that requires credentials:
 
-`helm repo add {{repository_name}} {{https://example.com/charts}} --username {{username}} --password {{password}}`
+`helm repo add {{repository_name}} {{repository_url}} --username {{username}} --password {{password}}`
 
 - Add a chart repository, overwriting it if it already exists:
 
-`helm repo add {{repository_name}} {{https://example.com/charts}} --force-update`
+`helm repo add {{repository_name}} {{repository_url}} --force-update`
 
 - List chart repositories:
 
