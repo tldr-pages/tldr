@@ -5,7 +5,7 @@
 
 - Parse one or more source files:
 
-`tree-sitter parse {{path/to/file1 path/to/file2 ...}}`
+`tree-sitter {{[p|parse]}} {{path/to/file1 path/to/file2 ...}}`
 
 - Parse a file using a specific grammar directory (implies `--rebuild`):
 
