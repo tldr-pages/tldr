@@ -7,29 +7,29 @@
 
 `git show`
 
-- Belirtilen commit'e dair bilgi göster:
+- Belirtilen commit, etiket ya da dala dair bilgi göster (son commit için `HEAD` gibi):
 
-`git show {{commit}}`
+`git show {{commit|etiket|dal}}`
 
-- Belirtilen etiket ile özleşen commit'e dair bilgi göster:
+- Belirtilen bir commit'teki değişikliklerin özetini göster:
 
-`git show {{tag}}`
+`git show --summary {{commit}}`
 
-- Dalın HEAD'indeki 3. commit'e dair bilgi göster:
+- Satırları karşılaştırırken boşlukları yok say:
 
-`git show {{dal}}~{{3}}`
+`git show {{[-w|--ignore-all-space]}}`
 
 - Commit'in mesajını diff çıktısını önleyerek tek satırda göster:
 
-`git show --oneline -s {{commit}}`
+`git show --oneline {{[-s|--no-patch]}} {{commit}}`
 
-- Yalnızca değiştirilen dosyalarla ilgili istatistik (eklenen/silinen karakterler) göster:
+- Değiştirilen dosyalar için diff istatistiklerini (eklenen ve silinen satırlar gibi) göster:
 
 `git show --stat {{commit}}`
 
-- Yalnızca eklenen, yeniden adlandırılan veya silinen dosyaların listesini göster:
+- Bir commit'te değiştirilen tüm dosyaların (değiştirilen, eklenen ve silinen) sade bir listesini göster:
 
-`git show --summary {{commit}}`
+`git show --name-only {{commit}}`
 
 - Bir dosyanın belirtilen sürümdeki (örneğin dal, etiket veya commit) içeriğini göster:
 

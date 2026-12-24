@@ -6,19 +6,19 @@
 
 - Descarga un anime específico:
 
-`animdl download {{nombre_anime}}`
+`animdl download "{{nombre_anime}}"`
 
 - Descarga un anime determinado, especificando un rango de episodios:
 
-`animdl download {{nombre_anime}} {{[-r|--range]}} {{episodio_inicial}}-{{episodio_final}}`
+`animdl download "{{nombre_anime}}" {{[-r|--range]}} {{episodio_inicial}}-{{episodio_final}}`
 
 - Descarga un anime determinado, especificando un directorio de descarga:
 
-`animdl download {{nombre_anime}} {{[-d|--download-dir]}} {{ruta/al/directorio_de_descargas}}`
+`animdl download "{{nombre_anime}}" {{[-d|--download-dir]}} {{ruta/al/directorio_de_descargas}}`
 
 - Obtiene la URL de transmisión de un anime específico:
 
-`animdl grab {{nombre_anime}}`
+`animdl grab "{{nombre_anime}}"`
 
 - Despliega el cronograma de los próximos animes para la siguiente semana:
 
@@ -26,12 +26,12 @@
 
 - Busca un anime específico:
 
-`animdl search {{nombre_anime}}`
+`animdl search "{{nombre_anime}}"`
 
-- Vea un anime específico en transmisión:
+- Muestra un anime específico en transmisión:
 
-`animdl stream {{nombre_anime}}`
+`animdl stream "{{nombre_anime}}"`
 
-- Vea la transmisión del último episodio de un anime específico:
+- Muestra la transmisión del último episodio de un anime específico:
 
-`animdl stream {{nombre_anime}} {{[-s|--special]}} latest`
+`animdl stream "{{nombre_anime}}" {{[-s|--special]}} latest`

@@ -1,7 +1,7 @@
 # varnishlog
 
 > Display Varnish logs.
-> More information: <https://vinyl-cache.org/docs/trunk/reference/varnishlog.html>.
+> More information: <https://www.varnish.org/docs/reference/varnishlog/>.
 
 - Display logs in real time:
 

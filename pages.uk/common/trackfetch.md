@@ -20,7 +20,7 @@
 
 `trackfetch {{шлях/до/файлу.txt}} {{[-s|--metadata-sources]}} {{deezer,itunes,musicbrainz}}`
 
-- Вибрати формат аудіо (типово — `m4a`; `m4a` та `opus` зберігають оригінальний звук із YouTube):
+- Вибрати формат аудіо (типово - `m4a`; `m4a` та `opus` зберігають оригінальний звук із YouTube):
 
 `trackfetch {{шлях/до/файлу.txt}} {{[-f|--format]}} {{mp3|m4a|opus}}`
 

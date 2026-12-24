@@ -3,7 +3,7 @@
 > Idle management daemon for the Hyprland Wayland compositor.
 > Executes commands based on inactivity timeouts.
 > Configured via `~/.config/hypr/hypridle.conf`.
-> More information: <https://wiki.hypr.land/Hypr-Ecosystem/hypridle/>.
+> More information: <https://wiki.hypr.land/hypr-ecosystem/user/hypridle/>.
 
 - Start the idle daemon using the default configuration:
 

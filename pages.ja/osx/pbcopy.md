@@ -10,4 +10,4 @@
 
 - 特定のコマンドの実行結果をクリップボードにコピーします:
 
-`find . -type t -name "*.png" | pbcopy`
+`find . -type f -name "*.png" | pbcopy`

@@ -30,8 +30,8 @@
 
 - Draag een map over van een externe host waarop `rsyncd` draait en verwijder bestanden op de bestemming die niet op de bron bestaan:
 
-`rsync {{[-r|--recursive]}} --delete rsync://{{host}}:{{pad/naar/bron}} {{pad/naar/bestemming}}`
+`rsync {{[-r|--recursive]}} --delete rsync://{{host}}/{{pad/naar/bron}} {{pad/naar/bestemming}}`
 
 - Draag een bestand over via SSH met een andere poort dan de standaardpoort (22) en toon globale voortgang:
 
-`rsync {{[-e|--rsh]}} 'ssh -p {{poort}}' --info=progress2 {{host}}:{{pad/naar/bron}} {{pad/naar/bestemming}}`
+`rsync {{[-e|--rsh]}} 'ssh -p {{poort}}' --info progress2 {{host}}:{{pad/naar/bron}} {{pad/naar/bestemming}}`

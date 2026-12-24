@@ -17,7 +17,7 @@
 
 - Crea un file bundle degli ultimi 7 giorni:
 
-`git bundle create {{percorso/del/file.bundle}} --since=7.days {{HEAD}}`
+`git bundle create {{percorso/del/file.bundle}} --since 7.days {{HEAD}}`
 
 - Verifica che un file bundle sia valido e possa essere applicato al repository in uso:
 
@@ -30,3 +30,7 @@
 - Dato un file bundle, estrai un ramo specifico nel repository in uso:
 
 `git pull {{percorso/del/file.bundle}} {{nome_ramo}}`
+
+- Crea un nuovo repository da un bundle:
+
+`git clone {{percorso/del/file.bundle}}`
