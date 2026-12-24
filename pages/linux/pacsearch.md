@@ -8,7 +8,7 @@
 
 `pacsearch {{pattern}}`
 
-- Search for packages matching a regular expression:
+- Search for packages matching a `regular expression`:
 
 `pacsearch "{{^regex}}"`
 
