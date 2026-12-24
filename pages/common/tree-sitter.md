@@ -21,7 +21,7 @@
 
 - Run a parser's tests:
 
-`tree-sitter test`
+`tree-sitter {{[t|test]}}`
 
 - Display version:
 
