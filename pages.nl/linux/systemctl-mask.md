@@ -1,7 +1,7 @@
 # systemctl mask
 
 > Koppel eenheden aan `/dev/null` zodat ze niet gestart kunnen worden.
-> Zie ook: `systemctl revert`.
+> Zie ook: `systemctl unmask`.
 > Meer informatie: <https://www.freedesktop.org/software/systemd/man/latest/systemctl.html#mask%20UNIT%E2%80%A6>.
 
 - Maskeer een service:
