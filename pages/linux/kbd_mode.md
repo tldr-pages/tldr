@@ -1,5 +1,6 @@
 # kbd_mode
 
+> Show or change the keyboard mode of a Linux virtual console.
 > Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH).
 > More information: <https://manned.org/kbd_mode>.
 
