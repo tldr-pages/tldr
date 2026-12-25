@@ -26,4 +26,4 @@
 
 - Execute a command in a specific replica of a scaled service:
 
-`docker compose exec --index {{2}} {{service}} {{command}}`
+`docker compose exec --index {{replica_number}} {{service}} {{command}}`
