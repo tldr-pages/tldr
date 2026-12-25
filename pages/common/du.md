@@ -28,6 +28,6 @@
 
 `du {{[-ch|--total --human-readable]}} *.jpg`
 
-- Recursively list files and directories at or above a size threshold, excluding the current directory total and top-level names starting with `..`:
+- List all files and directories (including hidden ones, except names starting with `..`) above a certain threshold size:
 
 `du {{[-ah|--all --human-readable]}} {{[-t|--threshold]}} {{1G|1024M|1048576K}} .[^.]* *`
