@@ -8,9 +8,9 @@
 
 `pacsearch {{pattern}}`
 
-- Search for packages matching a `regular expression`:
+- Search for packages matching a `regex`:
 
-`pacsearch "{{^regex}}"`
+`pacsearch "{{regex}}"`
 
 - Search without colored output:
 
