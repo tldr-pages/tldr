@@ -7,13 +7,13 @@
 
 `networkctl status`
 
-- Show the status of a specific network interface:
+- Show the status of a specific network interface (e.g. `eth0`):
 
-`networkctl status {{eth0}}`
+`networkctl status {{interface}}`
 
-- Show the status of multiple interfaces matching a pattern:
+- Show the status of all interfaces matching a glob pattern (e.g. `en*`):
 
-`networkctl status {{en*}}`
+`networkctl status {{interface_pattern}}`
 
 - Show all addresses without abbreviating the output:
 
