@@ -1,6 +1,7 @@
 # busctl
 
 > Introspect and monitor the D-Bus bus.
+> Some subcommands such as `call`, `introspect`, `list`, `monitor`, `status`, etc. have their own usage documentation.
 > More information: <https://www.freedesktop.org/software/systemd/man/latest/busctl.html>.
 
 - Show all peers on the bus by their service names:
