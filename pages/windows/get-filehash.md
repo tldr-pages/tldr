@@ -19,3 +19,11 @@
 - Check a known checksum of a file:
 
 `(Get-FileHash {{path\to\file}} -Algorithm {{SHA1|SHA256|SHA384|SHA512|MD5}}).Hash -eq "{{known_hash}}"`
+
+- Calculate SHA256 checksums for files in a directory and its subdirectories:
+
+`Get-ChildItem -Path {{path\to\directory}} -File -Recurse | Get-FileHash`
+
+- Find files with identical contents in a directory by grouping them by checksum:
+
+`Get-ChildItem -Path {{path\to\directory}} -File | Get-FileHash | Group-Object Hash | Where-Object Count -gt 1 | Select-Object -ExpandProperty Group`
