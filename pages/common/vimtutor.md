@@ -4,9 +4,13 @@
 > See also: `vim`, `vimdiff`, `nvim`.
 > More information: <https://manned.org/vimtutor>.
 
-- Launch the vim tutor using the given language:
+- Launch the Vim tutor using the given language:
 
 `vimtutor {{en|fr|de|...}}`
+
+- Launch the Vim tutor in `gvim`:
+
+`vimtutor {{[-g|--gui]}}`
 
 - Exit the tutor:
 
