@@ -11,7 +11,7 @@
 
 `networkctl status {{interface}}`
 
-- Show the status of all interfaces matching a glob pattern (e.g. `en*`):
+- Show the status of all interfaces matching a `glob` pattern (e.g. `en*`):
 
 `networkctl status {{interface_pattern}}`
 
