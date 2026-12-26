@@ -1,9 +1,13 @@
 # apk
 
-> Gestore pacchetti di Alpine Linux.
+> Strumento di gestione dei pacchetti di Alpine Linux.
 > Maggiori informazioni: <https://wiki.alpinelinux.org/wiki/Alpine_Package_Keeper>.
 
-- Aggiorna gli indici di tutti i repository remoti:
+- Aggiorna gli indici dei repository e tutti i pacchetti:
+
+`apk upgrade {{[-U|--update-cache]}}`
+
+- Aggiorna solo gli indici dei repository:
 
 `apk update`
 
@@ -11,18 +15,22 @@
 
 `apk add {{pacchetto}}`
 
-- Disinstalla un pacchetto:
+- Rimuovi un pacchetto:
 
 `apk del {{pacchetto}}`
 
-- Prova a riparare un pacchetto o ad aggiornare un pacchetto senza modificarne le dipendenze:
+- Ripara/reinstalla un pacchetto senza modificare le dipendenze principali:
 
-`apk fix {{paquet}}`
+`apk fix {{pacchetto}}`
 
-- Ricerca pacchetti data una parola chiave:
+- Cerca pacchetti con una parola chiave nel nome ed elenca i risultati con le descrizioni:
 
-`apk search {{parola_chiave}}`
+`apk search {{[-v|--verbose]}} {{parola_chiave}}`
 
-- Ottieni informazioni su un pacchetto:
+- Cerca pacchetti con una parola chiave nella descrizione:
+
+`apk search {{[-d|--description]}} {{parola_chiave}}`
+
+- Mostra informazioni su uno specifico pacchetto:
 
 `apk info {{pacchetto}}`

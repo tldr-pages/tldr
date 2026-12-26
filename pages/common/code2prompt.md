@@ -1,7 +1,7 @@
 # code2prompt
 
 > Generate AI-ready prompts from a codebase (extract, filter, and format code for LLMs).
-> More information: <https://code2prompt.dev/docs/how_to/filter_files/>.
+> More information: <https://code2prompt.dev/docs/tutorials/learn_filters/>.
 
 - Generate a prompt for the current project and copy it to the clipboard (default behavior):
 

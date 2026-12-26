@@ -22,11 +22,12 @@ def normalize(text: str) -> str:
     Normalize a string:
     - replace '-' with spaces
     - drop colons followed by a space (e.g. "ARK: Survival Evolved")
+    - drop apostrophes, which are not used in filenames (e.g. "Garry's Mod")
     - lowercase
     - collapse multiple spaces into one
     - strip leading/trailing whitespace
     """
-    text = text.replace("-", " ").lower().strip()
+    text = text.replace("-", " ").replace("'", "").lower().strip()
     text = re.sub(r":(?=\s)", "", text)
     text = re.sub(r"\s+", " ", text)
     return text

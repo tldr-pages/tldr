@@ -6,20 +6,20 @@
 
 - Busca una cadena en los archivos rastreados:
 
-`git grep {{cadena_a_buscar}}`
+`git grep "{{cadena_a_buscar}}"`
 
 - Busca una cadena en archivos que coincidan con un patrón entre los archivos rastreados:
 
-`git grep {{cadena_a_buscar}} -- {{patrón_de_archivos}}`
+`git grep "{{cadena_a_buscar}}" -- "{{patrón_de_archivos}}"`
 
 - Busca una cadena en los archivos rastreados, incluyendo submódulos:
 
-`git grep --recurse-submodules {{cadena_a_buscar}}`
+`git grep --recurse-submodules "{{cadena_a_buscar}}"`
 
 - Busca una cadena en un punto específico del historial:
 
-`git grep {{cadena_a_buscar}} {{HEAD~2}}`
+`git grep "{{cadena_a_buscar}}" {{HEAD~2}}`
 
 - Busca una cadena a través de todas las ramas:
 
-`git grep {{cadena_a_buscar}} $(git rev-list --all)`
+`git grep "{{cadena_a_buscar}}" $(git rev-list --all)`

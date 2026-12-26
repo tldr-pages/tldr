@@ -18,7 +18,7 @@
 
 - Renderizza il penultimo frame di un'animazione come immagine JPEG, salvandolo in una directory esistente (path relativa al file):
 
-`blender {{[-b|--background]}} {{nome_file.blend}} {{[-o|--render-output]}} //{{directory_output}} {{[-f|--render-frame]}} JPEG {{[-f|--render-frame]}} -2`
+`blender {{[-b|--background]}} {{nome_file.blend}} {{[-o|--render-output]}} //{{directory_output}} {{[-F|--render-format]}} JPEG {{[-f|--render-frame]}} -2`
 
 - Renderizza l'animazione di una specifica scena, dal frame 10 al 500:
 

@@ -2,7 +2,7 @@
 
 > Утиліта командного рядка для GUI менеджера пакетів pamac.
 > Якщо ви не можете побачити пакети AUR, увімкніть його `/etc/pamac.conf` або в GUI.
-> Більше інформації: <https://wiki.manjaro.org/index.php/Pamac>.
+> Більше інформації: <https://wiki.manjaro.org/index.php?title=Pamac>.
 
 - Встановити новий пакет:
 

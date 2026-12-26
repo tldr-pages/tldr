@@ -33,4 +33,4 @@
 
 - Mostra un numero aggiuntivo di commit oltre il predecessore comune:
 
-`git show-branch --more {{5}} {{commit|nome_ramo|riferimento}} {{commit|nome_ramo|riferimento}} {{...}}`
+`git show-branch --more={{5}} {{commit|nome_ramo|riferimento}} {{commit|nome_ramo|riferimento}} {{...}}`

@@ -7,6 +7,14 @@
 
 `git repack`
 
-- Rimuovi eventuali archivi ridondanti dopo la compressione:
+- Rimuovi gli oggetti ridondanti dopo la compressione:
 
 `git repack -d`
+
+- Ricomprimi tutti gli oggetti in un unico pacchetto:
+
+`git repack -a`
+
+- Limita la ricompressione ai soli oggetti locali:
+
+`git repack -l`

@@ -10,7 +10,7 @@
 
 - Conecta a um servidor remoto com uma identidade específica (chave privada):
 
-`ssh -i {{caminho/para/arquivo_de_chave}} {{nome_do_usuário}}@{{servidor_remoto}}`
+`ssh {{nome_do_usuário}}@{{servidor_remoto}} -i {{caminho/para/arquivo_de_chave}}`
 
 - Conecta a um servidor remoto usando uma porta específica:
 
@@ -22,15 +22,15 @@
 
 - Tunelamento SSH: Encaminhamento dinâmico de porta (proxy SOCKS em `localhost:1080`):
 
-`ssh -D {{1080}} {{nome_do_usuário}}@{{servidor_remoto}}`
+`ssh {{nome_do_usuário}}@{{servidor_remoto}} -D {{1080}}`
 
 - Tunelamento SSH: Encaminha uma porta específica (`localhost:9999` para `example.org:80`), desativa a alocação de pseudo-[t]ty e execução de comandos remotos:
 
-`ssh -L {{9999}}:{{example.org}}:{{80}} -N -T {{nome_do_usuário}}@{{servidor_remoto}}`
+`ssh {{nome_do_usuário}}@{{servidor_remoto}} -L {{9999}}:example.org:{{80}} -N -T`
 
 - Salta com SSH: Conecta a um servidor remoto através de um servidor intermediário (vários saltos intermediários podem ser especificados separados por vírgula):
 
-`ssh -J {{nome_do_usuário}}@{{servidor_intermediário}} {{nome_do_usuário}}@{{servidor_remoto}}`
+`ssh {{nome_do_usuário}}@{{servidor_remoto}} -J {{nome_do_usuário}}@{{servidor_intermediário}}`
 
 - Fecha uma sessão travada:
 

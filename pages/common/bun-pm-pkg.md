@@ -13,7 +13,7 @@
 
 - Get multiple properties:
 
-`bun pm pkg get {{property1 property2 property3 ...}}`
+`bun pm pkg get {{property1 property2 ...}}`
 
 - Get nested property:
 

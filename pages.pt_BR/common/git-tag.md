@@ -28,10 +28,10 @@
 
 `git fetch {{[-t|--tags]}}`
 
-- Envia uma tag para o remote:
+- Envia todas as tags para um remote:
 
-`git push origin tag {{nome_da_tag}}`
+`git push --tags`
 
-- Lista todas as tags cujos ancestrais incluem um determinado commit:
+- Lista todas as tags que contêm um determinado commit (`HEAD`, se não for especificado):
 
 `git tag --contains {{commit}}`

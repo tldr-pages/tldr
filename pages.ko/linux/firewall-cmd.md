@@ -10,7 +10,7 @@
 
 - 인터페이스를 block 영역으로 영구적으로 이동하여 모든 통신 차단:
 
-`firewall-cmd --permanent --zone {{block}} --change-interface {{enp1s0}}`
+`firewall-cmd --permanent --zone block --change-interface {{enp1s0}}`
 
 - 지정된 영역에서 서비스의 포트를 영구적으로 열기 (예: `public` 영역에서 포트 443):
 

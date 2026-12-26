@@ -29,7 +29,7 @@
 
 - Zmień miejsce na dysku przydzielone dla podanego katalogu domowego na 100 GiB:
 
-`sudo homectl resize {{nazwa_użytkownika}} {{100G}}`
+`sudo homectl resize {{nazwa_użytkownika}} 100G`
 
 - Wyświetl pomoc:
 

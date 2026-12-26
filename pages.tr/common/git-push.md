@@ -7,15 +7,19 @@
 
 `git push`
 
-- Belirtilen daldaki yerel değişiklikleri onun uzak eşine gönder:
+- Belirtilen yerel daldaki değişiklikleri onun uzak eşine gönder:
 
 `git push {{uzak_bağlantı}} {{yerel_dal}}`
 
-- Mevcut dalı bir uzak dal ismi ayarlayarak uzak depoda yayınla:
+- Belirtilen yerel daldaki değişiklikleri onun uzak eşine gönder ve uzak dalı yerel dalın varsayılan push/pull hedefi olarak ayarla:
 
-`git push {{uzak_bağlantı}} {{[-u|--set-upstream]}} {{uzak_dal}}`
+`git push {{[-u|--set-upstream]}} {{uzak_bağlantı}} {{yerel_dal}}`
 
-- Yerel dallardaki tüm değişiklikleri onların belirtilen uzak depodaki uzak eşlerine gönder:
+- Belirtilen yerel daldaki değişiklikleri belirtilen uzak dala gönder:
+
+`git push {{uzak_bağlantı}} {{yerel_dal}}:{{uzak_dal}}`
+
+- Tüm yerel dallardaki değişiklikleri belirtilen uzak depodaki eşlerine gönder:
 
 `git push --all {{uzak_bağlantı}}`
 
@@ -27,6 +31,6 @@
 
 `git push --prune {{uzak_bağlantı}}`
 
-- Daha yzak depoda olmayan etiketleri yayınla:
+- Henüz uzak depoda olmayan etiketleri yayınla:
 
 `git push --tags`

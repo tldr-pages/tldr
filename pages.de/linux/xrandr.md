@@ -5,7 +5,7 @@
 
 - Zeige den momentanen Systemzustand an (erkannte Bildschirme, Auflösungen, ...):
 
-`xrandr {{[-q|--query]}}`
+`xrandr`
 
 - Deaktiviere nicht mehr verbundene Ausgangsgeräte und aktiviere verbundene Ausgänge mit Standardeinstellungen:
 

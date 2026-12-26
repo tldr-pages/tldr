@@ -1,33 +1,37 @@
 # docker
 
 > Docker konteyner ve imgelerini yönetir.
-> `run` gibi bazı alt komutların kendi dökümantasyonu bulunmaktadır.
+> `container`, `image` gibi bazı alt komutların kendi kullanım dokümantasyonu vardır.
 > Daha fazla bilgi için: <https://docs.docker.com/reference/cli/docker/>.
 
 - Tüm (çalışan veya duran) Docker konteynerlerini listele:
 
-`docker ps {{[-a|--all]}}`
+`docker {{[ps|container ls]}} {{[-a|--all]}}`
 
 - Bir imgeden özel bir isimle konteyner başlat:
 
-`docker run --name {{konteyner_ismi}} {{imge}}`
+`docker {{[run|container run]}} --name {{konteyner_ismi}} {{imge}}`
 
 - Varolan bir konteyneri başlat veya durdur:
 
-`docker {{start|stop}} {{konteyner_ismi}}`
+`docker container {{start|stop}} {{konteyner_ismi}}`
 
 - Bir Docker kaydından imge çek:
 
-`docker pull {{imge}}`
+`docker {{[pull|image pull]}} {{imge}}`
 
-- Halihazırda çalışan bir konteyner içinde komut istemcisi aç:
+- Halihazırda indirilmiş imgelerin listesini göster:
 
-`docker exec {{[-it|--interactive --tty]}} {{konteyner_ismi}} {{sh}}`
+`docker {{[images|image ls]}}`
 
-- Durmuş bir konteyneri sil:
+- Çalışan bir konteyner içinde Bourne kabuğu (`sh`) ile etkileşimli bir tty aç:
 
-`docker rm {{konteyner_ismi}}`
+`docker {{[exec|container exec]}} {{[-it|--interactive --tty]}} {{konteyner_ismi}} {{sh}}`
 
-- Bir konteynerin kaydını çek ve takip et:
+- Durmuş konteynerleri sil:
 
-`docker logs {{[-f|--follow]}} {{konteyner_ismi}}`
+`docker {{[rm|container rm]}} {{konteyner1 konteyner2 ...}}`
+
+- Bir konteynerin kayıtlarını getir ve takip et:
+
+`docker {{[logs|container logs]}} {{[-f|--follow]}} {{konteyner_ismi}}`

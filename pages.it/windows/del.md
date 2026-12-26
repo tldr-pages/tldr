@@ -1,17 +1,22 @@
 # del
 
 > Cancella uno o più file.
+> In PowerShell, questo comando è un alias di `Remove-Item`. Questa documentazione si basa sulla versione di `del` del Prompt dei comandi (`cmd`).
 > Maggiori informazioni: <https://learn.microsoft.com/windows-server/administration/windows-commands/del>.
 
-- Cancella uno o più (separati da uno spazio) file o pattern:
+- Visualizza la documentazione del comando PowerShell equivalente:
 
-`del {{pattern_di_file}}`
+`tldr remove-item`
+
+- Cancella uno o più file o pattern:
+
+`del {{pattern_di_file1 pattern_di_file2 ...}}`
 
 - Chiedi conferma prima di cancellare ogni file:
 
 `del {{pattern_di_file}} /p`
 
-- Forza l'eliminazione di un file a sola lettura:
+- Forza l'eliminazione dei file di sola lettura:
 
 `del {{pattern_di_file}} /f`
 
@@ -19,14 +24,14 @@
 
 `del {{pattern_di_file}} /s`
 
-- Non chiedere conferma quando si eliminano i file in base a un carattere globale:
+- Non chiedere conferma quando si eliminano file in base a un carattere jolly globale:
 
 `del {{pattern_di_file}} /q`
 
-- Mostra il messaggio d'aiuto e fà vedere la lista di attributi disponibili:
-
-`del /?`
-
-- Cancella dei file in base a degli attributi specifici:
+- Cancella i file in base agli attributi specificati:
 
 `del {{pattern_di_file}} /a {{attributo}}`
+
+- Mostra l'aiuto ed elenca gli attributi disponibili:
+
+`del /?`

@@ -11,10 +11,18 @@
 
 `dir {{percorso\della\directory}}`
 
-- Mostra i contenuti della directory corrente includendo quelli nascosti:
+- Mostra i contenuti della directory corrente, inclusi quelli nascosti:
 
-`dir /A`
+`dir /a`
 
-- Mostra i contenuti di una directory specifica includendo quelli nascosti:
+- Mostra i contenuti di una directory specifica, inclusi quelli nascosti:
 
-`dir {{percorso\della\directory}} /A`
+`dir {{percorso\della\directory}} /a`
+
+- Mostra un semplice elenco di directory e file, senza informazioni aggiuntive:
+
+`dir /b`
+
+- Ordina i risultati per data/ora, dal più vecchio:
+
+`dir /o:d`

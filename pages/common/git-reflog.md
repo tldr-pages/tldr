@@ -14,3 +14,7 @@
 - Show only the 5 latest entries in the reflog:
 
 `git reflog {{[-n|--max-count]}} 5`
+
+- Mark all reflog entries for deletion via garbage collection:
+
+`git reflog --all --expire now`

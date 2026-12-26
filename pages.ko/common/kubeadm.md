@@ -13,7 +13,7 @@
 
 - TTL이 12시간인 새로운 부트스트랩 토큰 생성:
 
-`kubeadm token create --ttl {{12h0m0s}}`
+`kubeadm token create --ttl 12h0m0s`
 
 - Kubernetes 클러스터가 업그레이드 가능한지와 사용 가능한 버전 확인:
 

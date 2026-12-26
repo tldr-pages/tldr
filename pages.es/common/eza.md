@@ -21,7 +21,7 @@
 
 - Muestra un árbol de archivos con tres niveles de profundidad:
 
-`eza {{[-lT|--long --tree]}} {{[-L|--level]}} {{3}}`
+`eza {{[-lT|--long --tree]}} {{[-L|--level]}} 3`
 
 - Lista los archivos ordenados por fecha de modificación (los más antiguos primero):
 

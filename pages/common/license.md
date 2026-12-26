@@ -1,7 +1,7 @@
 # license
 
 > Create license files for open-source projects.
-> More information: <https://nishanths.github.io/license/>.
+> More information: <https://pkg.go.dev/github.com/nishanths/license/v5>.
 
 - Print a license to `stdout`, using the defaults (auto-detected author name, and current year):
 

@@ -17,7 +17,7 @@
 
 - Committe gestagten Dateien und signiere sie mit dem definierten GPG Schlüssel (oder mit dem in der Konfigurationsdatei definierten, wenn kein Argument angegeben ist):
 
-`git commit {{[-S|--gpg-sign]}} {{key_id}} {{[-m|--message]}} "{{nachricht}}"`
+`git commit {{[-S|--gpg-sign=]}}{{key_id}} {{[-m|--message]}} "{{nachricht}}"`
 
 - Ersetze den letzten Commit mit den gerade auf dem Stage liegenden Änderungen:
 

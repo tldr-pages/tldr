@@ -15,9 +15,17 @@
 
 `git remote add {{nome_remote}} {{url_remote}}`
 
-- Modifica l'URL di un remote (usa `--add` per preservare gli URL esistenti):
+- Modifica l'URL di un remote (usa `--add` per preservare l'URL esistente):
 
-`git remote set-url {{nome_remoto}} {{nuovo_url}}`
+`git remote set-url {{nome_remote}} {{nuovo_url}}`
+
+- Imposta un remote per il push diverso da quello per il fetch:
+
+`git remote set-url {{nome_remote}} {{nuovo_url}} --push`
+
+- Mostra l'URL di un remote:
+
+`git remote get-url {{nome_remote}}`
 
 - Elimina un remote:
 

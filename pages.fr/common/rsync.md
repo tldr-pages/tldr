@@ -26,8 +26,8 @@
 
 - Transférer un fichier vers un hôte distant exécutant `rsyncd` et supprimez les fichiers sur la destination qui n'existent pas sur l'hôte distant :
 
-`rsync {{[-r|--recursive]}} --delete rsync://{{hote_distant}}:{{chemin/vers/origine}} {{chemin/vers/destination}}`
+`rsync {{[-r|--recursive]}} --delete rsync://{{hote_distant}}/{{chemin/vers/origine}} {{chemin/vers/destination}}`
 
 - Transférer un fichier par SSH et afficher l'avancement global du transfert :
 
-`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info=progress2 {{hote_distant}}:{{chemin/vers/origine}} {{chemin/vers/destination}}`
+`rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info progress2 {{hote_distant}}:{{chemin/vers/origine}} {{chemin/vers/destination}}`

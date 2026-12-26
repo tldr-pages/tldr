@@ -1,6 +1,7 @@
 # ip
 
 > Zeige und manipuliere routing, Geräte, Policy routing und Tunnel.
+> Manche Unterbefehle wie `address` sind separat dokumentiert.
 > Weitere Informationen: <https://manned.org/ip.8>.
 
 - Zeige Interfaces mit detaillierten Informationen:
@@ -21,7 +22,7 @@
 
 - Zeige Nachbarn (ARP Tabelle):
 
-`ip {{[n|neighbour]}}`
+`ip {{[n|neighbor]}}`
 
 - Schalte ein bestimmtes Interface ein oder aus:
 

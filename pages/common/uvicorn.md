@@ -1,7 +1,7 @@
 # uvicorn
 
 > Python ASGI HTTP Server, for asynchronous projects.
-> More information: <https://www.uvicorn.org/settings/>.
+> More information: <https://uvicorn.dev/settings/>.
 
 - Run Python web app:
 

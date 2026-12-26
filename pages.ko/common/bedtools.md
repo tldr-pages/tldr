@@ -1,6 +1,7 @@
 # bedtools
 
-> 유전자 분석 작업을 위한 도구의 swiss-army knife. BAM, BED, GFF/GTF, VCF 형식으로 데이터를 교차, 그룹화, 변환 및 카운트하는 데 사용.
+> 유전자 분석 작업을 위한 도구의 swiss-army knife.
+> BAM, BED, GFF/GTF, VCF 형식으로 데이터를 교차, 그룹화, 변환 및 카운트하는 데 사용.
 > 더 많은 정보: <https://bedtools.readthedocs.io/en/latest/content/overview.html#summary-of-available-tools>.
 
 - sequence의 strand를 기준으로 두개의 파일을 교차하고 결과를 `path/to/output_file`의 경로에 저장:
@@ -9,7 +10,7 @@
 
 - 외부 조인이 왼쪽인 두개의 파일을 교차, 예시. `file1`에서 각 기능을 보고하고 `file2`와 겹치지 않으면 NULL:
 
-`bedtools intersect -a {{path/to/file1}} -b {{path/to/file2}} -lof >{{path/to/output_file}}`
+`bedtools intersect -a {{path/to/file1}} -b {{path/to/file2}} -loj >{{path/to/output_file}}`
 
 - 더 효율적인 알고리즘을 사용하여 두개의 사전 정렬된 파일을 교차:
 

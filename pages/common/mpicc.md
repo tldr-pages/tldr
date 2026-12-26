@@ -1,7 +1,7 @@
 # mpicc
 
 > Open MPI C wrapper compiler.
-> More information: <https://www.mpich.org/static/docs/latest/www1/mpicc.html>.
+> More information: <https://docs.open-mpi.org/en/main/man-openmpi/man1/ompi-wrapper-compiler.1.html>.
 
 - Compile a source code file into an object file:
 

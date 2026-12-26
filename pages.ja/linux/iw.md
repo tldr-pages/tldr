@@ -1,7 +1,7 @@
 # iw
 
 > ワイヤレスデバイスの表示と操作を行います。
-> 参照: `iw dev`, `nmcli`, `iwctl`。
+> 参照: `nmcli`, `iwctl`。
 > 詳細情報: <https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw.html>。
 
 - 利用可能なワイヤレスネットワークをスキャンする:

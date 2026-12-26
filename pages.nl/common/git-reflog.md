@@ -14,3 +14,7 @@
 - Toon alleen de laatste 5 vermeldingen in de reflog:
 
 `git reflog {{[-n|--max-count]}} 5`
+
+- Markeer alle reflog-vermeldingen voor verwijdering via garbage collection:
+
+`git reflog --all --expire now`

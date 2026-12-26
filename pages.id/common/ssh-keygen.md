@@ -10,11 +10,11 @@
 
 - Buat kunci kriptografi jenis ed25519 dengan 32 putaran fungsi derivasi kunci (Key Derivation Function) dan simpan kunci ke berkas/fail tertentu:
 
-`ssh-keygen -t {{ed25519}} -a {{32}} -f {{~/.ssh/nama_berkas}}`
+`ssh-keygen -f {{~/.ssh/nama_berkas}} -t ed25519 -a 32`
 
 - Buat kunci kriptografi jenis RSA 4096-bit dengan email sebagai komentar:
 
-`ssh-keygen -t {{rsa}} -b {{4096}} -C "{{komentar|email}}"`
+`ssh-keygen -t rsa -b 4096 -C "{{komentar|email}}"`
 
 - Hapus kunci sebuah host dari berkas/fail `known_hosts` (digunakan saat host yang dikenal memiliki kunci kriptografi baru):
 
@@ -22,16 +22,16 @@
 
 - Ambil sidik jari (fingerprint) dari sebuah kunci kriptografi dalam format MD5 Hex:
 
-`ssh-keygen -l -E {{md5}} -f {{~/.ssh/nama_berkas}}`
+`ssh-keygen -f {{~/.ssh/nama_berkas}} -l -E md5`
 
 - Ubah kata sandi (passphrase) sebuah kunci kriptografi:
 
-`ssh-keygen -p -f {{~/.ssh/nama_berkas}}`
+`ssh-keygen -f {{~/.ssh/nama_berkas}} -p`
 
 - Ubah tipe format kunci (contohnya dari format OPENSSH ke PEM), berkas akan ditimpa di tempat yang sama:
 
-`ssh-keygen -p -N "" -m {{PEM}} -f {{~/.ssh/kunci_privat_OpenSSH}}`
+`ssh-keygen -f {{~/.ssh/kunci_privat_OpenSSH}} -p -m PEM`
 
 - Ambil kunci publik dari kunci rahasia (privat):
 
-`ssh-keygen -y -f {{~/.ssh/kunci_privat_OpenSSH}}`
+`ssh-keygen -f {{~/.ssh/kunci_privat_OpenSSH}} -y`

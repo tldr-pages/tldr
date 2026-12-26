@@ -2,7 +2,7 @@
 
 > Outil de gestion simple pour les pods, conteneurs et images.
 > Podman fournit une interface en ligne de commande comparable à Docker. En résumé : `alias docker=podman`.
-> Plus d'informations : <https://docs.podman.io/en/latest/Commands.html>.
+> Plus d'informations : <https://docs.podman.io/en/latest/markdown/podman.1.html>.
 
 - Liste tous les conteneurs (en cours d'exécution et arrêtés) :
 

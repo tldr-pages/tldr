@@ -13,7 +13,7 @@
 
 - Crea un nuevo token de arranque con un TTL de 12 horas:
 
-`kubeadm token create --ttl {{12h0m0s}}`
+`kubeadm token create --ttl 12h0m0s`
 
 - Comprueba si el clúster Kubernetes es actualizable y qué versiones están disponibles:
 

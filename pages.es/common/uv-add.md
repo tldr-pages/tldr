@@ -14,7 +14,7 @@
 
 - Añade un paquete con un requisito de versión:
 
-`uv add {{paquete>=1.2.3}}`
+`uv add "{{paquete>=1.2.3}}"`
 
 - Añade paquetes a un grupo de dependencia opcional, que se incluirá cuando se publique:
 

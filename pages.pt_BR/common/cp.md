@@ -3,34 +3,34 @@
 > Copia arquivos e diretórios.
 > Mais informações: <https://www.gnu.org/software/coreutils/manual/html_node/cp-invocation.html>.
 
-- Copia um arquivo para outra localização:
+- Copia um arquivo para outro local:
 
-`cp {{caminho/para/arquivo_origem.ext}} {{caminho/para/arquivo_destino.ext}}`
+`cp {{caminho/para/arquivo_de_origem}} {{caminho/para/arquivo_de_destino}}`
 
-- Copia um arquivo em outro diretório, mantendo o nome do arquivo:
+- Copia um arquivo para outro diretório, mantendo o nome do arquivo:
 
-`cp {{caminho/para/arquivo_origem.ext}} {{caminho/para/diretório_pai_destino}}`
+`cp {{caminho/para/arquivo_de_origem}} {{caminho/para/diretorio_pai_de_destino}}`
 
-- Copia recursivamente o conteúdo de um diretório para outra localização (se o destino existe, o diretório é copiado dentro dele):
+- Copia recursivamente o conteúdo de um diretório para outro local (se o destino existir, o diretório é copiado para dentro dele):
 
-`cp {{[-r|--recursive]}} {{caminho/para/diretório_origem}} {{caminho/para/diretório_destino}}`
+`cp {{[-r|--recursive]}} {{caminho/para/diretorio_de_origem}} {{caminho/para/diretorio_de_destino}}`
 
-- Copia um diretório recursivamente, em modo verboso (mostra arquivos que estão sendo copiados):
+- Copia um diretório recursivamente, em modo verboso (mostra os arquivos conforme são copiados), preservando permissões, datas e links simbólicos:
 
-`cp {{[-vr|--verbose --recursive]}} {{caminho/para/diretório_origem}} {{caminho/para/diretório_destino}}`
+`cp {{[-vra|--verbose --recursive --archive]}} {{caminho/para/diretorio_de_origem}} {{caminho/para/diretorio_de_destino}}`
 
-- Copia múltiplos arquivos de uma só vez para um diretório:
+- Copia vários arquivos de uma só vez para um diretório:
 
-`cp {{[-t|--target-directory]}} {{caminho/para/diretório_destino}} {{caminho/para/arquivo1 caminho/para/arquivo2 ...}}`
+`cp {{[-t|--target-directory]}} {{caminho/para/diretorio_de_destino}} {{caminho/para/arquivo1 caminho/para/arquivo2 ...}}`
 
-- Copia arquivos de texto para outra localização, em modo interativo (pergunta ao usuário antes de sobrescrever):
+- Copia todos os arquivos com uma extensão específica para outro local, em modo interativo (pergunta ao usuário antes de sobrescrever):
 
-`cp {{[-i|--interactive]}} {{*.txt}} {{caminho/para/diretório_destino}}`
+`cp {{[-i|--interactive]}} {{*.ext}} {{caminho/para/diretorio_de_destino}}`
 
 - Segue links simbólicos antes de copiar:
 
-`cp {{[-L|--dereference]}} {{link}} {{caminho/para/diretório_destino}}`
+`cp {{[-L|--dereference]}} {{link}} {{caminho/para/diretorio_de_destino}}`
 
-- Usa o primeiro argumento como o diretório destino (útil para `xargs ... | cp -t destination_directory`):
+- Usa o caminho completo dos arquivos de origem informado na linha de comando, criando os diretórios intermediários que faltarem ao copiar:
 
-`cp {{[-t|--target-directory]}} {{caminho/para/diretório_destino}} {{caminho/para/arquivo_ou_diretório1 caminho/para/arquivo_ou_diretório2 ...}}`
+`cp --parents {{origem/caminho/para/arquivo}} {{caminho/para/diretorio_de_destino}}`

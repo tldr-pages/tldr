@@ -1,7 +1,7 @@
 # cd
 
 > বর্তমান ওয়ার্কিং ডিরেক্টরি দেখাতে অথবা অন্য কোনো ডিরেক্টরিতে যেতে ব্যবহৃত হয়।
-> PowerShell-এ এই কমান্ডটি `Set-Location`-এর একটি উপনাম (alias)। এই ডকুমেন্টেশনটি Command Prompt (`cmd`)–এর `cd` কমান্ডের উপর ভিত্তি করে তৈরি।
+> PowerShell-এ এই কমান্ডটি `Set-Location`-এর একটি উপনাম (alias)। এই ডকুমেন্টেশনটি Command Prompt (`cmd`)-এর `cd` কমান্ডের উপর ভিত্তি করে তৈরি।
 > আরও তথ্য পাবেন: <https://learn.microsoft.com/windows-server/administration/windows-commands/cd>।
 
 - সমতুল্য PowerShell কমান্ডের ডকুমেন্টেশন দেখুন:

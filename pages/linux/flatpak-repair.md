@@ -1,24 +1,22 @@
 # flatpak repair
 
-> Repair a Flatpak installation by pruning invalid objects and reinstalling missing or corrupted files.
+> Check a Flatpak installation for problems and fix them.
+> Note: Without root privileges, repairing the system installation only reports problems, as if `--dry-run` were used.
+> See also: `flatpak`.
 > More information: <https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-repair>.
 
-- Repair the system-wide Flatpak installation:
+- Repair the system-wide installation:
 
 `sudo flatpak repair`
 
-- Repair the per-user Flatpak installation:
+- Repair the current user installation:
 
-`flatpak repair --user`
+`flatpak repair {{[-u|--user]}}`
 
-- Repair a custom Flatpak installation by name:
+- Only report problems without making any changes:
 
-`flatpak repair --installation={{installation_name}}`
+`flatpak repair --dry-run`
 
-- List what would be repaired without making any changes:
-
-`sudo flatpak repair --dry-run`
-
-- Reinstall all refs instead of only those with missing or corrupted objects:
+- Reinstall all applications and runtimes:
 
 `sudo flatpak repair --reinstall-all`

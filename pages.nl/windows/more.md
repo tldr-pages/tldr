@@ -21,7 +21,7 @@
 
 - Toon de uitvoer beginnend bij regel 5:
 
-`more {{pad\naar\bestand}} +{{5}}`
+`more {{pad\naar\bestand}} +5`
 
 - Schakel uitgebreide interactieve modus in (zie help voor gebruik):
 

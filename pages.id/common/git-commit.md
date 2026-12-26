@@ -17,7 +17,7 @@
 
 - Komit berkas bertahap kemudian tandatangani komit tersebut menggunakan kunci GPG (atau kunci yang didefinisikan dalam berkas konfigurasi jika tidak didefinisikan):
 
-`git commit {{[-S|--gpg-sign]}} {{id_kunci_gpg}} {{[-m|--message]}} "{{pesan}}"`
+`git commit {{[-S|--gpg-sign=]}}{{id_kunci_gpg}} {{[-m|--message]}} "{{pesan}}"`
 
 - Ganti komit terakhir dengan perubahan yang ada di status stage saat ini:
 

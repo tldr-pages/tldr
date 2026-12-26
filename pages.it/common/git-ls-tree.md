@@ -14,3 +14,7 @@
 - Mostra solo il nome dei file dell'albero su un commit:
 
 `git ls-tree --name-only {{hash_commit}}`
+
+- Stampa i nomi dei file della cima del ramo corrente in una struttura ad albero (nota: `tree --fromfile` non è supportato su Windows):
+
+`git ls-tree -r --name-only HEAD | tree --fromfile`

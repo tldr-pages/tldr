@@ -15,7 +15,7 @@
 
 `sudo btrfs {{[f|filesystem]}} {{[de|defragment]}} {{[-v|--verbose]}} {{path/to/file}}`
 
-- Defragment a directory recursively (does not cross subvolume boundaries):
+- Defragment a directory [r]ecursively (does not cross subvolume boundaries):
 
 `sudo btrfs {{[f|filesystem]}} {{[de|defragment]}} {{[-v|--verbose]}} -r {{path/to/directory}}`
 

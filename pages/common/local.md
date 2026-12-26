@@ -24,6 +24,10 @@
 
 `local -r {{variable}}="{{value}}"`
 
+- Make `set` shell options changed after this point only apply inside the current function:
+
+`local -`
+
 - Display help:
 
 `local --help`
