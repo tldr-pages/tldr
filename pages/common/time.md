@@ -5,7 +5,7 @@
 > See also: `times`.
 > More information: <https://manned.org/time>.
 
-- Run the `command` and print the time measurements to `stdout`:
+- Run the `command` and print the time measurements to `stderr`:
 
 `time {{command}}`
 
