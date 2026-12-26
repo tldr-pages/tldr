@@ -18,7 +18,7 @@
 
 - Se conecta a un puerto específico (el valor predeterminado es 135 para el mapeador de puntos finales RPC):
 
-`rpcdump.py -port{{número_de_puerto}} {{dominio}}/{{nombre_de_usuario}}:{{contraseña}}@{{destino}}`
+`rpcdump.py -port {{número_de_puerto}} {{dominio}}/{{nombre_de_usuario}}:{{contraseña}}@{{destino}}`
 
 - Activa la salida de depuración:
 
