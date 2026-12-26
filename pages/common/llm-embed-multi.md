@@ -1,7 +1,7 @@
 # llm embed-multi
 
 > Embed multiple items in a collection for similarity searches.
-> For CSV, TSV and SQL input, the first column supplies the item ID. The remaining columns form the text to embed.
+> For CSV, TSV, and SQL input, the first column supplies the item ID. The remaining columns form the text to embed.
 > More information: <https://llm.datasette.io/en/stable/help.html#llm-embed-multi-help>.
 
 - Create a collection from a CSV file with a header row using a specific embedding [m]odel:
