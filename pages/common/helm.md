@@ -10,7 +10,7 @@
 
 - Add a new helm repository:
 
-`helm repo add {{repository_name}}`
+`helm repo add {{repository_name}} {{repository_url}}`
 
 - List helm repositories:
 
@@ -28,9 +28,9 @@
 
 `helm install {{name}} {{repository_name}}/{{chart_name}}`
 
-- Download helm chart as a `.tar` archive:
+- Download helm chart as a `.tgz` archive:
 
-`helm get {{chart_release_name}}`
+`helm pull {{repository_name}}/{{chart_name}}`
 
 - Update helm dependencies:
 
