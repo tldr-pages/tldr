@@ -1,6 +1,6 @@
 # podman restart
 
-> Restart one or more containers.
+> Restart running containers or start stopped ones.
 > See also: `podman stop`, `podman start`.
 > More information: <https://docs.podman.io/en/latest/markdown/podman-restart.1.html>.
 
@@ -12,7 +12,7 @@
 
 `podman restart {{[-t|--time]}} {{seconds}} {{container_name}}`
 
-- Restart the most recently created container:
+- Restart the most recently created container (local Podman only):
 
 `podman restart {{[-l|--latest]}}`
 
