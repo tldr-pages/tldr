@@ -13,9 +13,9 @@
 
 - Start a container created with `--interactive` and attach to its input and output:
 
-`podman start {{[-a|--attach]}} {{[-i|--interactive]}} {{container_name}}`
+`podman start {{[-ai|--attach --interactive]}} {{container_name}}`
 
-- Start the most recently created container:
+- Start the most recently created container (local Podman only):
 
 `podman start {{[-l|--latest]}}`
 
@@ -23,6 +23,6 @@
 
 `podman start --all`
 
-- Start containers whose names match a pattern:
+- Start containers whose names match a `regex`:
 
-`podman start {{[-f|--filter]}} "name={{pattern}}"`
+`podman start {{[-f|--filter]}} "name={{regex}}"`
