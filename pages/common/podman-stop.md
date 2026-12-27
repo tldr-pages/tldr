@@ -12,7 +12,7 @@
 
 `podman stop {{[-t|--time]}} {{seconds}} {{container_name}}`
 
-- Stop the most recently created container:
+- Stop the most recently created container (local Podman only):
 
 `podman stop {{[-l|--latest]}}`
 
@@ -24,6 +24,6 @@
 
 `podman stop {{[-i|--ignore]}} {{container_name}}`
 
-- Stop containers whose names match a pattern:
+- Stop containers whose names match a `regex`:
 
-`podman stop {{[-f|--filter]}} "name={{pattern}}"`
+`podman stop {{[-f|--filter]}} "name={{regex}}"`
