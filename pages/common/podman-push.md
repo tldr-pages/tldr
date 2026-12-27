@@ -1,6 +1,7 @@
 # podman push
 
 > Push an image to a registry or another location.
+> Remote clients can only push images to registries.
 > See also: `podman login`, `podman tag`.
 > More information: <https://docs.podman.io/en/latest/markdown/podman-push.1.html>.
 
