@@ -11,13 +11,13 @@
 
 `podman search --limit {{number}} {{keyword}}`
 
-- Search for official images only:
+- Search Docker Hub for official images only:
 
-`podman search {{[-f|--filter]}} is-official=true {{keyword}}`
+`podman search {{[-f|--filter]}} is-official=true docker.io/{{keyword}}`
 
-- Search for images with a minimum number of stars:
+- Search Docker Hub for images with a minimum number of stars:
 
-`podman search {{[-f|--filter]}} stars={{number}} {{keyword}}`
+`podman search {{[-f|--filter]}} stars={{number}} docker.io/{{keyword}}`
 
 - Display the full description of each image, without truncating it:
 
@@ -27,10 +27,10 @@
 
 `podman search --format "\{\{.Name\}\}: \{\{.Description\}\}" {{keyword}}`
 
-- List the tags of an image in a specific registry:
+- List the tags of an image in a specific registry (default: 25):
 
 `podman search --list-tags {{registry_host}}/{{image}}`
 
-- Also show the stars, official and automated columns, as Docker does:
+- Also show the `STARS`, `OFFICIAL`, and `AUTOMATED` columns:
 
 `podman search --compatible {{keyword}}`
