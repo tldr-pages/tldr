@@ -5,4 +5,4 @@
 
 - Add a user, create ther make home directory, set shell for user and set supplementary groups:
 
-`pw useradd {{username}} -m {{home_directory}} -s {{shell}} -G {{group1,group1}}`
+`pw useradd {{username}} -m -d {{home_directory}} -s {{shell}} -G {{group1,group2}}`
