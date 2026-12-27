@@ -9,7 +9,7 @@
 
 - Add multiple names and tags to an image:
 
-`podman tag {{image}} {{name1}}:{{tag1}} {{name2}}:{{tag2}}`
+`podman tag {{image}} {{name1:tag1 name2:tag2 ...}}`
 
 - Tag an image for a specific registry:
 
