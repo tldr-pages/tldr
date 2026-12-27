@@ -7,17 +7,17 @@
 
 `kubectl describe {{[po|pods]}} {{[-n|--namespace]}} {{namespace}}`
 
-- Show details of nodes in a namespace:
+- Show details of all nodes in the current cluster:
 
-`kubectl describe {{[no|nodes]}} {{[-n|--namespace]}} {{namespace}}`
+`kubectl describe {{[no|nodes]}}`
 
 - Show the details of a specific pod in a namespace:
 
 `kubectl describe {{[po|pods]}} {{pod_name}} {{[-n|--namespace]}} {{namespace}}`
 
-- Show the details of a specific node in a namespace:
+- Show the details of a specific node:
 
-`kubectl describe {{[no|nodes]}} {{node_name}} {{[-n|--namespace]}} {{namespace}}`
+`kubectl describe {{[no|nodes]}} {{node_name}}`
 
 - Show details of Kubernetes objects defined in a YAML manifest file:
 
