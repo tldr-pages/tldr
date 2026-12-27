@@ -11,7 +11,7 @@
 
 `podman inspect {{[-t|--type]}} {{container|image|volume|network|pod}} {{name_or_id}}`
 
-- Display information about the most recently created container:
+- Display information about the most recently created container (local Podman only):
 
 `podman inspect {{[-l|--latest]}}`
 
