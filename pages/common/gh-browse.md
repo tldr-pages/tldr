@@ -9,7 +9,7 @@
 
 - Open the homepage of a specific repository in the default web browser:
 
-`gh browse {{owner}}/{{repository}}`
+`gh browse {{[-R|--repo]}} {{owner}}/{{repository}}`
 
 - Open the settings page of the current repository in the default web browser:
 
