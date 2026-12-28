@@ -9,7 +9,7 @@
 
 `curl {{https://example.com}}`
 
-- إرسال طلب HTTP GET مع تتبّع أي إعادة توجيه `3xx`، وتفريغ ترويسات الرد والمحتوى في `stdout`:
+- إرسال طلب HTTP GET مع اتباع عمليات إعادة التوجيه `3xx`، وعرض Headers الاستجابة ومحتواها في `stdout`:
 
 `curl {{[-L|--location]}} {{[-D|--dump-header]}} - {{https://example.com}}`
 
