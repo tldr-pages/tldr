@@ -8,7 +8,7 @@
 
 `podman update --cpus {{count}} {{container_name}}`
 
-- Limit the memory of a container (in megabytes):
+- Limit the memory of a container (in mebibytes):
 
 `podman update {{[-m|--memory]}} {{limit}}m {{container_name}}`
 
