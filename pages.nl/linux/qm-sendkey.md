@@ -5,8 +5,8 @@
 
 - Stuur de opgegeven toetsgebeurtenis naar een specifieke virtuele machine:
 
-`qm {{[sen|sendkey]}} {{100}} {{sleutel}}`
+`qm {{[sen|sendkey]}} {{100}} {{toets}}`
 
 - Sta de root-gebruiker toe toetsgebeurtenissen te sturen en vergrendelingen te negeren:
 
-`qm {{[sen|sendkey]}} --skiplock {{true}} {{100}} {{sleutel}}`
+`qm {{[sen|sendkey]}} --skiplock {{true}} {{100}} {{toets}}`
