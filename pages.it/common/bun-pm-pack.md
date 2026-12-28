@@ -25,7 +25,7 @@
 
 - Imposta il livello di compressione `gzip` (0-9, predefinito: 9):
 
-`bun pm pack --gzip-level 5`
+`bun pm pack --gzip-level {{5}}`
 
 - Mostra solo il nome file del tarball, senza log dettagliati:
 

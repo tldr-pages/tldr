@@ -13,7 +13,7 @@
 
 - Create a new bootstrap token with a TTL of 12 hours:
 
-`kubeadm token create --ttl {{12h0m0s}}`
+`kubeadm token create --ttl 12h0m0s`
 
 - Check if the Kubernetes cluster is upgradeable and which versions are available:
 
@@ -27,6 +27,6 @@
 
 `kubeadm config view`
 
-- Revert changes made to the host by 'kubeadm init' or 'kubeadm join':
+- Revert changes made to the host by `kubeadm init` or `kubeadm join`:
 
 `kubeadm reset`
