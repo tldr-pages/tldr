@@ -29,4 +29,4 @@
 
 - Show logs from all pods in a given deployment:
 
-`kubectl logs {{[deploy|deployment]}}/{{deployment_name}} --all-pods=true`
+`kubectl logs {{[deploy|deployment]}}/{{deployment_name}} --all-pods`
