@@ -25,4 +25,4 @@
 
 - Maak verbinding met een externe API op een aangepaste poort:
 
-`qm remote-migrate {{vmid}} {{doel_vmid}} 'apitoken=PVEAPIToken={{gebruiker}}@{{realm}}!{{token}}={{secret}},host={{adres}},fingerprint={{fingerprint}},port={{porta}}' --target-bridge {{bridge}} --target-storage {{opslag}}`
+`qm remote-migrate {{vmid}} {{doel_vmid}} 'apitoken=PVEAPIToken={{gebruiker}}@{{realm}}!{{token}}={{secret}},host={{adres}},fingerprint={{fingerprint}},port={{poort}}' --target-bridge {{bridge}} --target-storage {{opslag}}`
