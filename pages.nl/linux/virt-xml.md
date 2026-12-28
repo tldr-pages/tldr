@@ -1,7 +1,7 @@
 # virt-xml
 
 > Bewerk libvirt-domein-XML-bestanden met expliciete commandoregelopties.
-> Opmerking: `domain` verwijst naar de naam, UUID of ID van de bestaande VM's.
+> Opmerking: `domein` verwijst naar de naam, UUID of ID van de bestaande VM's.
 > Zie ook: `virsh`.
 > Meer informatie: <https://github.com/virt-manager/virt-manager/blob/main/man/virt-xml.rst>.
 
