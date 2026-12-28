@@ -5,7 +5,7 @@
 > انظر أيضًا: `wcurl`, `wget`.
 > لمزيد من التفاصيل: <https://curl.se/docs/manpage.html>.
 
-- إرسال طلب HTTP GET وتفريغ المحتوى في `stdout`:
+- تنفيذ طلب HTTP GET وطباعة محتوى الاستجابة في `stdout`:
 
 `curl {{https://example.com}}`
 
