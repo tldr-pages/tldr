@@ -25,7 +25,7 @@
 
 `curl {{[-k|--insecure]}} {{[-x|--proxy]}} {{http://127.0.0.1:8080}} {{[-H|--header]}} '{{Authorization: Bearer token}}' {{[-X|--request]}} {{GET|PUT|POST|DELETE|PATCH|...}} {{https://example.com}}`
 
-- إرسال بيانات بصيغة JSON مع تحديد ترويسة Content-Type المناسبة:
+- إرسال بيانات بصيغة JSON مع تحديد Header `Content-Type` المناسب:
 
 `curl {{[-d|--data]}} '{{{"name":"bob"}}}' {{[-H|--header]}} '{{Content-Type: application/json}}' {{http://example.com/users/1234}}`
 
