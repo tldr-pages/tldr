@@ -13,7 +13,7 @@
 
 - 按指定列排序并列出支持的 API 资源：
 
-`kubectl api-resources --sort-by {{name}}`
+`kubectl api-resources --sort-by {{排序字段}}`
 
 - 列出作用域为名字空间的 API 资源：
 
@@ -25,4 +25,4 @@
 
 - 列出指定 API 组中受支持的资源：
 
-`kubectl api-resources --api-group {{api_group}}`
+`kubectl api-resources --api-group {{API 组名}}`
