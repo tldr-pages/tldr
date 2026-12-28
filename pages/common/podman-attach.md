@@ -1,7 +1,7 @@
 # podman attach
 
 > Attach to a running container to view its output or control it.
-> Detach from the container without stopping it with the default key sequence `Ctrl + P, Ctrl + Q`.
+> Detach from the container without stopping it with the default key sequence `<Ctrl p><Ctrl q>`.
 > See also: `podman exec`, `podman logs`.
 > More information: <https://docs.podman.io/en/latest/markdown/podman-attach.1.html>.
 
