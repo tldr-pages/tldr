@@ -7,7 +7,7 @@
 
 `read {{variable1 variable2 ...}}`
 
-- Store each of the next lines you enter as values of an array:
+- Store each word from a single input line as an element of an array:
 
 `read -a {{array}}`
 
