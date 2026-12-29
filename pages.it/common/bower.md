@@ -10,11 +10,11 @@
 
 - Installa pacchetti nella directory bower_components:
 
-`bower install {{pacchetto}} {{pacchetto}}`
+`bower install {{pacchetto1 pacchetto2 ...}}`
 
 - Disinstalla pacchetti localmente rimuovendolo dalla directory bower_components:
 
-`bower uninstall {{pacchetto}} {{pacchetto}}`
+`bower uninstall {{pacchetto1 pacchetto2 ...}}`
 
 - Elenca pacchetti locali e possibili aggiornamenti:
 

@@ -10,7 +10,7 @@
 
 - Esegui il backup di una directory nella repository, creando un archivio chiamato "Lunedi":
 
-`borg create --progress {{/percorso/del/repo_o_directory}}::{{Lunedi}} {{/percorso/della/directory_sorgente}}`
+`borg create --progress {{/percorso/del/repo_o_directory}}::Lunedi {{/percorso/della/directory_sorgente}}`
 
 - Lista tutti gli archivi in una repository:
 
@@ -18,11 +18,11 @@
 
 - Estrai una specifica directory dall'archivio "Lunedi" in una repository remota, escludendo tutti i file `.ext`:
 
-`borg extract {{utente}}@{{host}}:{{/percorso/del/repo_o_directory}}::{{Lunedi}} {{percorso/della/directory_destinazione}} --exclude '{{*.ext}}'`
+`borg extract {{utente}}@{{host}}:{{/percorso/del/repo_o_directory}}::Lunedi {{percorso/della/directory_destinazione}} --exclude '*.ext'`
 
 - Riduci una repository eliminando tutti gli archivi più vecchi di 7 giorni, elencando i cambiamenti:
 
-`borg prune --keep-within {{7d}} --list {{/percorso/del/repo_o_directory}}`
+`borg prune --keep-within 7d --list {{/percorso/del/repo_o_directory}}`
 
 - Monta una repository come filesystem FUSE:
 

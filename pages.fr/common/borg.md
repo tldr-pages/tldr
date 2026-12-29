@@ -10,7 +10,7 @@
 
 - Sauvegarde un répertoire dans le dépôt en créant une archive appelée "Lundi" :
 
-`borg create --progress {{/chemin/vers/repertoire_du_depot}}::{{Lundi}} {{/chemin/vers/repertoire_source}}`
+`borg create --progress {{/chemin/vers/repertoire_du_depot}}::Lundi {{/chemin/vers/repertoire_source}}`
 
 - Liste toutes les archives d'un dépôt :
 
@@ -18,11 +18,11 @@
 
 - Extrait un répertoire donné de l'archive nommée "Lundi" à partir d'un dépôt distant tout en excluant tous les fichiers *.ext :
 
-`borg extract {{utilisateur}}@{{hote}}:{{/chemin/vers/repertoire_du_depot}}::{{Lundi}} {{chemin/vers/repertoire_destination}} --exclude '{{*.ext}}'`
+`borg extract {{utilisateur}}@{{hote}}:{{/chemin/vers/repertoire_du_depot}}::Lundi {{chemin/vers/repertoire_destination}} --exclude '*.ext'`
 
 - Nettoie un dépôt en effaçant toutes les archives âgées de plus de 7 jours tout en affichant les changements :
 
-`borg prune --keep-within {{7d}} --list {{/chemin/vers/repertoire_du_depot}}`
+`borg prune --keep-within 7d --list {{/chemin/vers/repertoire_du_depot}}`
 
 - Monte un dépôt comme un système de fichiers FUSE :
 
