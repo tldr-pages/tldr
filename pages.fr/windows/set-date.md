@@ -6,7 +6,7 @@
 
 - Ajoute trois jours à la date système :
 
-`Set-Date -Date (Get-Date).AddDays({{3}})`
+`Set-Date -Date (Get-Date).AddDays(3)`
 
 - Recule l’horloge système de 10 minutes :
 

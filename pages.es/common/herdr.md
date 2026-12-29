@@ -19,7 +19,7 @@
 
 - Se desconecta de la sesión actual (dentro de una sesión de herdr):
 
-`<Ctrl b><?>`
+`<Ctrl b><q>`
 
 - Muestra las combinaciones de teclas (dentro de una sesión de herdr):
 
@@ -27,7 +27,7 @@
 
 - Crea un nuevo espacio de trabajo (dentro de una sesión de herdr):
 
-`<Ctrl b><Shift n>`
+`<Ctrl b><N>`
 
 - Crea una nueva pestaña (dentro de una sesión de herdr):
 
