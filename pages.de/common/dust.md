@@ -1,33 +1,33 @@
 # dust
 
-> Dust gib einen sofortigen Überblick, welche Verzeichnisse Festplatten Speicherplatz benutzen.
+> Gibt einen schnellen Überblick darüber, welche Verzeichnisse Speicherplatz belegen.
 > Siehe auch: `du`, `ncdu`.
 > Weitere Informationen: <https://github.com/bootandy/dust#usage>.
 
-- Informationen für das aktuelle Verzeichnis anzeigen:
+- Zeige Informationen für das aktuelle Verzeichnis an:
 
 `dust`
 
-- Informationen für eine durch Leerzeichen getrennte Liste von Verzeichnissen anzeigen:
+- Zeige Informationen für ein oder mehrere Verzeichnisse an:
 
 `dust {{pfad/zu/verzeichnis1 pfad/zu/verzeichnis2 ...}}`
 
-- Zeige 30 Verzeichnisse an (Standardwert: 21):
+- Zeige 30 Verzeichnisse an (Standard ist 21):
 
 `dust {{[-n|--number-of-lines]}} 30`
 
-- Zeigt Informationen für das aktuelle Verzeichnis an, bis zu 3 Ebenen tief:
+- Zeige Informationen für das aktuelle Verzeichnis bis zu einer Tiefe von 3 Ebenen an:
 
 `dust {{[-d|--depth]}} 3`
 
-- Die größten Verzeichnisse in absteigender Reihenfolge oben anzeigen:
+- Zeige die größten Verzeichnisse oben in absteigender Reihenfolge an:
 
 `dust {{[-r|--reverse]}}`
 
-- Alle Dateien und Verzeichnisse mit einem bestimmten Namen ignorieren:
+- Ignoriere eine Datei oder ein Verzeichnis:
 
 `dust {{[-X|--ignore-directory]}} {{pfad/zu/datei_oder_verzeichnis}}`
 
-- Keine Prozentbalken und Prozente anzeigen:
+- Blende Prozentbalken und Prozentwerte aus:
 
 `dust {{[-b|--no-percent-bars]}}`
