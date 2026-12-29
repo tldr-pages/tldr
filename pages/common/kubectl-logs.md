@@ -27,6 +27,6 @@
 
 `kubectl logs --tail 10 {{pod_name}}`
 
-- Show all pod logs for a given deployment:
+- Show logs from all pods in a given deployment:
 
-`kubectl logs {{[deploy|deployment]}}/{{deployment_name}}`
+`kubectl logs {{[deploy|deployment]}}/{{deployment_name}} --all-pods`
