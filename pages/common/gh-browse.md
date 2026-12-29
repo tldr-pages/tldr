@@ -31,6 +31,6 @@
 
 `gh browse {{path/to/file_or_directory}}`
 
-- Print the destination URL without open the web browser:
+- Print the destination URL without opening the web browser:
 
 `gh browse {{[-n|--no-browser]}}`
