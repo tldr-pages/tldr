@@ -4,7 +4,7 @@
 > Смотрите также: `echo`, `printf`, `zsh`.
 > Больше информации: <https://zsh.sourceforge.io/Doc/Release/Shell-Builtin-Commands.html>.
 
-- Вывести ввод:
+- Вывести входные данные:
 
 `print "Hello" "World"`
 
