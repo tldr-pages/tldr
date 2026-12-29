@@ -4,18 +4,26 @@
 > Siehe auch: `rmdir`, `trash`.
 > Weitere Informationen: <https://www.gnu.org/software/coreutils/manual/html_node/rm-invocation.html>.
 
-- Lösche Dateien an beliebigen Speicherorten:
+- Lösche bestimmte Dateien:
 
 `rm {{pfad/zu/datei1 pfad/zu/datei2 ...}}`
 
-- Lösche mehrere Dateien mit Eingabeaufforderung zur Bestätigung für jede Datei:
+- Lösche bestimmte Dateien und ignoriere nicht vorhandene:
 
-`rm -i {{pfad/zu/datei1 pfad/zu/datei2 ...}}`
+`rm {{[-f|--force]}} {{pfad/zu/datei1 pfad/zu/datei2 ...}}`
 
-- Liste jede Datei auf, wenn sie gelöscht wird:
+- Lösche bestimmte Dateien und frage vor jedem Löschen interaktiv nach:
 
-`rm -v {{pfad/zu/verzeichnis/*}}`
+`rm {{[-i|--interactive]}} {{pfad/zu/datei1 pfad/zu/datei2 ...}}`
 
-- Lösche ein Verzeichnis und alle seine Unterverzeichnisse rekursiv:
+- Lösche bestimmte Dateien und gib zu jeder gelöschten Datei eine Meldung aus:
 
-`rm -r {{pfad/zu/verzeichnis}}`
+`rm {{[-v|--verbose]}} {{pfad/zu/datei1 pfad/zu/datei2 ...}}`
+
+- Lösche bestimmte Dateien und Verzeichnisse rekursiv:
+
+`rm {{[-r|--recursive]}} {{pfad/zu/datei_oder_verzeichnis1 pfad/zu/datei_oder_verzeichnis2 ...}}`
+
+- Lösche leere Verzeichnisse (dies gilt als die sichere Methode):
+
+`rm {{[-d|--dir]}} {{pfad/zu/verzeichnis}}`
