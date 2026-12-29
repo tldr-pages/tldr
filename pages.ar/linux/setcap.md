@@ -6,7 +6,7 @@
 
 - تعيين الصلاحية `cap_net_raw` (لاستخدام مآخذ RAW و PACKET) لملف معين:
 
-`setcap '{{cap_net_raw}}' {{path/to/file}}`
+`setcap 'cap_net_raw' {{path/to/file}}`
 
 - تعيين عدة صلاحيات على ملف (`ep` خلف الصلاحية تعني "مفعلة ومسموح بها"):
 
