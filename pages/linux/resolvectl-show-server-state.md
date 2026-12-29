@@ -10,4 +10,4 @@
 
 - Show server state information in JSON format:
 
-`resolvectl --json {{pretty|short|off}} show-server-state`
+`resolvectl --json {{pretty|short}} show-server-state`

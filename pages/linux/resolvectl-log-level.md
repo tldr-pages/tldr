@@ -10,4 +10,4 @@
 
 - Set the log level to a specific value:
 
-`resolvectl log-level {{emerg|alert|crit|err|warning|notice|info|debug}}`
+`sudo resolvectl log-level {{emerg|alert|crit|err|warning|notice|info|debug}}`
