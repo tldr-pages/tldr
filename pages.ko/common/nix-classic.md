@@ -6,19 +6,19 @@
 
 - nixpkgs에서 이름으로 패키지 검색:
 
-`nix-env -qaP {{검색_용어_정규식}}`
+`nix-env {{[-qaP|--query --available --attr-path]}} {{검색_용어_정규식}}`
 
 - 지정된 패키지를 사용 가능한 상태로 쉘 시작:
 
-`nix-shell -p {{패키지1 패키지2 패키지3...}}`
+`nix-shell {{[-p|--packages]}} {{패키지1 패키지2 패키지3 ...}}`
 
 - 일부 패키지를 영구적으로 설치:
 
-`nix-env -iA {{nixpkgs.패키지1 nixpkgs.패키지2...}}`
+`nix-env {{[-iA|--install --attr]}} {{nixpkgs.패키지1 nixpkgs.패키지2 ...}}`
 
 - 저장소 경로(패키지)의 모든 종속성을 트리 형식으로 표시:
 
-`nix-store --query --tree {{/nix/store/...}}`
+`nix-store {{[-q|--query]}} --tree /nix/store/{{체크섬-패키지-버전.ext}}`
 
 - 채널(저장소) 업데이트:
 

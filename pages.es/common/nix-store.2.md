@@ -14,16 +14,16 @@
 
 - Elimina una ruta específica en el almacén (debe ser desusada):
 
-`nix-store --delete {{/nix/store/...}}`
+`nix-store --delete /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`
 
 - Muestra todas las dependencias de una ruta del almacén (paquete), en un formato de árbol:
 
-`nix-store {{[-q|--query]}} --tree {{/nix/store/...}}`
+`nix-store {{[-q|--query]}} --tree /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`
 
 - Calcula el tamaño total de una ruta específica del almacén con todas las dependencias:
 
-`du {{[-cLsh|--total --dereference --summarize --human-readable]}} $(nix-store {{[-q|--query]}} --references {{/nix/store/...}})`
+`du {{[-cLsh|--total --dereference --summarize --human-readable]}} $(nix-store {{[-q|--query]}} --references /nix/store/{{suma_de_comprobación-paquete-versión.ext}})`
 
 - Muestra todos los dependientes de una ruta particular del almacén:
 
-`nix-store {{[-q|--query]}} --referrers {{/nix/store/...}}`
+`nix-store {{[-q|--query]}} --referrers /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`

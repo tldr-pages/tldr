@@ -10,7 +10,7 @@
 
 - Sichere ein Verzeichnis in das Repository und erstelle ein Archiv mit dem Namen "Montag":
 
-`borg create --progress {{pfad/zu/repo_verzeichnis}}::{{Montag}} {{pfad/zu/quell_verzeichnis}}`
+`borg create --progress {{pfad/zu/repo_verzeichnis}}::Montag {{pfad/zu/quell_verzeichnis}}`
 
 - Liste alle Archive in einem Repository auf:
 
@@ -18,11 +18,11 @@
 
 - Extrahiere ein bestimmtes Verzeichnis aus dem "Montag"-Archiv in einem entfernten Repository, unter Ausschluss aller `*.ext`-Dateien:
 
-`borg extract {{benutzer}}@{{host}}:{{pfad/zu/repo_verzeichnis}}::{{Montag}} {{pfad/zu/ziel_verzeichnis}} --exclude '{{*.ext}}'`
+`borg extract {{benutzer}}@{{host}}:{{pfad/zu/repo_verzeichnis}}::Montag {{pfad/zu/ziel_verzeichnis}} --exclude '*.ext'`
 
 - Bereinige ein Repository, indem alle Archive gelöscht werden, die älter als 7 Tage sind und Änderungen aufweisen:
 
-`borg prune --keep-within {{7d}} --list {{pfad/zu/repo_verzeichnis}}`
+`borg prune --keep-within 7d --list {{pfad/zu/repo_verzeichnis}}`
 
 - Hänge ein Repository als FUSE-Dateisystem ein:
 

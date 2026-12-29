@@ -14,12 +14,12 @@
 
 - Elimina una ruta específica en el almacén (debe ser desusada):
 
-`nix store delete {{/nix/store/...}}`
+`nix store delete /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`
 
 - Lista el contenido de una ruta en el almacén, en un almacén remoto:
 
-`nix store --store {{https://cache.nixos.org}} ls {{/nix/store/...}}`
+`nix store --store {{https://cache.nixos.org}} ls /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`
 
 - Muestra las diferencias de versiones entre dos rutas del almacén, con sus dependencias respectivas:
 
-`nix store diff-closures {{/nix/store/...}} {{/nix/store/...}}`
+`nix store diff-closures /nix/store/{{suma_de_comprobación-paquete-versión.ext}} /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`

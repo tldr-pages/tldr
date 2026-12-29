@@ -10,15 +10,15 @@
 
 - 注册一个工作区用于批量操作：
 
-`git bulk --addworkspace {{工作区名称}} {{到仓库的绝对路径}}`
+`git bulk --addworkspace {{工作区名称}} /{{路径/到/仓库}}`
 
 - 在指定目录克隆仓库并注册为工作区：
 
-`git bulk --addworkspace {{工作区名称}} {{仓库父目录的绝对路径}} --from {{远程仓库地址}}`
+`git bulk --addworkspace {{工作区名称}} /{{路径/到/父目录}} --from {{远程仓库地址}}`
 
 - 从换行分隔的远程仓库列表克隆并注册为工作区：
 
-`git bulk --addworkspace {{工作区名称}} {{/路径/到/根/目录}} --from {{/路径/到/文件}}`
+`git bulk --addworkspace {{工作区名称}} /{{路径/到/根目录}} --from /{{路径/到/文件}}`
 
 - 列出所有已注册的工作区：
 

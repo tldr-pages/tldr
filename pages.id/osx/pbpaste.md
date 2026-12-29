@@ -9,4 +9,4 @@
 
 - Gunakan konten papan klip sebagai input bagi sebuah perintah:
 
-`pbpaste | grep foo`
+`pbpaste | {{grep kata_kunci}}`

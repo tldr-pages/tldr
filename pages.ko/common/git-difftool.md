@@ -10,7 +10,7 @@
 
 - 기본 diff 도구를 meld로 설정:
 
-`git config --global diff.tool "{{meld}}"`
+`git config --global diff.tool "meld"`
 
 - 기본 diff 도구를 사용하여 스테이징된 변경 사항 표시:
 

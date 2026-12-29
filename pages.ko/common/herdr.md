@@ -27,7 +27,7 @@
 
 - 새로운 작업 공간 생성 (herdr 세션 내부):
 
-`<Ctrl b><Shift n>`
+`<Ctrl b><N>`
 
 - 새로운 탭 생성 (herdr 세션 내부):
 

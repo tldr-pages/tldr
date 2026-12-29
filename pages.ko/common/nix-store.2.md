@@ -14,16 +14,16 @@
 
 - 특정 저장소 경로 삭제 (사용 중이지 않아야 함):
 
-`nix-store --delete {{/nix/store/...}}`
+`nix-store --delete /nix/store/{{체크섬-패키지-버전.ext}}`
 
 - 저장소 경로(패키지)의 모든 의존성을 트리 형식으로 표시:
 
-`nix-store {{[-q|--query]}} --tree {{/nix/store/...}}`
+`nix-store {{[-q|--query]}} --tree /nix/store/{{체크섬-패키지-버전.ext}}`
 
 - 특정 저장소 경로와 모든 의존성의 총 크기 계산:
 
-`du {{[-cLsh|--total --dereference --summarize --human-readable]}} $(nix-store {{[-q|--query]}} --references {{/nix/store/...}})`
+`du {{[-cLsh|--total --dereference --summarize --human-readable]}} $(nix-store {{[-q|--query]}} --references /nix/store/{{체크섬-패키지-버전.ext}})`
 
 - 특정 저장소 경로에 대한 모든 종속 항목 표시:
 
-`nix-store {{[-q|--query]}} --referrers {{/nix/store/...}}`
+`nix-store {{[-q|--query]}} --referrers /nix/store/{{체크섬-패키지-버전.ext}}`

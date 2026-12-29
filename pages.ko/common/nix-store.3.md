@@ -14,12 +14,12 @@
 
 - 특정 저장소 경로 삭제 (사용되지 않아야 함):
 
-`nix store delete {{/nix/store/...}}`
+`nix store delete /nix/store/{{체크섬-패키지-버전.ext}}`
 
 - 원격 저장소의 경로 내용을 나열:
 
-`nix store --store {{https://cache.nixos.org}} ls {{/nix/store/...}}`
+`nix store --store {{https://cache.nixos.org}} ls /nix/store/{{체크섬-패키지-버전.ext}}`
 
 - 두 저장소 경로 간의 버전 차이와 해당 종속성 표시:
 
-`nix store diff-closures {{/nix/store/...}} {{/nix/store/...}}`
+`nix store diff-closures /nix/store/{{체크섬-패키지-버전.ext}} /nix/store/{{체크섬-패키지-버전.ext}}`

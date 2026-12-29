@@ -5,7 +5,7 @@
 
 - 현재 실행 중인 NixOS 시스템이 특정 저장소 경로를 요구하는 이유를 표시:
 
-`nix why-depends {{/run/현재_시스템}} {{/nix/store/...}}`
+`nix why-depends {{/run/current-system}} /nix/store/{{체크섬-패키지-버전.ext}}`
 
 - nixpkgs의 패키지가 다른 패키지를 _빌드 타임_ 의존성으로 요구하는 이유를 표시:
 

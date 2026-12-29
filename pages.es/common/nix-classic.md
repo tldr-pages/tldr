@@ -6,19 +6,19 @@
 
 - Busca un paquete en nixpkgs a través de su nombre:
 
-`nix-env -qaP {{termino_busqueda_regexp}}`
+`nix-env {{[-qaP|--query --available --attr-path]}} {{termino_busqueda_regexp}}`
 
 - Inicia un shell con los paquetes especificados disponibles:
 
-`nix-shell -p {{pkg1 pkg2 pkg3...}}`
+`nix-shell {{[-p|--packages]}} {{pkg1 pkg2 pkg3 ...}}`
 
 - Instala algunos paquetes de forma permanente:
 
-`nix-env -iA {{nixpkgs.pkg1 nixpkgs.pkg2...}}`
+`nix-env {{[-iA|--install --attr]}} {{nixpkgs.pkg1 nixpkgs.pkg2 ...}}`
 
 - Muestra todas las dependencias de una ruta de almacenamiento (paquete), en formato de árbol:
 
-`nix-store --query --tree {{/nix/store/...}}`
+`nix-store {{[-q|--query]}} --tree /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`
 
 - Actualiza los canales (repositorios):
 

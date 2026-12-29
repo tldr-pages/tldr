@@ -9,11 +9,11 @@
 
 - bower_components 디렉토리에 하나 이상의 패키지 설치:
 
-`bower install {{패키지}} {{패키지}}`
+`bower install {{패키지1 패키지2 ...}}`
 
 - bower_components 디렉토리에서 로컬로 패키지 제거:
 
-`bower uninstall {{패키지}} {{패키지}}`
+`bower uninstall {{패키지1 패키지2 ...}}`
 
 - 로컬 패키지 및 가능한 업데이트 나열:
 

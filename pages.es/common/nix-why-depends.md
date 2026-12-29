@@ -5,7 +5,7 @@
 
 - Muestra por qué el sistema actual de NixOS requiere una ruta del almacén específica:
 
-`nix why-depends {{/run/current-system}} {{/nix/store/...}}`
+`nix why-depends {{/run/current-system}} /nix/store/{{suma_de_comprobación-paquete-versión.ext}}`
 
 - Muestra por qué un paquete de nixpkgs requiere otro paquete como una dependencia de tiempo de construcción:
 
