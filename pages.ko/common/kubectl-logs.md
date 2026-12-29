@@ -29,4 +29,4 @@
 
 - 특정 배포의 모든 포드 로그 조회:
 
-`kubectl logs {{[deploy|deployment]}}/{{배포_이름}}`
+`kubectl logs {{[deploy|deployment]}}/{{배포_이름}} --all-pods`

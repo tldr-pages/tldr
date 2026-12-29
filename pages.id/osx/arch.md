@@ -10,8 +10,8 @@
 
 - Jalankan suatu perintah menggunakan arsitektur x86_64:
 
-`arch -x86_64 "{{command}}"`
+`arch -x86_64 {{command}} {{argumen1 argumen2 ...}}`
 
 - Jalankan suatu perintah menggunakan arsitektur arm:
 
-`arch -arm64 "{{command}}"`
+`arch -arm64 {{command}} {{argumen1 argumen2 ...}}`
