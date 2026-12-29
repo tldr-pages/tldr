@@ -18,7 +18,7 @@
 
 - Set a route-only domain (prefixed with `~`) for a specific network interface:
 
-`resolvectl domain {{eth0}} ~{{example.com}}`
+`resolvectl domain {{eth0}} "~{{example.com}}"`
 
 - Clear the domain list for a specific network interface:
 

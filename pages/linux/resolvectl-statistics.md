@@ -9,6 +9,10 @@
 
 `resolvectl statistics`
 
-- Show resolver statistics without piping output into a pager:
+- Show resolver statistics in JSON format:
 
-`resolvectl --no-pager statistics`
+`resolvectl --json {{pretty|short}} statistics`
+
+- Show only DNS cache statistics using `jq`:
+
+`resolvectl --json short statistics | jq '.cache'`

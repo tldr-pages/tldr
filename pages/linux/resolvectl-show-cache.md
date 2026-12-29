@@ -10,4 +10,4 @@
 
 - Show the current DNS cache content in JSON format:
 
-`resolvectl --json {{pretty|short|off}} show-cache`
+`resolvectl --json {{pretty|short}} show-cache`

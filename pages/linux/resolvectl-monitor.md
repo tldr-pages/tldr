@@ -10,4 +10,8 @@
 
 - Monitor local DNS queries and output results in JSON format:
 
-`resolvectl --json {{pretty|short|off}} monitor`
+`resolvectl --json {{pretty|short}} monitor`
+
+- Monitor unsuccessful DNS queries using `jq`:
+
+`resolvectl --json short monitor | jq 'select(.state != "success")'`
