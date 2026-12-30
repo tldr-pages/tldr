@@ -11,6 +11,6 @@
 
 `vagrant provision {{machine_name}}`
 
-- Run only the provisioners with the specified names:
+- Run only the specified provisioner types or names:
 
 `vagrant provision --provision-with {{provisioner1,provisioner2}}`
