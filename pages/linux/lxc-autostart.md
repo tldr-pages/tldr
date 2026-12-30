@@ -3,6 +3,10 @@
 > Start, stop, reboot, or kill containers configured with `lxc.start.auto`.
 > More information: <https://linuxcontainers.org/lxc/manpages/man1/lxc-autostart.1.html>.
 
+- Start ungrouped containers with autostart enabled:
+
+`sudo lxc-autostart`
+
 - Start all containers with `lxc.start.auto` set (ignoring groups):
 
 `sudo lxc-autostart {{[-a|--all]}}`
@@ -17,7 +21,7 @@
 
 - Reboot containers belonging to specific comma-separated groups:
 
-`sudo lxc-autostart {{[-r|--reboot]}} {{[-g|--group]}} {{group1,group2}}`
+`sudo lxc-autostart {{[-r|--reboot]}} {{[-g|--groups]}} {{group1,group2}}`
 
 - Kill all tasks in all containers on the system, ignoring `lxc.start.auto`:
 

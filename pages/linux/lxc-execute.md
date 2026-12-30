@@ -1,6 +1,7 @@
 # lxc-execute
 
-> Run a command inside an isolated LXC container via `lxc-init`.
+> Start an LXC container and run a command via `lxc-init`.
+> See also: `lxc-attach`.
 > More information: <https://linuxcontainers.org/lxc/manpages/man1/lxc-execute.1.html>.
 
 - Run a command inside a specific container:
