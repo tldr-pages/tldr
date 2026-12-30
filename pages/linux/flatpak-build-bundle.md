@@ -26,4 +26,4 @@
 
 - Export to an OCI image with a specific layer compression algorithm:
 
-`flatpak build-bundle --oci --oci-layer-compress {{gzip|zstd}} {{path/to/repository}} {{path/to/bundle.oci}} {{com.example.app}}`
+`flatpak build-bundle --oci --oci-layer-compress {{gzip|zstd}} {{path/to/repository}} {{path/to/bundle_directory}} {{com.example.app}}`
