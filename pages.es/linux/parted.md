@@ -14,7 +14,7 @@
 
 - Crea una nueva tabla de particiones `gpt` con una partición de arranque de 500 MiB y destina el resto a la partición del sistema (`--script` omite las solicitudes de intervención del usuario):
 
-`sudo parted {{/dev/sdX}} {{[-s|--script]}} mklabel gpt mkpart "{{nombre_partición_boot}}" 0% 500 MiB mkpart "{{nombre_partición_sistema}}" 500 MiB 100%`
+`sudo parted {{/dev/sdX}} {{[-s|--script]}} mklabel gpt mkpart "{{nombre_partición_boot}}" 0% 500MiB mkpart "{{nombre_partición_sistema}}" 500MiB 100%`
 
 - Activa la bandera de arranque de una partición:
 
