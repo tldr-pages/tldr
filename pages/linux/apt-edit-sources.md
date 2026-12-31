@@ -8,9 +8,9 @@
 
 `sudo apt edit-sources`
 
-- Edit a specific package sources file in `/etc/apt/sources.list.d`:
+- Edit a specific package sources file in `/etc/apt/sources.list.d` (the file name must include its extension, e.g. `.list` or `.sources`):
 
-`sudo apt edit-sources {{filename.list}}`
+`sudo apt edit-sources {{filename.ext}}`
 
 - Edit the package sources using a specific text editor:
 
