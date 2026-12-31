@@ -12,7 +12,7 @@
 
 `podman port {{container_name}} {{container_port}}/{{tcp|udp}}`
 
-- List port mappings of all containers:
+- List port mappings of all running containers:
 
 `podman port {{[-a|--all]}}`
 
