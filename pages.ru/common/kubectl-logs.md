@@ -29,4 +29,4 @@
 
 - Показать все логи подов для данного развёртывания:
 
-`kubectl logs {{[deploy|deployment]}}/{{имя_развёртывания}}`
+`kubectl logs {{[deploy|deployment]}}/{{имя_развёртывания}} --all-pods`

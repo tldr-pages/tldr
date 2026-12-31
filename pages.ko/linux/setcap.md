@@ -6,7 +6,7 @@
 
 - 주어진 파일에 `cap_net_raw` 권한 설정 (RAW 및 PACKET 소켓 사용을 위해):
 
-`setcap '{{cap_net_raw}}' {{경로/대상/파일}}`
+`setcap 'cap_net_raw' {{경로/대상/파일}}`
 
 - 파일에 여러 권한 설정 (`ep`는 "효과적 허가"를 의미):
 

@@ -27,7 +27,7 @@
 
 - Maak een nieuwe workspace aan (binnen een herdr-sessie):
 
-`<Ctrl b><Shift n>`
+`<Ctrl b><N>`
 
 - Maak een nieuwe tab aan (binnen een herdr-sessie):
 

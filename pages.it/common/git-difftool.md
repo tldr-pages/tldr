@@ -10,7 +10,7 @@
 
 - Imposta meld come strumento Diff predefinito:
 
-`git config --global diff.tool "{{meld}}"`
+`git config --global diff.tool "meld"`
 
 - Usa lo strumento Diff predefinito per mostrare le modifiche nell'area di stage:
 

@@ -1,6 +1,7 @@
 # bower
 
-> front-end 웹 개발에 최적화된 패키지 관리자. 패키지는 GitHub 사용자/reop 요약, Git의 엔드포인트, URL 혹은 등록된 패키지일 수 있습니다.
+> front-end 웹 개발에 최적화된 패키지 관리자.
+> 패키지는 GitHub 사용자/reop 요약, Git의 엔드포인트, URL 혹은 등록된 패키지일 수 있습니다.
 > 더 많은 정보: <https://bower.io/#getting-started>.
 
 - bower.json에 나열된 프로젝트의 종속성 설치:
@@ -9,11 +10,11 @@
 
 - bower_components 디렉토리에 하나 이상의 패키지 설치:
 
-`bower install {{패키지}} {{패키지}}`
+`bower install {{패키지1 패키지2 ...}}`
 
 - bower_components 디렉토리에서 로컬로 패키지 제거:
 
-`bower uninstall {{패키지}} {{패키지}}`
+`bower uninstall {{패키지1 패키지2 ...}}`
 
 - 로컬 패키지 및 가능한 업데이트 나열:
 

@@ -30,7 +30,7 @@
 
 - Wypisz wszystkie linie gdzie wartość 10-tej kolumny jest pomiędzy podanymi wartościami:
 
-`awk '($10 >= {{min_wartość}} && $10 <= {{maks_wartość}})'`
+`awk '($10 >= {{min_wartość}} && $10 <= {{maks_wartość}})' {{ścieżka/do/pliku}}`
 
 - Wypisz tabelę użytkowników z UID >=1000 z nagłówkiem i sformatowanym wyjściem, używając dwukropka jako separatora (`%-20s` oznacza: 20 znaków ciągu wyrównanych do lewej, `%6s` oznacza: 6 znaków ciągu wyrównanych do prawej):
 

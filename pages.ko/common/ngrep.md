@@ -21,4 +21,4 @@
 
 - 인터페이스 eth0의 'User-Agent:' 키워드 필터링:
 
-`ngrep -d eth0 '{{User-Agent:}}'`
+`ngrep -d eth0 'User-Agent:'`
