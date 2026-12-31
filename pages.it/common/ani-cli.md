@@ -18,7 +18,7 @@
 
 - Scarica l'intera serie (tutti gli episodi):
 
-`ani-cli {{[-d|--download]}} {{[-r|--range]}} "{{1 -1}}" "{{titolo_anime}}"`
+`ani-cli {{[-d|--download]}} {{[-r|--range]}} "1 -1" "{{titolo_anime}}"`
 
 - Usa VLC come player multimediale:
 
