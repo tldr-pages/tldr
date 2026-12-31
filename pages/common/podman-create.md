@@ -18,7 +18,7 @@
 
 - Create an interactive container with a pseudo-TTY:
 
-`podman create {{[-i|--interactive]}} {{[-t|--tty]}} {{image:tag}} {{command}}`
+`podman create {{[-it|--interactive --tty]}} {{image:tag}} {{command}}`
 
 - Create a container with a published port:
 
