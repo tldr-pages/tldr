@@ -5,20 +5,20 @@
 
 - Konvertiere `datei.pdf` zu plain text und gib sie über die Standardausgabe aus:
 
-`pdftotext datei.pdf -`
+`pdftotext {{pfad/zu/datei.pdf}} -`
 
 - Konvertiere `datei.pdf` zu plain text und speichere sie als `datei.txt`:
 
-`pdftotext datei.pdf`
+`pdftotext {{pfad/zu/datei.pdf}}`
 
 - Konvertiere `datei.pdf` zu plain text und erhalte das Layout:
 
-`pdftotext -layout datei.pdf`
+`pdftotext -layout {{pfad/zu/datei.pdf}}`
 
 - Konvertiere `quelldatei.pdf` zu plain text und speichere sie als `zieldatei.txt`:
 
-`pdftotext quelldatei.pdf zieldatei.txt`
+`pdftotext {{pfad/zu/quelldatei.pdf}} {{pfad/zu/zieldatei.txt}}`
 
 - Konvertiere Seite 2, 3 und 4 von `quelldatei.pdf` zu plain text und speichere sie als `zieldatei.txt`:
 
-`pdftotext -f 2 -l 4 quelldatei.pdf zieldatei.txt`
+`pdftotext -f 2 -l 4 {{pfad/zu/quelldatei.pdf}} {{pfad/zu/zieldatei.txt}}`
