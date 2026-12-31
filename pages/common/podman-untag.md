@@ -14,4 +14,4 @@
 
 - Remove multiple names from an image:
 
-`podman untag {{image}} {{name1}}:{{tag1}} {{name2}}:{{tag2}}`
+`podman untag {{image}} {{name1:tag1 name2:tag2 ...}}`
