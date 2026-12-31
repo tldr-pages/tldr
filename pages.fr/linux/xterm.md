@@ -3,9 +3,9 @@
 > Emulateur de terminal pour le système de fenêtrage X Window System.
 > Plus d'informations : <https://manned.org/xterm>.
 
-- Ouvre une nouvelle fenêtre de terminal ayant pour titre `Exemple` :
+- Ouvre une nouvelle fenêtre de terminal ayant pour titre `Example` :
 
-`xterm -T Exemple`
+`xterm -T Example`
 
 - Ouvre une nouvelle fenêtre de terminal en mode plein écran :
 

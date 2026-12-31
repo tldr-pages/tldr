@@ -3,9 +3,9 @@
 > X Ekran Sistemi için terminal öykünücüsü.
 > Daha fazla bilgi için: <https://manned.org/xterm>.
 
-- `Örnek` başlığına sahip bir terminal aç:
+- `Example` başlığına sahip bir terminal aç:
 
-`xterm -T Örnek`
+`xterm -T Example`
 
 - Terminali tam ekran modunda aç:
 
