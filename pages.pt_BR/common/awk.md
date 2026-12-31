@@ -30,7 +30,7 @@
 
 - Imprime todas as linhas em que o valor da décima coluna está entre um mínimo e um máximo:
 
-`awk '($10 >= {{valor_minimo}} && $10 <= {{valor_maximo}})'`
+`awk '($10 >= {{valor_minimo}} && $10 <= {{valor_maximo}})' {{caminho/para/arquivo}}`
 
 - Imprime tabela de usuários com UID >=1000 com cabeçalho e saída formatada, usando dois pontos como separador (`%-20s` significa: alinhamento à esquerda de 20 caracteres, `%6s` significa: alinhamento à direita 6 caracteres):
 

@@ -6,19 +6,19 @@
 
 - 단일 명령어 실행:
 
-`bun exec "echo hello"`
+`bun exec "{{echo hello}}"`
 
 - 플래그를 가진 명령어를 실행:
 
-`bun exec "ls -la"`
+`bun exec "{{ls -la}}"`
 
 - 따옴표를 포함한 명령어를 실행:
 
-`bun exec "echo \"hello friends\""`
+`bun exec "{{echo \"hello friends\"}}"`
 
 - 조합된 셸 명령어를 실행:
 
-`bun exec "mkdir test && cd test"`
+`bun exec "{{mkdir test && cd test}}"`
 
 - 스크립트 파일을 실행:
 

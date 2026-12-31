@@ -10,8 +10,8 @@
 
 - Executa um comando usando a arquitetura x86_64:
 
-`arch -x86_64 "{{comando}}"`
+`arch -x86_64 {{comando}} {{argumento1 argumento2 ...}}`
 
 - Executa um comando usando arm:
 
-`arch -arm64 "{{comando}}"`
+`arch -arm64 {{comando}} {{argumento1 argumento2 ...}}`

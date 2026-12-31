@@ -5,7 +5,7 @@
 
 - `bug` 라벨이 있는 최근 10개 문제를 나열:
 
-`hub issue list {{[-L|--limit]}} 10 {{[-l|--labels]}} "{{bug}}"`
+`hub issue list {{[-L|--limit]}} 10 {{[-l|--labels]}} "bug"`
 
 - 특정 문제를 표시:
 

@@ -5,15 +5,15 @@
 
 - 기본 웹 브라우저 출력:
 
-`xdg-settings get {{기본-웹-브라우저}}`
+`xdg-settings get default-web-browser`
 
 - 기본 웹 브라우저를 Firefox로 설정:
 
-`xdg-settings set {{기본-웹-브라우저}} {{firefox.desktop}}`
+`xdg-settings set default-web-browser {{firefox.desktop}}`
 
 - 기본 메일 URL 스킴 핸들러를 Evolution으로 설정:
 
-`xdg-settings set {{기본-url-스킴-핸들러}} {{mailto}} {{evolution.desktop}}`
+`xdg-settings set default-url-scheme-handler mailto {{evolution.desktop}}`
 
 - 기본 PDF 문서 뷰어 설정:
 

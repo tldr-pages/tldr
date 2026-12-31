@@ -6,7 +6,7 @@
 
 - 시스템 날짜에 3일 추가:
 
-`Set-Date -Date (Get-Date).AddDays({{3}})`
+`Set-Date -Date (Get-Date).AddDays(3)`
 
 - 시스템 시계를 10분 되돌리기:
 
