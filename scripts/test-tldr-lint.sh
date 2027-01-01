@@ -6,6 +6,9 @@
 
 checks="TLDR104"
 case $1 in
+  ./pages.ka|pages.ka)
+    checks+=",TLDR015"
+  ;;
   *ar*|*bn*|*fa*|*he*|*hi*|*ja*|*ko*|*lo*|*ml*|*ne*|*si*|*ta*|*th*|*tr*|*ur*)
     checks+=",TLDR003,TLDR004,TLDR015"
   ;;
