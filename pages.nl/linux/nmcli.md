@@ -20,7 +20,7 @@
 
 `tldr nmcli general`
 
-- Bekijk de documentatie voor NetworkManager's activiteitenmonitor:
+- Bekijk de documentatie voor NetworkManagers activiteitenmonitor:
 
 `tldr nmcli monitor`
 

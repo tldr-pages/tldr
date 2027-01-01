@@ -4,7 +4,7 @@
 > Kan worden gebruikt om containers op macOS uit te voeren, maar ook voor generieke virtuele machine gebruiksscenario's op macOS en Linux hosts.
 > Meer informatie: <https://github.com/lima-vm/lima>.
 
-- Toon VMs:
+- Toon VM's:
 
 `limactl list`
 

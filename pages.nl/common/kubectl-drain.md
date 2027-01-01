@@ -1,6 +1,6 @@
 # kubectl drain
 
-> Leeg een node ter voorbereiding op onderhoud door deze als niet-plannbaar te markeren en alle pods te verwijderen.
+> Leeg een node ter voorbereiding op onderhoud door deze als niet-planbaar te markeren en alle pods te verwijderen.
 > Zie ook: `kubectl cordon`, `kubectl uncordon`.
 > Meer informatie: <https://kubernetes.io/docs/reference/kubectl/generated/kubectl_drain/>.
 

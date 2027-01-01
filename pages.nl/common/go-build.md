@@ -15,6 +15,6 @@
 
 `go build -o {{pad/naar/binary}} {{pad/naar/pakket}}`
 
-- Compileer een hoofdpakket tot een uitvoerbaar bestand, met detectie van datarace's ingeschakeld:
+- Compileer een hoofdpakket tot een uitvoerbaar bestand, met detectie van dataraces ingeschakeld:
 
 `go build -race -o {{pad/naar/uitvoerbaar_bestand}} {{pad/naar/hoofdpakket}}`

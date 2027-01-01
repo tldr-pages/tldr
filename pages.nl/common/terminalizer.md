@@ -1,6 +1,6 @@
 # terminalizer
 
-> Neem de terminal op, genereer geanimeerde GIFs en een webplayer, en upload optioneel naar <https://terminalizer.com>.
+> Neem de terminal op, genereer geanimeerde GIF's en een webplayer, en upload optioneel naar <https://terminalizer.com>.
 > Zie ook: `asciinema`.
 > Meer informatie: <https://www.terminalizer.com/docs#getting-started>.
 
