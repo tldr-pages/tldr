@@ -5,20 +5,20 @@
 
 - Actualiza todos los paquetes instalados:
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
 - Instala un paquete:
 
-`pkg install {{paquete}}`
+`pkg {{[i|install]}} {{paquete}}`
 
 - Desinstala un paquete:
 
-`pkg uninstall {{paquete}}`
+`pkg {{[un|uninstall]}} {{paquete}}`
 
 - Reinstala un paquete:
 
-`pkg reinstall {{paquete}}`
+`pkg {{[rei|reinstall]}} {{paquete}}`
 
 - Busca un paquete:
 
-`pkg search {{paquete}}`
+`pkg {{[se|search]}} {{paquete}}`

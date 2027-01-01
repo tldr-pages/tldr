@@ -9,7 +9,7 @@
 
 - Mede a velocidade de upload atual além da velocidade de download:
 
-`fast --upload`
+`fast {{[-u|--upload]}}`
 
 - Exibe os resultados em uma única linha para reduzir espaçamento:
 

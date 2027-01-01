@@ -17,12 +17,12 @@
 
 - BLAKE2 합계 및 파일이름의 파일을 읽고 모든 파일에 일치하는 체크섬을 확인:
 
-`b2sum --check {{경로/대상/파일.b2}}`
+`b2sum {{[-c|--check]}} {{경로/대상/파일.b2}}`
 
 - 누락된 파일이 있거나 확인에 실패한 경우에만 메시지를 표시:
 
-`b2sum --check --quiet {{경로/대상/파일.b2}}`
+`b2sum {{[-c|--check]}} --quiet {{경로/대상/파일.b2}}`
 
 - 누락된 파일은 무시하고, 확인에 실패한 경우에만 메시지를 표시:
 
-`b2sum --ignore-missing --check --quiet {{경로/대상/파일.b2}}`
+`b2sum --ignore-missing {{[-c|--check]}} --quiet {{경로/대상/파일.b2}}`

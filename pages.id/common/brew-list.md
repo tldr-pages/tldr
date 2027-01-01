@@ -5,20 +5,20 @@
 
 - Tampilkan daftar seluruh formula dan cask yang telah terpasang:
 
-`brew list`
+`brew {{[ls|list]}}`
 
 - Tampilkan berkas-berkas yang berasal dari suatu formula yang terpasang:
 
-`brew list {{formula}}`
+`brew {{[ls|list]}} {{formula}}`
 
 - Tampilkan daftar artefak dari suatu cask:
 
-`brew list {{cask}}`
+`brew {{[ls|list]}} {{cask}}`
 
 - Tampilkan daftar formula saja:
 
-`brew list --formula`
+`brew {{[ls|list]}} --formula`
 
 - Tampilkan daftar cask saja:
 
-`brew list --cask`
+`brew {{[ls|list]}} --cask`

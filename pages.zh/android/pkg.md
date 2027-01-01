@@ -5,20 +5,20 @@
 
 - 升级所有已安装的包：
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
 - 安装一个包：
 
-`pkg install {{包名}}`
+`pkg {{[i|install]}} {{包名}}`
 
 - 卸载一个包：
 
-`pkg uninstall {{包名}}`
+`pkg {{[un|uninstall]}} {{包名}}`
 
 - 重新安装一个包：
 
-`pkg reinstall {{包名}}`
+`pkg {{[rei|reinstall]}} {{包名}}`
 
 - 搜索一个包：
 
-`pkg search {{包名}}`
+`pkg {{[se|search]}} {{包名}}`

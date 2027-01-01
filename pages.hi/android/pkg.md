@@ -5,20 +5,20 @@
 
 - सभी स्थापित पैकेजों को अपग्रेड करें:
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
 - एक पैकेज स्थापित करें:
 
-`pkg install {{पैकेज}}`
+`pkg {{[i|install]}} {{पैकेज}}`
 
 - एक पैकेज अनइंस्टॉल करें:
 
-`pkg uninstall {{पैकेज}}`
+`pkg {{[un|uninstall]}} {{पैकेज}}`
 
 - एक पैकेज पुनः स्थापित करें:
 
-`pkg reinstall {{पैकेज}}`
+`pkg {{[rei|reinstall]}} {{पैकेज}}`
 
 - एक पैकेज खोजें:
 
-`pkg search {{पैकेज}}`
+`pkg {{[se|search]}} {{पैकेज}}`

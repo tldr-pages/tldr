@@ -5,20 +5,20 @@
 
 - Zaktualizuj wszystkie zainstalowane pakiety:
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
 - Zainstaluj pakiet:
 
-`pkg install {{pakiet}}`
+`pkg {{[i|install]}} {{pakiet}}`
 
 - Odinstaluj pakiet:
 
-`pkg uninstall {{pakiet}}`
+`pkg {{[un|uninstall]}} {{pakiet}}`
 
 - Zainstaluj ponownie pakiet:
 
-`pkg reinstall {{pakiet}}`
+`pkg {{[rei|reinstall]}} {{pakiet}}`
 
 - Wyszukaj pakiet:
 
-`pkg search {{pakiet}}`
+`pkg {{[se|search]}} {{pakiet}}`
