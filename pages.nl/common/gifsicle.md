@@ -15,7 +15,7 @@
 
 `gifsicle {{pad/naar/invoer.gif}} '#{{0}}' >{{pad/naar/eerste_frame.gif}}`
 
-- Maak een GIF-animatie van geselecteerde GIFs:
+- Maak een GIF-animatie van geselecteerde GIF's:
 
 `gifsicle {{*.gif}} {{[-d|--delay]}} {{10}} {{[-l|--loop]}} >{{pad/naar/uitvoer.gif}}`
 

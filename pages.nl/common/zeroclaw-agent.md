@@ -23,7 +23,7 @@
 
 `zeroclaw agent {{[-m|--message]}} "{{Hallo}}" {{[-t|--temperature]}} {{0.5}}`
 
-- Stuur een bericht en koppel een hardwareperipheraal:
+- Stuur een bericht en koppel een hardware-randapparaat:
 
 `zeroclaw agent {{[-m|--message]}} "{{Hallo}}" --peripheral {{nucleo-f401re:/dev/ttyACM0}}`
 

@@ -27,6 +27,6 @@
 
 `cal {{maand}} {{jaar}}`
 
-- Toon de datum van Pasen (Westerse Christelijke kerken) in een gegeven jaar:
+- Toon de datum van Pasen (westerse christelijke kerken) in een gegeven jaar:
 
 `ncal -e {{jaar}}`

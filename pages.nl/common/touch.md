@@ -7,7 +7,7 @@
 
 `touch {{pad/naar/bestand1 pad/naar/bestand2 ...}}`
 
-- Stel de toeg[a]ng- of wijzigingstijden ([m]) van een bestand in op de huidige tijd en maak ([c]) geen bestand aan als deze niet bestaat:
+- Stel de toeg[a]ngs- of wijzigingstijden ([m]) van een bestand in op de huidige tijd en maak ([c]) geen bestand aan als deze niet bestaat:
 
 `touch {{[-c|--no-create]}} {{-a|-m}} {{pad/naar/bestand1 pad/naar/bestand2 ...}}`
 
