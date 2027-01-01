@@ -1,4 +1,4 @@
-# distrobox-stop
+# distrobox stop
 
 > Stop a Distrobox container.
 > See also: `distrobox`.
@@ -6,8 +6,8 @@
 
 - Stop a Distrobox container:
 
-`distrobox-stop {{container_name}}`
+`distrobox stop {{container_name}}`
 
 - Stop a Distrobox container non-interactively (without confirmation):
 
-`distrobox-stop {{container_name}} {{[-Y|--yes]}}`
+`distrobox stop {{container_name}} {{[-Y|--yes]}}`
