@@ -4,7 +4,7 @@
 > Zie ook: `tmux`, `screen`, `herdr`.
 > Meer informatie: <https://zellij.dev/documentation/>.
 
-- Start een nieuwe benaamde sessie:
+- Start een nieuwe benoemde sessie:
 
 `zellij {{[-s|--session]}} {{naam}}`
 

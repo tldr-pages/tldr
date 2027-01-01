@@ -19,7 +19,7 @@
 
 `todo show {{taak_id}}`
 
-- Markeer taken met de opgegeven IDs als voltooid:
+- Markeer taken met de opgegeven ID's als voltooid:
 
 `todo done {{taak_id1 taak_id2 ...}}`
 
@@ -27,6 +27,6 @@
 
 `todo delete {{taak_id}}`
 
-- Verwijder voltooide taken en reset de IDs van de overgebleven taken:
+- Verwijder voltooide taken en reset de ID's van de overgebleven taken:
 
 `todo flush`

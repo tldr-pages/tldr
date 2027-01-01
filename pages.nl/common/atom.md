@@ -1,8 +1,8 @@
 # atom
 
-> Een platformonafhankelijke inplugbare tekstbewerker.
+> Een platformonafhankelijke uitbreidbare tekstbewerker.
 > Plugins worden beheerd door `apm`.
-> Opmerking: Atom is niet meer in ontwikkeling en wordt niet meer actief onderhouden. Gebruik in plaats hiervan `zed`.
+> Opmerking: Atom is niet meer in ontwikkeling en wordt niet meer actief onderhouden. Gebruik in plaats daarvan `zed`.
 > Meer informatie: <https://atom.io/>.
 
 - Open een bestand of map:

@@ -23,7 +23,7 @@
 
 `coproc {{naam}} { while read {{regel}}; do {{commando1; commando2; ...}}; done }`
 
-- Maak een coprocess dat herhaaldelijk `stdin` leest, voert een pipeline uit op de input en schrijf de output naar `stdout`:
+- Maak een coprocess dat herhaaldelijk `stdin` leest, een pipeline uitvoert op de input en de output naar `stdout` schrijft:
 
 `coproc {{naam}} { while read {{regel}}; do {{echo "$regel"}} | {{commando1 | commando2 | ...}} | cat /dev/fd/0; done }`
 

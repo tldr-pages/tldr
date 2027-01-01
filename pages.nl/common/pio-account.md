@@ -27,6 +27,6 @@
 
 `pio account show`
 
-- Reset je wachtwoord door gebruik te maken van je gebruikersnaam of email:
+- Reset je wachtwoord door gebruik te maken van je gebruikersnaam of e-mailadres:
 
 `pio account forgot {{[-u|--username]}} {{gebruikersnaam_of_email}}`

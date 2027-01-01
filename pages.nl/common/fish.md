@@ -1,6 +1,6 @@
 # fish
 
-> De Friendly Interactive SHell, een commandoregel-interpreteerder die is ontworpen voor gebruiksvriendelijkheid.
+> De Friendly Interactive SHell, een commandoregelinterpreter die is ontworpen voor gebruiksvriendelijkheid.
 > Meer informatie: <https://fishshell.com/docs/current/cmds/fish.html>.
 
 - Start een interactieve shellsessie:

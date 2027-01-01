@@ -1,6 +1,6 @@
 # GetADUsers.py
 
-> Haal een lijst met gebruikers op van Active Directory, inclusief attributen zoals laatste logon timestamp en email.
+> Haal een lijst met gebruikers op van Active Directory, inclusief attributen zoals laatste logon timestamp en e-mailadres.
 > Onderdeel van de Impacket-suite.
 > Meer informatie: <https://github.com/fortra/impacket>.
 

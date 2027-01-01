@@ -20,11 +20,11 @@
 
 `tldr reg {{compare|query}}`
 
-- Bekijk de documentatie voor het exporteren en importeren van registersleutels zonder de eigenaar en ACLs te bewaren:
+- Bekijk de documentatie voor het exporteren en importeren van registersleutels zonder de eigenaar en ACL's te bewaren:
 
 `tldr reg {{export|import}}`
 
-- Bekijk de documentatie voor het opslaan, herstellen, laden en ontladen van sleutels met behoud van de eigenaar en ACLs:
+- Bekijk de documentatie voor het opslaan, herstellen, laden en ontladen van sleutels met behoud van de eigenaar en ACL's:
 
 `tldr reg {{save|restore|load|unload}}`
 

@@ -1,6 +1,6 @@
 # zsh
 
-> Z SHell, een Bash-compatibele commandoregel-interpreteerder.
+> Z SHell, een Bash-compatibele commandoregelinterpreter.
 > Zie ook: `bash`, `!`, `^`.
 > Meer informatie: <https://zsh.sourceforge.io/Doc/Release/Invocation.html#Invocation>.
 

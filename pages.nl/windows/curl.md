@@ -7,7 +7,7 @@
 
 `tldr curl {{[-p|--platform]}} common`
 
-- Bekijk de documentatie van PowerShell's `Invoke-WebRequest` commando:
+- Bekijk de documentatie van PowerShells `Invoke-WebRequest` commando:
 
 `tldr invoke-webrequest`
 

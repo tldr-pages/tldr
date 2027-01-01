@@ -1,6 +1,6 @@
 # mkfifo
 
-> Maak FIFOs (benoemde pipes).
+> Maak FIFO's (benoemde pipes).
 > Meer informatie: <https://www.gnu.org/software/coreutils/manual/html_node/mkfifo-invocation.html>.
 
 - Maak een benoemde pipe op een opgegeven pad:
