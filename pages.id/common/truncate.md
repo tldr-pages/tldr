@@ -3,7 +3,7 @@
 > Perkecil atau perbesar ukuran berkas ke ukuran tertentu.
 > Informasi lebih lanjut: <https://www.gnu.org/software/coreutils/manual/html_node/truncate-invocation.html>.
 
-- Tetapkan ukuran 10 GB pada berkas yang sudah ada, atau buat berkas baru dengan ukuran tersebut:
+- Tetapkan ukuran 10 GiB pada berkas yang sudah ada, atau buat berkas baru dengan ukuran tersebut:
 
 `truncate {{[-s|--size]}} 10G {{jalan/menuju/berkas}}`
 
