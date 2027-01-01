@@ -10,12 +10,12 @@
 
 - Interaktywnie usuń kilka plików z pytaniem o potwierdzenie przed każdym usunięciem:
 
-`rm -i {{plik(i)}}`
+`rm {{[-i|--interactive]}} {{plik(i)}}`
 
 - Usuń pliki w trybie opisowym, pokazując wiadomość o każdym usuniętym pliku:
 
-`rm -v {{ścieżka/do/folderu/*}}`
+`rm {{[-v|--verbose]}} {{ścieżka/do/folderu/*}}`
 
 - Rekursywnie usuń folder oraz wszystkie jego podfoldery:
 
-`rm -r {{ścieżka/do/folderu}}`
+`rm {{[-r|--recursive]}} {{ścieżka/do/folderu}}`
