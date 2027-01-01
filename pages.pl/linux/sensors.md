@@ -10,4 +10,4 @@
 
 - Pokazanie temperatur w stopniach Fahrenheita:
 
-`sensors --fahrenheit`
+`sensors {{[-f|--fahrenheit]}}`

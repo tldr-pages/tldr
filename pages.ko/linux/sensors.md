@@ -10,4 +10,4 @@
 
 - 온도를 화씨로 표시:
 
-`sensors --fahrenheit`
+`sensors {{[-f|--fahrenheit]}}`

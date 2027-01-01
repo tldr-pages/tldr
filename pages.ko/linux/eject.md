@@ -5,7 +5,7 @@
 
 - 기본 장치 표시:
 
-`eject -d`
+`eject {{[-d|--default]}}`
 
 - 기본 장치 꺼내기:
 
@@ -17,16 +17,16 @@
 
 - 장치 트레이가 열려 있는지 닫혀 있는지 토글:
 
-`eject -T {{/dev/cdrom}}`
+`eject {{[-T|--traytoggle]}} {{/dev/cdrom}}`
 
 - CD 드라이브 꺼내기:
 
-`eject -r {{/dev/cdrom}}`
+`eject {{[-r|--cdrom]}} {{/dev/cdrom}}`
 
 - 플로피 드라이브 꺼내기:
 
-`eject -f {{/mnt/floppy}}`
+`eject {{[-f|--floppy]}} {{/mnt/floppy}}`
 
 - 테이프 드라이브 꺼내기:
 
-`eject -q {{/mnt/tape}}`
+`eject {{[-q|--tape]}} {{/mnt/tape}}`

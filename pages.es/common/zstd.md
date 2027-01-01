@@ -9,11 +9,11 @@
 
 - Descomprime un archivo:
 
-`zstd --decompress {{ruta/al/archivo.zst}}`
+`zstd {{[-d|--decompress]}} {{ruta/al/archivo.zst}}`
 
 - Descomprime a la salida estándar `stdout`:
 
-`zstd --decompress --stdout {{ruta/al/archivo.zst}}`
+`zstd {{[-d|--decompress]}} {{[-c|--stdout]}} {{ruta/al/archivo.zst}}`
 
 - Comprime un archivo especificando el nivel de compresión, donde 1=más rápido, 19=más lento y 3=predeterminado:
 
