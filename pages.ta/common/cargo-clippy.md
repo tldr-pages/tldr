@@ -21,11 +21,11 @@
 
 - எச்சரிக்கைகளை பிழைகளாகக் கருதுங்கள்:
 
-`cargo clippy -- --deny warnings`
+`cargo clippy -- {{[-D|--deny]}} warnings`
 
 - சோதனைகளை இயக்கவும் மற்றும் எச்சரிக்கைகளை புறக்கணிக்கவும்:
 
-`cargo clippy -- --allow warnings`
+`cargo clippy -- {{[-A|--allow]}} warnings`
 
 - Clippy பரிந்துரைகளை தானாகவே பயன்படுத்தவும்:
 

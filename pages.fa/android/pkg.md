@@ -5,20 +5,20 @@
 
 - ارتقا تمامی بسته های نصب شده :
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
 - نصب یک بسته :
 
-`pkg install {{package}}`
+`pkg {{[i|install]}} {{package}}`
 
 - حذف یک بسته :
 
-`pkg uninstall {{package}}`
+`pkg {{[un|uninstall]}} {{package}}`
 
 - نصب دوباره یک بسته :
 
-`pkg reinstall {{package}}`
+`pkg {{[rei|reinstall]}} {{package}}`
 
 - جستجوی یک بسته :
 
-`pkg search {{package}}`
+`pkg {{[se|search]}} {{package}}`

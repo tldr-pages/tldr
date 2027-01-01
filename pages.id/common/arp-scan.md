@@ -6,7 +6,7 @@
 
 - Pindai jaringan lokal yang terhubung saat ini:
 
-`arp-scan --localnet`
+`arp-scan {{[-l|--localnet]}}`
 
 - Pindai suatu alamat IP dengan pengaturan bitmask khusus:
 

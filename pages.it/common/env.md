@@ -13,11 +13,11 @@
 
 - Resetta l'ambiente ed esegui un programma:
 
-`env -i {{programma}}`
+`env {{[-i|--ignore-environment]}} {{programma}}`
 
 - Rimuovi una variabile dall'ambiente ed esegui un programma:
 
-`env -u {{variabile}} {{programma}}`
+`env {{[-u|--unset]}} {{variabile}} {{programma}}`
 
 - Setta una variabile ed esegui un programma:
 

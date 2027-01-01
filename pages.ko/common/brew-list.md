@@ -5,20 +5,20 @@
 
 - 설치된 formulae 및 casks를 나열:
 
-`brew list`
+`brew {{[ls|list]}}`
 
 - 설치된 formula에 속하는 파일 목록:
 
-`brew list {{formula}}`
+`brew {{[ls|list]}} {{formula}}`
 
 - cask의 아티팩트 나열:
 
-`brew list {{cask}}`
+`brew {{[ls|list]}} {{cask}}`
 
 - formulae만 출력:
 
-`brew list --formula`
+`brew {{[ls|list]}} --formula`
 
 - casks만 출력:
 
-`brew list --cask`
+`brew {{[ls|list]}} --cask`

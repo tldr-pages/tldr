@@ -17,12 +17,12 @@
 
 - Lis un fichier contenant des sommes de contrôle BLAKE2 et des noms de fichier et vérifie que tous les fichiers ont des sommes de contrôle correspondantes :
 
-`b2sum --check {{chemin/vers/fichier.b2}}`
+`b2sum {{[-c|--check]}} {{chemin/vers/fichier.b2}}`
 
 - Affiche un message uniquement pour les fichiers manquants ou lorsque la vérification échoue :
 
-`b2sum --check --quiet {{chemin/vers/fichier.b2}}`
+`b2sum {{[-c|--check]}} --quiet {{chemin/vers/fichier.b2}}`
 
 - N'affiche un message que pour les fichiers pour lesquels la vérification a échoué, en ignorant les fichiers manquants :
 
-`b2sum --ignore-missing --check --quiet {{chemin/vers/fichier.b2}}`
+`b2sum --ignore-missing {{[-c|--check]}} --quiet {{chemin/vers/fichier.b2}}`
