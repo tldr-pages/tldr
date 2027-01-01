@@ -29,4 +29,4 @@
 
 - Sortir proses berdasarkan konsumsi memori:
 
-`ps --sort size`
+`ps {{[k|--sort]}} size`
