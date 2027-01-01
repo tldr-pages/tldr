@@ -1,4 +1,4 @@
-# distrobox-stop
+# distrobox stop
 
 > Stop een Distrobox-container.
 > Zie ook: `distrobox`.
@@ -6,8 +6,8 @@
 
 - Stop een Distrobox-container:
 
-`distrobox-stop {{container_naam}}`
+`distrobox stop {{container_naam}}`
 
 - Stop een Distrobox-container niet-interactief (zonder bevestiging):
 
-`distrobox-stop {{container_naam}} {{[-Y|--yes]}}`
+`distrobox stop {{container_naam}} {{[-Y|--yes]}}`

@@ -6,15 +6,15 @@
 
 - Посмотреть документацию по созданию контейнеров:
 
-`tldr distrobox-create`
+`tldr distrobox create`
 
 - Посмотреть документацию по выводу информации о контейнере:
 
-`tldr distrobox-list`
+`tldr distrobox list`
 
 - Посмотреть документацию по входу в контейнер:
 
-`tldr distrobox-enter`
+`tldr distrobox enter`
 
 - Посмотреть документацию по выполнению команды на хосте из контейнера:
 
@@ -26,12 +26,12 @@
 
 - Посмотреть документацию по обновлению контейнеров:
 
-`tldr distrobox-upgrade`
+`tldr distrobox upgrade`
 
 - Посмотреть документацию по остановке контейнеров:
 
-`tldr distrobox-stop`
+`tldr distrobox stop`
 
 - Посмотреть документацию по удалению контейнеров:
 
-`tldr distrobox-rm`
+`tldr distrobox rm`

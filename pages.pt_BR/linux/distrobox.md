@@ -6,15 +6,15 @@
 
 - Visualiza a documentação para criar contêineres:
 
-`tldr distrobox-create`
+`tldr distrobox create`
 
 - Visualiza a documentação para listar informações do contêiner:
 
-`tldr distrobox-list`
+`tldr distrobox list`
 
 - Visualiza a documentação para entrar no contêiner:
 
-`tldr distrobox-enter`
+`tldr distrobox enter`
 
 - Visualiza a documentação para executar um comando no host a partir do interior de um contêiner:
 
@@ -26,12 +26,12 @@
 
 - Visualiza a documentação para atualizar contêineres:
 
-`tldr distrobox-upgrade`
+`tldr distrobox upgrade`
 
 - Visualiza a documentação para parar os contêineres:
 
-`tldr distrobox-stop`
+`tldr distrobox stop`
 
 - Visualiza a documentação para remover os contêineres:
 
-`tldr distrobox-rm`
+`tldr distrobox rm`

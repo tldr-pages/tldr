@@ -1,4 +1,4 @@
-# distrobox-stop
+# distrobox stop
 
 > Останавливать контейнер Distrobox.
 > Смотрите также: `distrobox`.
@@ -6,8 +6,8 @@
 
 - Остановить контейнер Distrobox:
 
-`distrobox-stop {{имя_контейнера}}`
+`distrobox stop {{имя_контейнера}}`
 
 - Остановить контейнер Distrobox неинтерактивно (без подтверждения):
 
-`distrobox-stop {{имя_контейнера}} {{[-Y|--yes]}}`
+`distrobox stop {{имя_контейнера}} {{[-Y|--yes]}}`

@@ -1,4 +1,4 @@
-# distrobox-stop
+# distrobox stop
 
 > Detiene un contenedor Distrobox.
 > Vea también: `distrobox`.
@@ -6,8 +6,8 @@
 
 - Detiene un contenedor Distrobox:
 
-`distrobox-stop {{nombre_del_contenedor}}`
+`distrobox stop {{nombre_del_contenedor}}`
 
 - Detiene un contenedor Distrobox de un modo no interactivo (no pide confirmación):
 
-`distrobox-stop {{nombre_del_contenedor}} {{[-Y|--yes]}}`
+`distrobox stop {{nombre_del_contenedor}} {{[-Y|--yes]}}`

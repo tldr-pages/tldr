@@ -1,4 +1,4 @@
-# distrobox-list
+# distrobox list
 
 > Выводить список всех контейнеров Distrobox.
 > Контейнеры Distrobox отображаются отдельно от остальных обычных контейнеров Podman или Docker.
@@ -7,8 +7,8 @@
 
 - Вывести список всех контейнеров Distrobox:
 
-`distrobox-list`
+`distrobox list`
 
 - Вывести список всех контейнеров Distrobox с подробной информацией:
 
-`distrobox-list {{[-v|--verbose]}}`
+`distrobox list {{[-v|--verbose]}}`
