@@ -21,4 +21,4 @@
 
 - Muestra la ayuda:
 
-`pulumi state --help`
+`pulumi state {{[-h|--help]}}`

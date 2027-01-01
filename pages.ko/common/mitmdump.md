@@ -6,12 +6,12 @@
 
 - 프록시를 시작하고 모든 출력을 파일에 저장:
 
-`mitmdump -w {{경로/대상/파일}}`
+`mitmdump {{[-w|--wfile]}} {{경로/대상/파일}}`
 
 - 저장된 트래픽 파일에서 POST 요청만 필터링:
 
-`mitmdump -nr {{입력_파일_이름}} -w {{출력_파일_이름}} "{{~m post}}"`
+`mitmdump {{[-nr|--no-server --read-flows]}} {{입력_파일_이름}} {{[-w|--wfile]}} {{출력_파일_이름}} "{{~m post}}"`
 
 - 저장된 트래픽 파일 재생:
 
-`mitmdump -nc {{경로/대상/파일}}`
+`mitmdump {{[-nc|--no-server --client-replay]}} {{경로/대상/파일}}`

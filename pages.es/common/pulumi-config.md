@@ -5,7 +5,7 @@
 
 - Muestra la configuración actual en formato JSON:
 
-`pulumi config --json`
+`pulumi config {{[-j|--json]}}`
 
 - Obtiene el valor de una clave de configuración:
 
