@@ -9,8 +9,8 @@
 
 - 캐시가 최신인지 확인하지 않고, 모든 글꼴 캐시 파일을 강제로 다시 빌드:
 
-`fc-cache -f`
+`fc-cache {{[-f|--force]}}`
 
 - 글꼴 캐시 파일을 지우고, 새 글꼴 캐시 파일을 생성:
 
-`fc-cache -r`
+`fc-cache {{[-r|--really-force]}}`

@@ -9,7 +9,7 @@
 
 - Exécute un script spécifique :
 
-`{{cat chemin/vers/fichier.json}} | jq --from-file {{chemin/vers/script.jq}}`
+`{{cat chemin/vers/fichier.json}} | jq {{[-f|--from-file]}} {{chemin/vers/script.jq}}`
 
 - Transmet des arguments spécifiques :
 
