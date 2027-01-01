@@ -1,7 +1,6 @@
 # distrobox rm
 
 > டிஸ்ட்ரோபாக்ஸ் கொள்கலன்களை நீக்கு.
-> `distrobox`ன் துணைக் கட்டளை.
 > மேலும் காண்க: `distrobox`.
 > மேலும் விவரத்திற்கு: <https://distrobox.it/usage/distrobox-rm/>.
 

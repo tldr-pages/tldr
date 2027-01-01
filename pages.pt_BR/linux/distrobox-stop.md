@@ -1,7 +1,6 @@
 # distrobox stop
 
 > Parar um contêiner Distrobox.
-> Subcomando de `distrobox`.
 > Veja também: `distrobox`.
 > Mais informações: <https://distrobox.it/usage/distrobox-stop/>.
 

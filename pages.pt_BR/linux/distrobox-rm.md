@@ -1,7 +1,6 @@
 # distrobox rm
 
 > Remover um contêiner Distrobox.
-> Subcomando de `distrobox`.
 > Veja também: `distrobox`.
 > Mais informações: <https://distrobox.it/usage/distrobox-rm/>.
 
