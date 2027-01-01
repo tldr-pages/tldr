@@ -9,7 +9,7 @@
 
 - 가상 환경 활성화 (Linux 및 macOS):
 
-`source {{경로/대상/가상_환경}}/bin/activate`
+`{{[.|source]}} {{경로/대상/가상_환경}}/bin/activate`
 
 - 가상 환경 활성화 (Windows):
 
