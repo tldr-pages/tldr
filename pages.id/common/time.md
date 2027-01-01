@@ -5,7 +5,7 @@
 > Lihat juga: `times`.
 > Informasi lebih lanjut: <https://manned.org/time>.
 
-- Jalankan `perintah` dan cetak hasil pengukuran waktunya ke `stdout`:
+- Jalankan `perintah` dan cetak hasil pengukuran waktunya ke `stderr`:
 
 `time {{perintah}}`
 
