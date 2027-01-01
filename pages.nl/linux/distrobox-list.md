@@ -1,4 +1,4 @@
-# distrobox-list
+# distrobox list
 
 > Toon alle Distrobox-containers.
 > Distrobox-containers worden los van de rest van de normale Podman of Docker-containers weergegeven.
@@ -7,8 +7,8 @@
 
 - Toon alle Distrobox-containers:
 
-`distrobox-list`
+`distrobox list`
 
 - Toon alle Distrobox-containers met verbose informatie:
 
-`distrobox-list {{[-v|--verbose]}}`
+`distrobox list {{[-v|--verbose]}}`

@@ -7,15 +7,15 @@
 
 - Visualizza documentazione per creare container:
 
-`tldr distrobox-create`
+`tldr distrobox create`
 
 - Visualizza documentazione per elencare le informazioni dei container:
 
-`tldr distrobox-list`
+`tldr distrobox list`
 
 - Visualizza documentazione per entrare nel container:
 
-`tldr distrobox-enter`
+`tldr distrobox enter`
 
 - Visualizza documentazione per eseguire un comando sull'host da dentro un container:
 
@@ -27,12 +27,12 @@
 
 - Visualizza documentazione per aggiornare i container:
 
-`tldr distrobox-upgrade`
+`tldr distrobox upgrade`
 
 - Visualizza documentazione per fermare i container:
 
-`tldr distrobox-stop`
+`tldr distrobox stop`
 
 - Visualizza documentazione per rimuovere i container:
 
-`tldr distrobox-rm`
+`tldr distrobox rm`

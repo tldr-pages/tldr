@@ -6,15 +6,15 @@
 
 - 컨테이너 생성에 대한 문서 보기:
 
-`tldr distrobox-create`
+`tldr distrobox create`
 
 - 컨테이너 정보 나열에 대한 문서 보기:
 
-`tldr distrobox-list`
+`tldr distrobox list`
 
 - 컨테이너에 들어가는 방법에 대한 문서 보기:
 
-`tldr distrobox-enter`
+`tldr distrobox enter`
 
 - 컨테이너 내부에서 호스트에서 명령을 실행하는 방법에 대한 문서 보기:
 
@@ -26,12 +26,12 @@
 
 - 컨테이너 업그레이드에 대한 문서 보기:
 
-`tldr distrobox-upgrade`
+`tldr distrobox upgrade`
 
 - 컨테이너 중지에 대한 문서 보기:
 
-`tldr distrobox-stop`
+`tldr distrobox stop`
 
 - 컨테이너 제거에 대한 문서 보기:
 
-`tldr distrobox-rm`
+`tldr distrobox rm`

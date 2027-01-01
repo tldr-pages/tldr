@@ -1,4 +1,4 @@
-# distrobox-rm
+# distrobox rm
 
 > Удалять контейнер Distrobox.
 > Смотрите также: `distrobox`.
@@ -6,8 +6,8 @@
 
 - Удалить контейнер Distrobox (совет: остановите контейнер перед удалением):
 
-`distrobox-rm {{имя_контейнера}}`
+`distrobox rm {{имя_контейнера}}`
 
 - Принудительно удалить контейнер Distrobox:
 
-`distrobox-rm {{имя_контейнера}} {{[-f|--force]}}`
+`distrobox rm {{имя_контейнера}} {{[-f|--force]}}`

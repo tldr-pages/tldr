@@ -1,4 +1,4 @@
-# distrobox-list
+# distrobox list
 
 > Elenca tutti i container Distrobox.
 > I container Distrobox sono elencati separatamente dal resto dei normali container Podman o Docker.
@@ -7,8 +7,8 @@
 
 - Elenca tutti i container Distrobox:
 
-`distrobox-list`
+`distrobox list`
 
 - Elenca tutti i container Distrobox con informazioni dettagliate:
 
-`distrobox-list {{[-v|--verbose]}}`
+`distrobox list {{[-v|--verbose]}}`

@@ -6,15 +6,15 @@
 
 - Bekijk de documentatie voor het maken van containers:
 
-`tldr distrobox-create`
+`tldr distrobox create`
 
 - Bekijk de documentatie voor het tonen van informatie over de container:
 
-`tldr distrobox-list`
+`tldr distrobox list`
 
 - Bekijk de documentatie voor het betreden van de container:
 
-`tldr distrobox-enter`
+`tldr distrobox enter`
 
 - Bekijk de documentatie voor het uitvoeren van een commando op de host vanuit een container:
 
@@ -26,12 +26,12 @@
 
 - Bekijk de documentatie voor het upgraden van de containers:
 
-`tldr distrobox-upgrade`
+`tldr distrobox upgrade`
 
 - Bekijk de documentatie voor het stoppen van de containers:
 
-`tldr distrobox-stop`
+`tldr distrobox stop`
 
 - Bekijk de documentatie voor het verwijderen van de containers:
 
-`tldr distrobox-rm`
+`tldr distrobox rm`

@@ -7,15 +7,15 @@
 
 - Muestra documentación para crear contenedores:
 
-`tldr distrobox-create`
+`tldr distrobox create`
 
 - Muestra documentación para listar la información del contenedor:
 
-`tldr distrobox-list`
+`tldr distrobox list`
 
 - Muestra documentación para entrar en el contenedor:
 
-`tldr distrobox-enter`
+`tldr distrobox enter`
 
 - Muestra documentación para ejecutar un comando en el anfitrión desde dentro de un contenedor:
 
@@ -27,12 +27,12 @@
 
 - Muestra documentación para actualizar contenedores:
 
-`tldr distrobox-upgrade`
+`tldr distrobox upgrade`
 
 - Muestra documentación para detener los contenedores:
 
-`tldr distrobox-stop`
+`tldr distrobox stop`
 
 - Muestra documentación para la eliminación de contenedores:
 
-`tldr distrobox-rm`
+`tldr distrobox rm`

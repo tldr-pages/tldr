@@ -1,4 +1,4 @@
-# distrobox-rm
+# distrobox rm
 
 > Verwijder een Distrobox-container.
 > Zie ook: `distrobox`.
@@ -6,8 +6,8 @@
 
 - Verwijder een Distrobox-container (Tip: Stop de container voordat je hem verwijdert):
 
-`distrobox-rm {{container_naam}}`
+`distrobox rm {{container_naam}}`
 
 - Verwijder een Distrobox-container geforceerd:
 
-`distrobox-rm {{container_naam}} {{[-f|--force]}}`
+`distrobox rm {{container_naam}} {{[-f|--force]}}`

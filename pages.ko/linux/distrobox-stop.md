@@ -1,4 +1,4 @@
-# distrobox-stop
+# distrobox stop
 
 > Distrobox 컨테이너 중지.
 > 관련 항목: `distrobox`.
@@ -6,8 +6,8 @@
 
 - Distrobox 컨테이너 중지:
 
-`distrobox-stop {{컨테이너_이름}}`
+`distrobox stop {{컨테이너_이름}}`
 
 - 확인 없이 비대화형으로 Distrobox 컨테이너 중지:
 
-`distrobox-stop {{컨테이너_이름}} {{[-Y|--yes]}}`
+`distrobox stop {{컨테이너_이름}} {{[-Y|--yes]}}`
