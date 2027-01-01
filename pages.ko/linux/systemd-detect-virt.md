@@ -13,12 +13,12 @@
 
 - 아무것도 출력하지 않고 조용히 확인:
 
-`systemd-detect-virt --quiet`
+`systemd-detect-virt {{[-q|--quiet]}}`
 
 - 컨테이너 가상화만 감지:
 
-`systemd-detect-virt --container`
+`systemd-detect-virt {{[-c|--container]}}`
 
 - 하드웨어 가상화만 감지:
 
-`systemd-detect-virt --vm`
+`systemd-detect-virt {{[-v|--vm]}}`

@@ -9,11 +9,11 @@
 
 - 파일 압축 해제:
 
-`zstd --decompress {{경로/대상/파일.zst}}`
+`zstd {{[-d|--decompress]}} {{경로/대상/파일.zst}}`
 
 - `stdout`으로 압축 해제:
 
-`zstd --decompress --stdout {{경로/대상/파일.zst}}`
+`zstd {{[-d|--decompress]}} {{[-c|--stdout]}} {{경로/대상/파일.zst}}`
 
 - 압축 수준을 지정하여 파일 압축 (1=가장 빠름, 19=가장 느림, 3=기본):
 

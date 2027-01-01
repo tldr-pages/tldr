@@ -9,8 +9,8 @@
 
 - Reproduce los primeros 10 segundos de un archivo específico a 2500 Hz:
 
-`aplay --duration={{10}} --rate={{2500}} {{ruta/al/archivo}}`
+`aplay {{[-d|--duration]}} 10 {{[-r|--rate]}} 2500 {{ruta/al/archivo}}`
 
 - Reproduce el archivo en formato sin procesar como un archivo `.au` de 22050 Hz, mono, 8 bits, Mu-Law:
 
-`aplay --channels={{1}} --file-type {{raw}} --rate={{22050}} --format={{mu_law}} {{ruta/al/archivo}}`
+`aplay {{[-c|--channels]}} 1 {{[-t|--file-type]}} raw {{[-r|--rate]}} 22050 {{[-f|--format]}} mu_law {{ruta/al/archivo}}`

@@ -9,8 +9,8 @@
 
 - 특정 파일의 처음 10초를 2500 Hz에서 재생:
 
-`aplay --duration={{10}} --rate={{2500}} {{경로/대상/파일}}`
+`aplay {{[-d|--duration]}} 10 {{[-r|--rate]}} 2500 {{경로/대상/파일}}`
 
 - 22050 Hz, 모노, 8비트, Mu-Law `.au` 파일로 원시 파일 재생:
 
-`aplay --channels={{1}} --file-type {{raw}} --rate={{22050}} --format={{mu_law}} {{경로/대상/파일}}`
+`aplay {{[-c|--channels]}} 1 {{[-t|--file-type]}} raw {{[-r|--rate]}} 22050 {{[-f|--format]}} mu_law {{경로/대상/파일}}`

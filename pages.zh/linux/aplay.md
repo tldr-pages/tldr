@@ -9,8 +9,8 @@
 
 - 以 2500 Hz 播放指定文件的前 10 秒：
 
-`aplay --duration={{10}} --rate={{2500}} {{文件路径}}`
+`aplay {{[-d|--duration]}} 10 {{[-r|--rate]}} 2500 {{文件路径}}`
 
 - 以 22050 Hz，mono，8-bit，Mu-Law 和 `.au` 格式来播放指定原始文件：
 
-`aplay --channels={{1}} --file-type {{raw}} --rate={{22050}} --format={{mu_law}} {{文件路径}}`
+`aplay {{[-c|--channels]}} 1 {{[-t|--file-type]}} raw {{[-r|--rate]}} 22050 {{[-f|--format]}} mu_law {{文件路径}}`

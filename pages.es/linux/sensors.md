@@ -10,4 +10,4 @@
 
 - Muestra las temperaturas en grados Fahrenheit:
 
-`sensors --fahrenheit`
+`sensors {{[-f|--fahrenheit]}}`

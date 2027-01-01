@@ -21,4 +21,4 @@
 
 - Muestra la ayuda:
 
-`libinput -h`
+`libinput {{[-h|--help]}}`
