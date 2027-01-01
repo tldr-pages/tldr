@@ -9,4 +9,4 @@
 
 - Sök fel i sudoers-filen:
 
-`sudo visudo -c`
+`sudo visudo {{[-c|--check]}}`
