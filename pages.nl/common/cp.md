@@ -15,7 +15,7 @@
 
 `cp {{[-r|--recursive]}} {{pad/naar/bronmap}} {{pad/naar/doelmap}}`
 
-- Kopieer een map recursief, in verbose modus (toont bestanden terwijl ze worden gekopieerd) en behoud rechten, tijdstempels en symlinks:
+- Kopieer een map recursief, in verbose-modus (toont bestanden terwijl ze worden gekopieerd) en behoud rechten, tijdstempels en symlinks:
 
 `cp {{[-vra|--verbose --recursive --archive]}} {{pad/naar/bronmap}} {{pad/naar/doelmap}}`
 

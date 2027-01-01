@@ -1,6 +1,6 @@
 # sniff.py
 
-> Leg netwerkpakketten vast en geef weer met de `pcapy` bibliotheek.
+> Leg netwerkpakketten vast en geef weer met de `pcapy`-bibliotheek.
 > Onderdeel van de Impacket-suite.
 > Meer informatie: <https://github.com/fortra/impacket>.
 

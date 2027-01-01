@@ -11,7 +11,7 @@
 
 `git init {{[-b|--initial-branch]}} {{branch_naam}}`
 
-- Initialiseer een repository die SHA256 gebruikt voor object-hashes (vereist Git-versie 2.29+):
+- Initialiseer een repository die SHA256 gebruikt voor objecthashes (vereist Git-versie 2.29+):
 
 `git init --object-format sha256`
 

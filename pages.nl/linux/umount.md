@@ -20,7 +20,7 @@
 
 `sudo umount {{[-R|--recursive]}} {{pad/naar/gemounte_map}}`
 
-- Koppel alle gemounte bestandssystemen los (behalve het `proc` bestandssysteem):
+- Koppel alle gemounte bestandssystemen los (behalve het `proc`-bestandssysteem):
 
 `sudo umount {{[-a|--all]}}`
 

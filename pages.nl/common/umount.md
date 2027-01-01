@@ -12,6 +12,6 @@
 
 `umount {{pad/naar/gemounte_map}}`
 
-- Koppel alle gemounte bestandssystemen los (behalve het `proc` bestandssysteem):
+- Koppel alle gemounte bestandssystemen los (behalve het `proc`-bestandssysteem):
 
 `umount -a`

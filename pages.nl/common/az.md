@@ -1,6 +1,6 @@
 # az
 
-> De officiële CLI tool voor Microsoft Azure.
+> De officiële CLI-tool voor Microsoft Azure.
 > Sommige subcommando's zoals `login` hebben hun eigen documentatie.
 > Meer informatie: <https://learn.microsoft.com/cli/azure/reference-index>.
 
@@ -8,7 +8,7 @@
 
 `az login`
 
-- Beheer azure abonnementsgegevens:
+- Beheer Azure-abonnementsgegevens:
 
 `az account`
 
@@ -24,7 +24,7 @@
 
 `az aks`
 
-- Beheer Azure Network resources:
+- Beheer Azure Network-resources:
 
 `az network`
 

@@ -1,9 +1,9 @@
 # winicontopam
 
-> Converteer een Windows ICO bestand naar een PAM bestand.
+> Converteer een Windows ICO-bestand naar een PAM-bestand.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/winicontopam.html>.
 
-- Lees een ICO bestand en converteer de beste kwaliteit afbeelding daarin naar het PAM formaat:
+- Lees een ICO-bestand en converteer de beste kwaliteit afbeelding daarin naar het PAM-formaat:
 
 `winicontopam {{pad/naar/invoer_bestand.ico}} >{{pad/naar/uitvoer.pam}}`
 

@@ -19,7 +19,7 @@
 
 `fish {{pad/naar/script.fish}}`
 
-- Controleer een specifiek script op syntax fouten:
+- Controleer een specifiek script op syntaxfouten:
 
 `fish {{[-n|--no-execute]}} {{pad/naar/script.fish}}`
 

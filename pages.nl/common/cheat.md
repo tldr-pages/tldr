@@ -1,6 +1,6 @@
 # cheat
 
-> Maak en bekijk interactieve cheat sheets.
+> Maak en bekijk interactieve cheatsheets.
 > Zie ook: `tldr`, `cheatshh`, `navi`.
 > Meer informatie: <https://github.com/cheat/cheat/blob/master/doc/cheat.1.md>.
 
@@ -8,15 +8,15 @@
 
 `cheat {{commando}}`
 
-- Bewerk de cheat sheet voor een commando:
+- Bewerk de cheatsheet voor een commando:
 
 `cheat {{[-e|--edit]}} {{commando}}`
 
-- Maak een lijst van de beschikbare cheat sheets:
+- Maak een lijst van de beschikbare cheatsheets:
 
 `cheat {{[-l|--list]}}`
 
-- Doorzoek de beschikbare cheat sheets naar een opgegeven commandonaam:
+- Doorzoek de beschikbare cheatsheets naar een opgegeven commandonaam:
 
 `cheat {{[-s|--search]}} {{commando}}`
 

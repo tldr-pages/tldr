@@ -1,6 +1,6 @@
 # GetNPUsers.py
 
-> Som Active Directory accounts op met Kerberos pre-authentication uitgeschakeld, die vatbaar kunnen zijn voor AS-REP roasting aanvallen.
+> Som Active Directory-accounts op met Kerberos pre-authentication uitgeschakeld, die vatbaar kunnen zijn voor AS-REP-roasting-aanvallen.
 > Onderdeel van de Impacket-suite.
 > Meer informatie: <https://github.com/fortra/impacket>.
 
@@ -16,7 +16,7 @@
 
 `GetNPUsers.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}} -usersfile {{pad/naar/gebruikerslijst}} -dc-ip {{domain_controller_ip}}`
 
-- Gebruik pass-the-hash authenticatie in plaats van een wachtwoord:
+- Gebruik pass-the-hash-authenticatie in plaats van een wachtwoord:
 
 `GetNPUsers.py {{domein}}/{{gebruikersnaam}} -hashes {{LM_Hash}}:{{NT_Hash}} -usersfile {{pad/naar/gebruikerslijst}} -dc-ip {{domain_controller_ip}}`
 

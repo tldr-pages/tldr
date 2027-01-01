@@ -1,6 +1,6 @@
 # clamdscan
 
-> Een command-line virusscanner die gebruikmaakt van de ClamAV Daemon.
+> Een command-line-virusscanner die gebruikmaakt van de ClamAV Daemon.
 > Meer informatie: <https://docs.clamav.net/manual/Usage/Scanning.html#clamdscan>.
 
 - Scan een bestand of map op kwetsbaarheden:

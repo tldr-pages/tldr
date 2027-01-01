@@ -4,7 +4,7 @@
 > Onderdeel van `azure-cli` (ook bekend als `az`).
 > Meer informatie: <https://learn.microsoft.com/cli/azure/storage/blob>.
 
-- Download een blob naar een bestandspad met opgave van een bron-container:
+- Download een blob naar een bestandspad met opgave van een broncontainer:
 
 `az storage blob download --account-name {{account_naam}} --account-key {{account_sleutel}} {{[-c|--container-name]}} {{container_naam}} {{[-n|--name]}} {{blob_naam}} {{[-f|--file]}} {{pad/naar/bestand}}`
 

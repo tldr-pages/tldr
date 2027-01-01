@@ -8,7 +8,7 @@
 
 `bugreportz`
 
-- Toon de voortgang van een lopende `bugreportz` actie:
+- Toon de voortgang van een lopende `bugreportz`-actie:
 
 `bugreportz -p`
 

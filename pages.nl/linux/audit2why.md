@@ -1,7 +1,7 @@
 # audit2why
 
 > Leg SELinux-weigeringen van auditlogs uit.
-> Onderdeel van het `policycoreutils-python-utils` pakket.
+> Onderdeel van het `policycoreutils-python-utils`-pakket.
 > Zie ook: `audit2allow`, `ausearch`, `sealert`.
 > Meer informatie: <https://manned.org/audit2why>.
 

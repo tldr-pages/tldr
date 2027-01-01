@@ -1,6 +1,6 @@
 # history
 
-> Beheer command-line geschiedenis.
+> Beheer command-line-geschiedenis.
 > Meer informatie: <https://www.gnu.org/software/bash/manual/bash.html#index-history>.
 
 - Toon de commandogeschiedenis met regelnummers:

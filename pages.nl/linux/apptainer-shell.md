@@ -8,7 +8,7 @@
 
 `apptainer shell {{pad/naar/image.sif}}`
 
-- Start een shell met een bind mount van host naar container:
+- Start een shell met een bind-mount van host naar container:
 
 `apptainer shell {{[-B|--bind]}} {{pad/naar/bron}}:{{pad/naar/bestemming}} {{pad/naar/image.sif}}`
 

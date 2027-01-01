@@ -1,10 +1,10 @@
 # true
 
-> Retourneert een succesvolle exit statuscode van 0.
+> Retourneert een succesvolle exitstatuscode van 0.
 > Zie ook: `false`.
 > Meer informatie: <https://www.gnu.org/software/bash/manual/bash.html#index-true>.
 
-- Retourneer een succesvolle exit code:
+- Retourneer een succesvolle exitcode:
 
 `true`
 

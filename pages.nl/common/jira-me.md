@@ -1,9 +1,9 @@
 # jira me
 
-> Toon de geconfigureerde `jira` gebruiker.
+> Toon de geconfigureerde `jira`-gebruiker.
 > Meer informatie: <https://github.com/ankitpokhrel/jira-cli#commands>.
 
-- Toon de geconfigureerde `jira` gebruiker:
+- Toon de geconfigureerde `jira`-gebruiker:
 
 `jira me`
 

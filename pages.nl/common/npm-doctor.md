@@ -3,7 +3,7 @@
 > Controleer de gezondheid van de npm-omgeving.
 > Meer informatie: <https://docs.npmjs.com/cli/npm-doctor/>.
 
-- Voer alle standaard gezondheidscontroles voor `npm` uit:
+- Voer alle standaardgezondheidscontroles voor `npm` uit:
 
 `npm doctor`
 

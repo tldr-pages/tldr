@@ -7,7 +7,7 @@
 
 `cgclassify -g {{cpu:student}} {{1234}}`
 
-- Verplaats het proces met een specifiek PID naar de controlegroepen gebaseerd op het `/etc/cgrules.conf` configuratiebestand:
+- Verplaats het proces met een specifiek PID naar de controlegroepen gebaseerd op het `/etc/cgrules.conf`-configuratiebestand:
 
 `cgclassify {{1234}}`
 

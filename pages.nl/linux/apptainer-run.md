@@ -1,11 +1,11 @@
 # apptainer run
 
-> Voer het standaard runscript van een Apptainer-container uit.
+> Voer het standaardrunscript van een Apptainer-container uit.
 > Het runscript wordt gedefinieerd in de sectie `%runscript` van het definitiebestand van de container.
 > Zie ook: `apptainer exec`, `apptainer shell`.
 > Meer informatie: <https://apptainer.org/docs/user/main/cli/apptainer_run.html>.
 
-- Voer het standaard runscript van een container uit:
+- Voer het standaardrunscript van een container uit:
 
 `apptainer run {{pad/naar/image.sif}}`
 
@@ -13,7 +13,7 @@
 
 `apptainer run {{pad/naar/image.sif}} {{arg1 arg2 ...}}`
 
-- Voer uit met een bind mount van host naar container:
+- Voer uit met een bind-mount van host naar container:
 
 `apptainer run {{[-B|--bind]}} {{pad/naar/bron}}:{{pad/naar/bestemming}} {{pad/naar/image.sif}}`
 

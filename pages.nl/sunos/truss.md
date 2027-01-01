@@ -1,7 +1,7 @@
 # truss
 
 > Troubleshooting tool voor het traceren van system calls.
-> SunOS equivalent van `strace`.
+> SunOS-equivalent van `strace`.
 > Meer informatie: <https://www.unix.com/man-page/sunos/1/truss>.
 
 - Start het traceren van een programma door het uit te voeren, en volg alle child processes:

@@ -1,7 +1,7 @@
 # chromium
 
 > Open-source webbrowser voornamelijk ontwikkeld en onderhouden door Google.
-> Opmerking: Wellicht dient het `chromium` commando vervangen te worden door de gewenste webbrowser, zoals `brave`, `google-chrome`, `opera`, of `vivaldi`.
+> Opmerking: Wellicht dient het `chromium`-commando vervangen te worden door de gewenste webbrowser, zoals `brave`, `google-chrome`, `opera`, of `vivaldi`.
 > Meer informatie: <https://www.chromium.org/developers/how-tos/run-chromium-with-flags/>.
 
 - Open een specifieke URL of bestand:
@@ -28,10 +28,10 @@
 
 `chromium --user-data-dir={{pad/naar/map}}`
 
-- Open zonder CORS validatie (nuttig om een API te testen):
+- Open zonder CORS-validatie (nuttig om een API te testen):
 
 `chromium --user-data-dir={{pad/naar/map}} --disable-web-security`
 
-- Open met een DevTools venster voor elk geopend tabblad:
+- Open met een DevTools-venster voor elk geopend tabblad:
 
 `chromium --auto-open-devtools-for-tabs`

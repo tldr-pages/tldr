@@ -3,7 +3,7 @@
 > IP-subcommando voor het weergeven van routeringstabellen.
 > Meer informatie: <https://manned.org/ip-route>.
 
-- Toon de `main` routeringstabel:
+- Toon de `main`-routeringstabel:
 
 `ip {{[r|route]}} {{[l|list]}}`
 

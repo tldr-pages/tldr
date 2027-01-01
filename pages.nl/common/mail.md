@@ -16,7 +16,7 @@
 
 `mail <{{pad/naar/bestand.txt}} --subject "{{$HOSTNAME bestandsnaam.txt}}" {{to_user@example.com}}`
 
-- Verstuur een `.tar.gz` bestand als bijlage:
+- Verstuur een `.tar.gz`-bestand als bijlage:
 
 `tar cvzf - {{pad/naar/map1 pad/naar/map2}} | uuencode {{data.tar.gz}} | mail --subject "{{onderwerpregel}}" {{to_user@example.com}}`
 

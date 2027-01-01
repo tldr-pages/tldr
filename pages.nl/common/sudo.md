@@ -20,15 +20,15 @@
 
 `sudo !!`
 
-- Start de standaard shell met superuserrechten en voer login-specifieke bestanden uit (`.profile`, `.bash_profile`, etc.):
+- Start de standaardshell met superuserrechten en voer login-specifieke bestanden uit (`.profile`, `.bash_profile`, etc.):
 
 `sudo {{[-i|--login]}}`
 
-- Start de standaard shell met superuserrechten zonder de omgeving te veranderen:
+- Start de standaardshell met superuserrechten zonder de omgeving te veranderen:
 
 `sudo {{[-s|--shell]}}`
 
-- Start de standaard shell als de opgegeven gebruiker, laad de omgeving van de gebruiker en lees login-specifieke bestanden (`.profile`, `.bash_profile`, etc.):
+- Start de standaardshell als de opgegeven gebruiker, laad de omgeving van de gebruiker en lees login-specifieke bestanden (`.profile`, `.bash_profile`, etc.):
 
 `sudo {{[-i|--login]}} {{[-u|--user]}} {{gebruiker}}`
 

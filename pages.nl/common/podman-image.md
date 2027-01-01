@@ -1,6 +1,6 @@
 # podman image
 
-> Beheer OCI/Docker container-images.
+> Beheer OCI/Docker-container-images.
 > Zie ook: `podman build`, `podman import`, `podman pull`.
 > Meer informatie: <https://docs.podman.io/en/latest/markdown/podman-image.1.html>.
 

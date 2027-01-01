@@ -11,7 +11,7 @@
 
 `su {{gebruikersnaam}}`
 
-- Wissel naar een gegeven gebruiker en simuleer een volledige login shell:
+- Wissel naar een gegeven gebruiker en simuleer een volledige loginshell:
 
 `su - {{gebruikersnaam}}`
 

@@ -1,6 +1,6 @@
 # conda package
 
-> Maak laag-niveau-conda-pakketten aan.
+> Maak laagniveau-conda-pakketten aan.
 > Meer informatie: <https://docs.conda.io/projects/conda/en/stable/commands/package.html>.
 
 - Toon het conda-pakket uit een bestand:

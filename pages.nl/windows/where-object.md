@@ -8,7 +8,7 @@
 
 `Get-Alias | Where-Object -{{Property}} {{Name}} -{{eq}} {{naam}}`
 
-- Toon een lijst van alle services die momenteel zijn gestopt. De `$_` automatische variabele representeert ieder object dat wordt gestuurd naar de `Where-Object` cmdlet:
+- Toon een lijst van alle services die momenteel zijn gestopt. De `$_` automatische variabele representeert ieder object dat wordt gestuurd naar de `Where-Object`-cmdlet:
 
 `Get-Service | Where-Object {$_.Status -eq "Stopped"}`
 

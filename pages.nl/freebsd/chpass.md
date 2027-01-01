@@ -1,6 +1,6 @@
 # chpass
 
-> Gebruikersdatabase-informatie toevoegen of wijzigen, inclusief login shell en wachtwoord.
+> Gebruikersdatabase-informatie toevoegen of wijzigen, inclusief loginshell en wachtwoord.
 > Zie ook: `passwd`.
 > Meer informatie: <https://man.freebsd.org/cgi/man.cgi?query=chpass>.
 

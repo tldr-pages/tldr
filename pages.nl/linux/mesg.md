@@ -16,6 +16,6 @@
 
 `mesg y`
 
-- Schakel [v]erbose modus in, en toon een waarschuwing als het commando niet wordt uitgevoerd vanaf een terminal:
+- Schakel [v]erbose-modus in, en toon een waarschuwing als het commando niet wordt uitgevoerd vanaf een terminal:
 
 `mesg {{[-v|--verbose]}}`

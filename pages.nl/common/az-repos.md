@@ -8,7 +8,7 @@
 
 `az repos list {{[-p|--project]}} {{project_naam}}`
 
-- Voeg een beleid toe aan een specifieke branch van een specifieke repository om basis-merges te beperken:
+- Voeg een beleid toe aan een specifieke branch van een specifieke repository om basismerges te beperken:
 
 `az repos policy merge-strategy create --repository-id {{repository_id_in_repos_list}} --branch {{branch_naam}} --blocking --enabled --allow-no-fast-forward false --allow-rebase true --allow-rebase-merge true --allow-squash true`
 

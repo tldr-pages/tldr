@@ -20,7 +20,7 @@
 
 `sudo useradd {{[-G|--groups]}} {{groep1,groep2,...}} {{gebruikersnaam}}`
 
-- Maak een nieuwe gebruiker aan met de standaard thuismap:
+- Maak een nieuwe gebruiker aan met de standaardthuismap:
 
 `sudo useradd {{[-m|--create-home]}} {{gebruikersnaam}}`
 

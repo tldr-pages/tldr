@@ -8,7 +8,7 @@
 
 `rustup install nightly`
 
-- Schakel de standaard-toolchain over naar nightly, zodat de commando's `cargo` en `rustc` deze gebruiken:
+- Schakel de standaardtoolchain over naar nightly, zodat de commando's `cargo` en `rustc` deze gebruiken:
 
 `rustup default nightly`
 

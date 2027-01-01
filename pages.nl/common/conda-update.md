@@ -19,6 +19,6 @@
 
 `conda update --no-pin`
 
-- Werk pakketten bij in offline-modus:
+- Werk pakketten bij in offlinemodus:
 
 `conda update --offline`

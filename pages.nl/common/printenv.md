@@ -3,7 +3,7 @@
 > Toon waarden van omgevingsvariabelen.
 > Meer informatie: <https://www.gnu.org/software/coreutils/manual/html_node/printenv-invocation.html>.
 
-- Toon key-value paren van alle omgevingsvariabelen:
+- Toon key-value-paren van alle omgevingsvariabelen:
 
 `printenv`
 

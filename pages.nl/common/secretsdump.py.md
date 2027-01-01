@@ -8,11 +8,11 @@
 
 `secretsdump.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 
-- Dump hashes van een machine met pass-the-hash authenticatie:
+- Dump hashes van een machine met pass-the-hash-authenticatie:
 
 `secretsdump.py -hashes {{LM_Hash}}:{{NT_Hash}} {{domein}}/{{gebruikersnaam}}@{{doel}}`
 
-- Dump referenties van Active Directory's NTDS.dit bestand:
+- Dump referenties van Active Directory's NTDS.dit-bestand:
 
 `secretsdump.py -just-dc {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 

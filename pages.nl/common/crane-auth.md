@@ -3,7 +3,7 @@
 > Log in of verkrijg inloggegevens.
 > Meer informatie: <https://github.com/google/go-containerregistry/blob/main/cmd/crane/doc/crane_auth.md>.
 
-- Voer het `crane auth` subcommando uit:
+- Voer het `crane auth`-subcommando uit:
 
 `crane auth {{subcommando}}`
 

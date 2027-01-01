@@ -32,6 +32,6 @@
 
 `git bisect log`
 
-- Toon de resterende kandidaat-commits die nog gecontroleerd moeten worden:
+- Toon de resterende kandidaatcommits die nog gecontroleerd moeten worden:
 
 `git bisect visualize`

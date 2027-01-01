@@ -20,7 +20,7 @@
 
 `lid {{[-r|--regexp]}} "{{patroon}}"`
 
-- Toon overeenkomende regels in grep-stijl formaat:
+- Toon overeenkomende regels in grep-stijl:
 
 `lid {{[-R|--result]}} grep {{token}}`
 

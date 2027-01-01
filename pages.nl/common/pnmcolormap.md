@@ -7,7 +7,7 @@
 
 `pnmcolormap {{n_kleuren}} {{pad/naar/invoer.pnm}} >{{pad/naar/uitvoer.ppm}}`
 
-- Gebruik de splitspread strategie voor het bepalen van de uitvoer-kleuren, welke mogelijk een beter resultaat oplevert met afbeeldingen met kleine details:
+- Gebruik de splitspread-strategie voor het bepalen van de uitvoerkleuren, welke mogelijk een beter resultaat oplevert met afbeeldingen met kleine details:
 
 `pnmcolormap {{[-splits|-splitspread]}} {{n_kleuren}} {{pad/naar/invoer.pnm}} >{{pad/naar/uitvoer.ppm}}`
 

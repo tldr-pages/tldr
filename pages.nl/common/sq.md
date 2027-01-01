@@ -1,6 +1,6 @@
 # sq
 
-> Een moderne OpenPGP command-line tool.
+> Een moderne OpenPGP command-line-tool.
 > Zie ook: `gpg`.
 > Meer informatie: <https://sequoia-pgp.gitlab.io/sequoia-sq/man/sq.1.html>.
 

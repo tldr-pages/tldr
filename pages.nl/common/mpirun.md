@@ -4,11 +4,11 @@
 > Zie ook: `mpic++`.
 > Meer informatie: <https://docs.open-mpi.org/en/main/man-openmpi/man1/mpirun.1.html>.
 
-- Voer een Open MPI programma uit:
+- Voer een Open MPI-programma uit:
 
 `mpirun {{pad/naar/executable}}`
 
-- Voer een Open MPI programma uit met `n` parallelle processen:
+- Voer een Open MPI-programma uit met `n` parallelle processen:
 
 `mpirun -n {{n}} {{pad/naar/executable}}`
 

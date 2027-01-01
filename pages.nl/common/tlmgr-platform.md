@@ -1,6 +1,6 @@
 # tlmgr platform
 
-> Beheer TeX Live platforms.
+> Beheer TeX Live-platforms.
 > Meer informatie: <https://www.tug.org/texlive/doc/tlmgr.html#platform>.
 
 - Toon alle beschikbare platforms in de pakketrepository:

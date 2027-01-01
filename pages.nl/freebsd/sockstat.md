@@ -7,7 +7,7 @@
 
 `sockstat -l`
 
-- Toon informatie voor IPv[4]/IPv[6] sockets die [l]uisteren op specifieke [p]oorten met een specifiek [P]rotocol:
+- Toon informatie voor IPv[4]/IPv[6]-sockets die [l]uisteren op specifieke [p]oorten met een specifiek [P]rotocol:
 
 `sockstat -{{4|6}} -l -P {{tcp|udp|sctp|divert}} -p {{poort1,poort2...}}`
 
@@ -15,7 +15,7 @@
 
 `sockstat -cnw`
 
-- Toon alleen sockets die behoren tot een specifieke [j]ail ID of naam in [v]erbose modus:
+- Toon alleen sockets die behoren tot een specifieke [j]ail ID of naam in [v]erbose-modus:
 
 `sockstat -jv`
 
@@ -31,6 +31,6 @@
 
 `sockstat -L`
 
-- Toon de koptekst niet ([q]uiet modus), toon [u]nix-sockets en geef de `inp_gencnt` weer:
+- Toon de koptekst niet ([q]uiet-modus), toon [u]nix-sockets en geef de `inp_gencnt` weer:
 
 `sockstat -qui`

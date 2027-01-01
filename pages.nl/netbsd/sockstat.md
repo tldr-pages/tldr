@@ -9,7 +9,7 @@
 
 `sockstat`
 
-- Toon informatie voor IPv[4]/IPv[6] sockets die [l]uisteren op specifieke [p]oorten met een specifiek [P]rotocol:
+- Toon informatie voor IPv[4]/IPv[6]-sockets die [l]uisteren op specifieke [p]oorten met een specifiek [P]rotocol:
 
 `sockstat -{{4|6}} -l -P {{tcp|udp|sctp|divert}} -p {{poort1,poort2...}}`
 

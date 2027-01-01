@@ -16,7 +16,7 @@
 
 `smbserver.py -username {{gebruikersnaam}} -password {{wachtwoord}} {{share_naam}} {{pad/naar/share}}`
 
-- Stel een share in met NTLM hash-authenticatie:
+- Stel een share in met NTLM-hash-authenticatie:
 
 `smbserver.py -hashes {{LMHASH}}:{{NTHASH}} {{share_naam}} {{pad/naar/share}}`
 
@@ -28,7 +28,7 @@
 
 `smbserver.py -port {{poort}} {{share_naam}} {{pad/naar/share}}`
 
-- Stel een share in met SMB2 ondersteuning:
+- Stel een share in met SMB2-ondersteuning:
 
 `smbserver.py -smb2support {{share_naam}} {{pad/naar/share}}`
 

@@ -11,7 +11,7 @@
 
 `glab alias set {{mrv}} '{{mr view}}'`
 
-- Stel een shell-commando in als `glab`-subcommando:
+- Stel een shellcommando in als `glab`-subcommando:
 
 `glab alias set {{[-s|--shell]}} {{alias_naam}} {{commando}}`
 

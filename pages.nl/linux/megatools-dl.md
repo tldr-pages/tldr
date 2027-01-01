@@ -1,14 +1,14 @@
 # megatools-dl
 
 > Download bestanden van `mega.nz`.
-> Onderdeel van de `megatools` suite.
+> Onderdeel van de `megatools`-suite.
 > Meer informatie: <https://xff.cz/megatools/man/megatools-dl.html>.
 
-- Download bestanden van een `mega.nz` link naar de huidige map:
+- Download bestanden van een `mega.nz`-link naar de huidige map:
 
 `megatools-dl {{https://mega.nz/...}}`
 
-- Download bestanden van een `mega.nz` link naar een specifieke map:
+- Download bestanden van een `mega.nz`-link naar een specifieke map:
 
 `megatools-dl --path {{pad/naar/map}} {{https://mega.nz/...}}`
 

@@ -3,7 +3,7 @@
 > Bewerk omgevingsvariabelen van GRUB.
 > Meer informatie: <https://www.gnu.org/software/grub/manual/grub/grub.html>.
 
-- Stel een standaard opstartitem in (ervan uitgaande dat het opstartitem al bestaat):
+- Stel een standaardopstartitem in (ervan uitgaande dat het opstartitem al bestaat):
 
 `grub-editenv /boot/grub/grubenv set default={{Ubuntu}}`
 

@@ -3,11 +3,11 @@
 > Exporteer Docker-images naar archief.
 > Meer informatie: <https://docs.docker.com/reference/cli/docker/image/save/>.
 
-- Sla een image op door `stdout` om te leiden naar een `.tar` archief:
+- Sla een image op door `stdout` om te leiden naar een `.tar`-archief:
 
 `docker {{[save|image save]}} {{image}}:{{tag}} >{{pad/naar/bestand.tar}}`
 
-- Sla een image op in een `.tar` archief:
+- Sla een image op in een `.tar`-archief:
 
 `docker {{[save|image save]}} {{[-o|--output]}} {{pad/naar/bestand.tar}} {{image}}:{{tag}}`
 

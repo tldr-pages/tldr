@@ -1,9 +1,9 @@
 # pio home
 
-> Lanceer de PlatformIO Home webserver.
+> Lanceer de PlatformIO Home-webserver.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/cmd_home.html>.
 
-- Open PlatformIO Home in de standaard webbrowser:
+- Open PlatformIO Home in de standaardwebbrowser:
 
 `pio home`
 
@@ -15,7 +15,7 @@
 
 `pio home --host {{ip_adres}}`
 
-- Open niet automatisch PlatformIO Home in de standaard webbrowser:
+- Open niet automatisch PlatformIO Home in de standaardwebbrowser:
 
 `pio home --no-open`
 

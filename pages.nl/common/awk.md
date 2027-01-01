@@ -5,11 +5,11 @@
 > Zie ook: `gawk`.
 > Meer informatie: <https://github.com/onetrueawk/awk>.
 
-- Toon de vijfde kolom (a.k.a. veld) in een spatie-gescheiden bestand:
+- Toon de vijfde kolom (a.k.a. veld) in een spatiegescheiden bestand:
 
 `awk '{print $5}' {{pad/naar/bestand}}`
 
-- Toon de tweede kolom van de regels die "string1" bevatten in een spatie-gescheiden bestand:
+- Toon de tweede kolom van de regels die "string1" bevatten in een spatiegescheiden bestand:
 
 `awk '/{{string1}}/ {print $2}' {{pad/naar/bestand}}`
 

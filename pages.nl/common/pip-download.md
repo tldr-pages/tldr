@@ -3,7 +3,7 @@
 > Download Python-pakketten zonder ze te installeren.
 > Meer informatie: <https://pip.pypa.io/en/stable/cli/pip_download/>.
 
-- Download een pakket-wheel of bronarchief naar de huidige map:
+- Download een pakketwheel of bronarchief naar de huidige map:
 
 `pip download {{pakket}}`
 

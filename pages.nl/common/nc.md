@@ -15,11 +15,11 @@
 
 `nc -v -z -w {{timeout_in_seconden}} {{host}} {{start_poort}}-{{eind_poort}}`
 
-- Start een [l]uisteraar op de opgegeven TCP-[p]oort en geef uw lokale shell toegang tot de verbonden partij (dit is gevaarlijk en kan worden misbruikt):
+- Start een [l]uisteraar op de opgegeven TCP-[p]oort en geef uw lokale shelltoegang tot de verbonden partij (dit is gevaarlijk en kan worden misbruikt):
 
 `nc -l -p {{poort}} -e {{shell_executable}}`
 
-- Maak verbinding met een doelluisteraar en geef uw lokale shell toegang tot de externe partij (dit is gevaarlijk en kan worden misbruikt):
+- Maak verbinding met een doelluisteraar en geef uw lokale shelltoegang tot de externe partij (dit is gevaarlijk en kan worden misbruikt):
 
 `nc {{host}} {{poort}} -e {{shell_executable}}`
 
@@ -27,6 +27,6 @@
 
 `nc -l -p {{lokale_poort}} | nc {{host}} {{externe_poort}}`
 
-- Stuur een HTTP GET verzoek:
+- Stuur een HTTP GET-verzoek:
 
 `echo -e "GET / HTTP/1.1\nHost: {{host}}\n\n" | nc {{host}} 80`

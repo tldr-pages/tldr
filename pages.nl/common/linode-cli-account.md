@@ -1,6 +1,6 @@
 # linode-cli account
 
-> Beheer Linode accounts.
+> Beheer Linode-accounts.
 > Meer informatie: <https://techdocs.akamai.com/cloud-computing/docs/cli-commands-for-account-management>.
 
 - Bekijk account:

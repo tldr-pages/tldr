@@ -1,6 +1,6 @@
 # transmission-cli
 
-> Een lichtgewicht, command-line BitTorrent client.
+> Een lichtgewicht, command-line BitTorrent-client.
 > Opmerking: Dit commando is verouderd, gebruik in plaats daarvan `transmission-remote`.
 > Meer informatie: <https://manned.org/transmission-cli>.
 

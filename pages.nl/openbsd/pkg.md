@@ -1,6 +1,6 @@
 # pkg
 
-> OpenBSD pakketbeheerhulpprogramma.
+> OpenBSD-pakketbeheerhulpprogramma.
 > Meer informatie: <https://www.openbsd.org/faq/faq15.html>.
 
 - Bekijk de documentatie voor het installeren/updaten van pakketten:

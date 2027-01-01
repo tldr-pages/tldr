@@ -17,7 +17,7 @@
 
 `kubectl config current-context`
 
-- Stel de standaard-namespace van de huidige context in:
+- Stel de standaardnamespace van de huidige context in:
 
 `kubectl config set-context --current --namespace {{namespace}}`
 

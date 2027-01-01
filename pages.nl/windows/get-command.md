@@ -20,7 +20,7 @@
 
 `Get-Command -Type Application`
 
-- Toon alleen PowerShell-commando's op modulenaam, bijv. `Microsoft.PowerShell.Utility` voor hulpprogramma-commando's:
+- Toon alleen PowerShell-commando's op modulenaam, bijv. `Microsoft.PowerShell.Utility` voor hulpprogrammacommando's:
 
 `Get-Command -Module {{module}}`
 

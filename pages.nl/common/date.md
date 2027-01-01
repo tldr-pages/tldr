@@ -11,19 +11,19 @@
 
 `date {{[-u|--utc]}} +%Y-%m-%dT%H:%M:%SZ`
 
-- Toon de huidige datum als een Unix timestamp (seconden sinds de Unix-epoch):
+- Toon de huidige datum als een Unix-timestamp (seconden sinds de Unix-epoch):
 
 `date +%s`
 
-- Converteer een datum gespecificeerd als een Unix timestamp naar het standaard formaat:
+- Converteer een datum gespecificeerd als een Unix-timestamp naar het standaardformaat:
 
 `date {{[-d|--date]}} @{{1473305798}}`
 
-- Converteer een opgegeven datum naar het Unix timestamp formaat:
+- Converteer een opgegeven datum naar het Unix-timestampformaat:
 
 `date {{[-d|--date]}} "{{2018-09-01 00:00}}" +%s {{[-u|--utc]}}`
 
-- Toon de huidige datum in het RFC-3339 formaat (`YYYY-MM-DD hh:mm:ss+TZ`) en specificeer de precisie ervan:
+- Toon de huidige datum in het RFC-3339-formaat (`YYYY-MM-DD hh:mm:ss+TZ`) en specificeer de precisie ervan:
 
 `date --rfc-3339 {{date|seconds|ns}}`
 

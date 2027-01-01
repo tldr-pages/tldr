@@ -1,6 +1,6 @@
 # ruff format
 
-> Een extreem snelle Python code formatter.
+> Een extreem snelle Python-codeformatter.
 > Als geen bestanden of mappen zijn gespecificeerd, wordt standaard de huidige map gebruikt.
 > Meer informatie: <https://docs.astral.sh/ruff/formatter/>.
 
@@ -8,7 +8,7 @@
 
 `ruff format {{pad/naar/bestand_of_map1 pad/naar/bestand_of_map2 ...}}`
 
-- Toon welke bestanden aangepast zouden worden en return een niet-nul exit code als er bestanden zijn om te formatteren en anders nul:
+- Toon welke bestanden aangepast zouden worden en return een niet-nul exitcode als er bestanden zijn om te formatteren en anders nul:
 
 `ruff format --check`
 

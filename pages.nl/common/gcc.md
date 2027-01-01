@@ -1,6 +1,6 @@
 # gcc
 
-> Preprocess en compileer C en C++ bronbestanden, monteer en koppel ze vervolgens samen.
+> Preprocess en compileer C- en C++-bronbestanden, monteer en koppel ze vervolgens samen.
 > Onderdeel van GCC (GNU Compiler Collection).
 > Meer informatie: <https://gcc.gnu.org/onlinedocs/gcc/>.
 

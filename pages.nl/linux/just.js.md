@@ -1,6 +1,6 @@
 # just
 
-> Een V8 JavaScript runtime voor Linux.
+> Een V8 JavaScript-runtime voor Linux.
 > Meer informatie: <https://github.com/just-js/just>.
 
 - Start een REPL (interactieve shell):
@@ -11,7 +11,7 @@
 
 `just {{pad/naar/bestand.js}}`
 
-- Evalueer JavaScript code door het te sturen als argument:
+- Evalueer JavaScript-code door het te sturen als argument:
 
 `just eval "{{code}}"`
 
@@ -19,6 +19,6 @@
 
 `just init {{project_naam}}`
 
-- Bouw een JavaScript applicatie in een uitvoerbaar bestand:
+- Bouw een JavaScript-applicatie in een uitvoerbaar bestand:
 
 `just build {{pad/naar/bestand.js}} --static`

@@ -1,6 +1,6 @@
 # git switch
 
-> Wissel tussen Git branches. Vereist Git-versie 2.23+.
+> Wissel tussen Git-branches. Vereist Git-versie 2.23+.
 > Zie ook: `git checkout`.
 > Meer informatie: <https://git-scm.com/docs/git-switch>.
 

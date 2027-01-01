@@ -11,11 +11,11 @@
 
 `mktemp --tmpdir /{{pad/naar/tijdelijke_map}}`
 
-- Gebruik een aangepast pad-sjabloon (`X`en worden vervangen door willekeurige alfanumerieke tekens):
+- Gebruik een aangepast padsjabloon (`X`en worden vervangen door willekeurige alfanumerieke tekens):
 
 `mktemp {{/tmp/voorbeeld.XXXXXXXX}}`
 
-- Gebruik een aangepaste bestandsnaam-prefix:
+- Gebruik een aangepaste bestandsnaamprefix:
 
 `mktemp -t {{voorbeeld}}`
 

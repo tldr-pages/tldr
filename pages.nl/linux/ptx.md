@@ -19,6 +19,6 @@
 
 `ptx {{[-o|--only-file]}} {{pad/naar/filter}} {{pad/naar/bestand}}`
 
-- Genereer een permutatie-index met SYSV-stijl gedragingen:
+- Genereer een permutatie-index met gedragingen in SYSV-stijl:
 
 `ptx {{[-G|--traditional]}} {{pad/naar/bestand}}`

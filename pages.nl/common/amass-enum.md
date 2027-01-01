@@ -11,7 +11,7 @@
 
 `amass enum -active -d {{domeinnaam}} -p {{80,443,8080}}`
 
-- Doe een brute force zoekopdracht naar sub[d]omeinen:
+- Doe een bruteforce-zoekopdracht naar sub[d]omeinen:
 
 `amass enum -brute -d {{domeinnaam}}`
 

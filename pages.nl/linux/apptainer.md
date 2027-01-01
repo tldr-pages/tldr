@@ -24,7 +24,7 @@
 
 `apptainer exec {{pad/naar/image.sif}} {{commando}}`
 
-- Voer het standaard runscript van een container uit:
+- Voer het standaardrunscript van een container uit:
 
 `apptainer run {{pad/naar/image.sif}}`
 

@@ -1,6 +1,6 @@
 # gh ruleset
 
-> Beheer GitHub repository-rulesets.
+> Beheer GitHub-repository-rulesets.
 > Meer informatie: <https://cli.github.com/manual/gh_ruleset>.
 
 - Toon alle rulesets voor de huidige repository:

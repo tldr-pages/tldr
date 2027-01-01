@@ -1,6 +1,6 @@
 # mkfs.fat
 
-> Maak een MS-DOS bestandssysteem in een partitie.
+> Maak een MS-DOS-bestandssysteem in een partitie.
 > Meer informatie: <https://manned.org/mkfs.fat>.
 
 - Maak een fat bestandssysteem binnen partitie `Y` op apparaat `X`:

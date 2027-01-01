@@ -4,11 +4,11 @@
 > Sommige subcommando's zoals `commit`, `add`, `branch`, `switch`, `push`, etc. hebben hun eigen documentatie.
 > Meer informatie: <https://git-scm.com/docs/git>.
 
-- Creëer een lege Git repository:
+- Creëer een lege Git-repository:
 
 `git init`
 
-- Kloon een externe Git repository vanaf het internet:
+- Kloon een externe Git-repository vanaf het internet:
 
 `git clone {{https://example.com/repo.git}}`
 

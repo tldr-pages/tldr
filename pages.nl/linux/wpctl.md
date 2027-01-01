@@ -1,7 +1,7 @@
 # wpctl
 
 > Beheer WirePlumber, een sessie- en beleidsbeheerder voor PipeWire.
-> Opmerking: je kunt de speciale naam `@DEFAULT_SINK@` gebruiken in plaats van `id` om de standaard sink te beheren.
+> Opmerking: je kunt de speciale naam `@DEFAULT_SINK@` gebruiken in plaats van `id` om de standaardsink te beheren.
 > Zie ook: `pw-cli`.
 > Meer informatie: <https://pipewire.pages.freedesktop.org/wireplumber/>.
 
@@ -33,6 +33,6 @@
 
 `wpctl set-volume {{[-l|--limit]}} 1 {{sink_id}} {{n}}%-`
 
-- Demp de standaard audio sink of source of hef de demping op (1 is dempen, 0 is opheffen):
+- Demp de standaard-audiosink of -source of hef de demping op (1 is dempen, 0 is opheffen):
 
 `wpctl set-mute @DEFAULT_{{SINK|SOURCE}}@ {{1|0|toggle}}`

@@ -15,6 +15,6 @@
 
 `soffice --pt {{printer_naam}} {{pad/naar/bestand1 pad/naar/bestand2 ...}}`
 
-- Converteer alle `.doc` bestanden in de huidige map naar PDF:
+- Converteer alle `.doc`-bestanden in de huidige map naar PDF:
 
 `soffice --convert-to pdf *.doc`

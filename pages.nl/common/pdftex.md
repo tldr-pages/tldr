@@ -1,13 +1,13 @@
 # pdftex
 
-> Compileer een PDF-document van TeX bronbestanden.
+> Compileer een PDF-document van TeX-bronbestanden.
 > Meer informatie: <https://www.tug.org/applications/pdftex/>.
 
 - Compileer een PDF-document:
 
 `pdftex {{bron.tex}}`
 
-- Compileer een PDF-document naar een specifieke output map:
+- Compileer een PDF-document naar een specifieke outputmap:
 
 `pdftex -output-directory={{pad/naar/map}} {{bron.tex}}`
 

@@ -1,6 +1,6 @@
 # Set-Alias
 
-> PowerShell commando om een alias in te stellen of te wijzigen.
+> PowerShell-commando om een alias in te stellen of te wijzigen.
 > Opmerking: `sal` kan gebruikt worden als een alias voor `Set-Alias`.
 > Meer informatie: <https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/set-alias>.
 

@@ -1,6 +1,6 @@
 # if
 
-> Voert voorwaardelijke verwerking uit in shell-scripts.
+> Voert voorwaardelijke verwerking uit in shellscripts.
 > Zie ook: `test`, `[`.
 > Meer informatie: <https://www.gnu.org/software/bash/manual/bash.html#Conditional-Constructs>.
 

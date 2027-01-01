@@ -1,6 +1,6 @@
 # systemd-firstboot
 
-> Initialiseer basis-systeeminstellingen bij of vóór de eerste keer opstarten van een systeem.
+> Initialiseer basissysteeminstellingen bij of vóór de eerste keer opstarten van een systeem.
 > Meer informatie: <https://www.freedesktop.org/software/systemd/man/latest/systemd-firstboot.html>.
 
 - Werk op de opgegeven map in plaats van de rootmap van het hostsysteem:

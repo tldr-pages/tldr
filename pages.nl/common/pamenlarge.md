@@ -1,6 +1,6 @@
 # pamenlarge
 
-> Vergroot een PAM afbeelding door de pixels te dupliceren.
+> Vergroot een PAM-afbeelding door de pixels te dupliceren.
 > Zie ook: `pbmreduce`, `pamditherbw`, `pbmpscale`.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamenlarge.html>.
 

@@ -1,6 +1,6 @@
 # pio run
 
-> Voer PlatformIO projectdoelen uit.
+> Voer PlatformIO-projectdoelen uit.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/cmd_run.html>.
 
 - Toon alle beschikbare projectdoelen:

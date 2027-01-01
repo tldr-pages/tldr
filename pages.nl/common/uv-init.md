@@ -1,6 +1,6 @@
 # uv init
 
-> Creëer een nieuw Python project.
+> Creëer een nieuw Python-project.
 > Meer informatie: <https://docs.astral.sh/uv/reference/cli/#uv-init>.
 
 - Initialiseer een project in de huidige map:
@@ -15,7 +15,7 @@
 
 `uv init --directory {{pad/naar/map}} {{project_naam}}`
 
-- Creëer een project voor een Python library:
+- Creëer een project voor een Python-library:
 
 `uv init {{[--lib|--library]}} {{project_naam}}`
 

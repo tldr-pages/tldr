@@ -4,7 +4,7 @@
 > Net als `which`, maar zoekt in een Rust-toolchain in plaats van in `$PATH`.
 > Meer informatie: <https://rust-lang.github.io/rustup/>.
 
-- Toon het pad naar het binaire bestand in de standaard-toolchain:
+- Toon het pad naar het binaire bestand in de standaardtoolchain:
 
 `rustup which {{commando}}`
 

@@ -6,6 +6,6 @@
 
 `tldr just.1`
 
-- Bekijk de documentatie voor de V8 JavaScript runtime:
+- Bekijk de documentatie voor de V8 JavaScript-runtime:
 
 `tldr just.js`

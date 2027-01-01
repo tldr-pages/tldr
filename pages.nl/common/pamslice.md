@@ -1,6 +1,6 @@
 # pamslice
 
-> Haal een regel van waarden uit een PAM afbeelding.
+> Haal een regel van waarden uit een PAM-afbeelding.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamslice.html>.
 
 - Toon de waarden van de pixels in de opgegeven rij in een tabel:

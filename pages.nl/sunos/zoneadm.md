@@ -1,6 +1,6 @@
 # zoneadm
 
-> Beheer Oracle Solaris zones.
+> Beheer Oracle Solaris-zones.
 > Meer informatie: <https://docs.oracle.com/cd/E88353_01/html/E72487/zoneadm-8.html>.
 
 - Toon alle zones en hun huidige status:

@@ -1,13 +1,13 @@
 # pio settings
 
-> Bekijk en pas PlatformIO instellingen aan.
+> Bekijk en pas PlatformIO-instellingen aan.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/cmd_settings.html>.
 
-- Toon de namen, waardes en beschrijvingen van alle PlatformIO instellingen:
+- Toon de namen, waardes en beschrijvingen van alle PlatformIO-instellingen:
 
 `pio settings get`
 
-- Toon de naam, waarde en beschrijving van een specifieke PlatformIO instelling:
+- Toon de naam, waarde en beschrijving van een specifieke PlatformIO-instelling:
 
 `pio settings get {{instelling}}`
 

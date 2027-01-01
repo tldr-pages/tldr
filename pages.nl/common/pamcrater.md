@@ -1,6 +1,6 @@
 # pamcrater
 
-> Maak een PAM afbeelding van een kraterterrein.
+> Maak een PAM-afbeelding van een kraterterrein.
 > Zie ook: `pamshadedrelief`, `ppmrelief`.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamcrater.html>.
 

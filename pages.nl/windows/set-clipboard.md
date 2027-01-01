@@ -1,6 +1,6 @@
 # Set-Clipboard
 
-> PowerShell commando om inhoud naar het klembord te kopiëren.
+> PowerShell-commando om inhoud naar het klembord te kopiëren.
 > Opmerking: `scb` kan gebruikt worden als een alias voor `Set-Clipboard`.
 > Meer informatie: <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/set-clipboard>.
 

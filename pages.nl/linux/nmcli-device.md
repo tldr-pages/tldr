@@ -11,7 +11,7 @@
 
 `nmcli {{[d|device]}} {{[w|wifi]}}`
 
-- Verbind met een Wi-Fi netwerk via een gespecificeerd SSID (je wordt gevraagd om een wachtwoord):
+- Verbind met een Wi-Fi-netwerk via een gespecificeerd SSID (je wordt gevraagd om een wachtwoord):
 
 `nmcli {{[d|device]}} {{[w|wifi]}} {{[c|connect]}} {{ssid}} {{[-a|--ask]}}`
 
@@ -19,7 +19,7 @@
 
 `nmcli {{[d|device]}} {{[w|wifi]}} {{[ho|hotspot]}} ifname {{wlan0}} ssid "{{hotspot_ssid}}" password "{{wachtwoord}}"`
 
-- Toon het wachtwoord en de QR-code voor het huidige Wi-Fi netwerk:
+- Toon het wachtwoord en de QR-code voor het huidige Wi-Fi-netwerk:
 
 `nmcli {{[d|device]}} {{[w|wifi]}} {{[s|show-password]}}`
 

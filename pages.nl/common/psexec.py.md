@@ -24,7 +24,7 @@
 
 `psexec.py -hashes {{LM_Hash}}:{{NT_Hash}} {{domein}}/{{gebruikersnaam}}@{{doel}}`
 
-- Gebruik Kerberos verificatie voor het doel:
+- Gebruik Kerberos-verificatie voor het doel:
 
 `psexec.py -k -no-pass {{domein}}/{{gebruikersnaam}}@{{doel}}`
 

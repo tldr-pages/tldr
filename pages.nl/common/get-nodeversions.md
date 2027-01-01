@@ -1,14 +1,14 @@
 # Get-NodeVersions
 
-> Toon geïnstalleerde en beschikbare Node.js versies voor `ps-nvm`.
+> Toon geïnstalleerde en beschikbare Node.js-versies voor `ps-nvm`.
 > Onderdeel van `ps-nvm` en kan alleen uitgevoerd worden in PowerShell.
 > Meer informatie: <https://github.com/aaronpowell/ps-nvm>.
 
-- Toon alle geïnstalleerde Node.js versies:
+- Toon alle geïnstalleerde Node.js-versies:
 
 `Get-NodeVersions`
 
-- Toon alle beschikbare Node.js versies:
+- Toon alle beschikbare Node.js-versies:
 
 `Get-NodeVersions -Remote`
 

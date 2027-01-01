@@ -1,13 +1,13 @@
 # pdflatex
 
-> Compileer een PDF-document van LaTeX bronbestanden.
+> Compileer een PDF-document van LaTeX-bronbestanden.
 > Meer informatie: <https://manned.org/pdflatex>.
 
 - Compileer een PDF-document:
 
 `pdflatex {{bron.tex}}`
 
-- Compileer een PDF-document naar een specifieke output map:
+- Compileer een PDF-document naar een specifieke outputmap:
 
 `pdflatex -output-directory={{pad/naar/map}} {{bron.tex}}`
 

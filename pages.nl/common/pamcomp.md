@@ -1,6 +1,6 @@
 # pamcomp
 
-> Leg twee PAM afbeeldingen over elkaar.
+> Leg twee PAM-afbeeldingen over elkaar.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamcomp.html>.
 
 - Leg twee afbeeldingen over elkaar zodat de bovenlaag delen van de onderlaag blokkeert:

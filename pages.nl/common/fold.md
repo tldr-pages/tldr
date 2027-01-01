@@ -3,7 +3,7 @@
 > Breek elke regel in een invoerbestand af om in een gespecificeerde breedte te passen en toon het in `stdout`.
 > Meer informatie: <https://manned.org/fold.1p>.
 
-- Breek elke regel af op de standaard breedte (80 tekens):
+- Breek elke regel af op de standaardbreedte (80 tekens):
 
 `fold {{pad/naar/bestand}}`
 

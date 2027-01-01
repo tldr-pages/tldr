@@ -1,6 +1,6 @@
 # sh
 
-> Bourne shell, de standaard opdrachttaalinterpreter.
+> Bourne-shell, de standaard opdrachttaalinterpreter.
 > Zie ook: `!`, `^`.
 > Meer informatie: <https://manned.org/sh>.
 

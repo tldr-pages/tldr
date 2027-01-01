@@ -19,7 +19,7 @@
 
 `bun {{[i|install]}} {{[-p|--production]}}`
 
-- Installeer afhankelijkheden precies vanuit het `bun.lockb` lockbestand (bevroren lockbestand):
+- Installeer afhankelijkheden precies vanuit het `bun.lockb`-lockbestand (bevroren lockbestand):
 
 `bun {{[i|install]}} --frozen-lockfile`
 

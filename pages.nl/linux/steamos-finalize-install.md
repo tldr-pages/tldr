@@ -19,6 +19,6 @@
 
 `sudo steamos-finalize-install --roothash {{hash}}`
 
-- Forceer systeem-migratiestappen ongeacht de omgeving:
+- Forceer systeemmigratiestappen ongeacht de omgeving:
 
 `sudo steamos-finalize-install --force`

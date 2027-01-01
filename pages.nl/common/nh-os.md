@@ -7,7 +7,7 @@
 
 `nh os switch {{pad/naar/flake}}`
 
-- Werk alle flake-inputs van de opgegeven NixOS-flakeconfiguratie bij, bouw deze en maak er de standaard bootoptie van:
+- Werk alle flake-inputs van de opgegeven NixOS-flakeconfiguratie bij, bouw deze en maak er de standaardbootoptie van:
 
 `nh os boot {{pad/naar/flake}} {{[-u|--update]}}`
 

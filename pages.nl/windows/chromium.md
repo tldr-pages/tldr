@@ -1,14 +1,14 @@
 # chromium
 
 > Open-source webbrowser die voornamelijk ontwikkeld en onderhouden wordt door Google.
-> Opmerking: mogelijk moet je het `chromium` commando vervangen door jouw gewenste webbrowser, zoals `brave`, `google-chrome`, `microsoft-edge`/`msedge`, `opera` of `vivaldi`.
+> Opmerking: mogelijk moet je het `chromium`-commando vervangen door jouw gewenste webbrowser, zoals `brave`, `google-chrome`, `microsoft-edge`/`msedge`, `opera` of `vivaldi`.
 > Meer informatie: <https://www.chromium.org/developers/how-tos/run-chromium-with-flags/>.
 
 - Open een specifieke URL of bestand:
 
 `chromium {{https://example.com|pad\naar\bestand.html}}`
 
-- Open in incognito modus (gebruik `--inprivate` voor Microsoft Edge):
+- Open in incognito-modus (gebruik `--inprivate` voor Microsoft Edge):
 
 `{{chromium --incognito|msedge --inprivate}} {{example.com}}`
 
@@ -28,10 +28,10 @@
 
 `chromium --user-data-dir {{pad\naar\map}}`
 
-- Open zonder CORS validatie (handig om een API te testen):
+- Open zonder CORS-validatie (handig om een API te testen):
 
 `chromium --user-data-dir {{pad\naar\map}} --disable-web-security`
 
-- Open met een DevTools venster voor elk geopend tabblad:
+- Open met een DevTools-venster voor elk geopend tabblad:
 
 `chromium --auto-open-devtools-for-tabs`

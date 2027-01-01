@@ -1,14 +1,14 @@
 # uv
 
-> Een snelle Python pakket- en projectbeheerder.
+> Een snelle Python-pakket- en projectbeheerder.
 > Sommige subcommando's zoals `tool`, `python`, etc. hebben hun eigen documentatie.
 > Meer informatie: <https://docs.astral.sh/uv/reference/cli/>.
 
-- Creëer een nieuw Python project in de huidige map:
+- Creëer een nieuw Python-project in de huidige map:
 
 `uv init`
 
-- Creëer een nieuw Python project in het opgegeven pad:
+- Creëer een nieuw Python-project in het opgegeven pad:
 
 `uv init {{pad/naar/map}}`
 

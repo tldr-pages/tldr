@@ -23,6 +23,6 @@
 
 `sudo dnf {{[in|install]}} epel-release`
 
-- Voeg Remi's RPM repository toe:
+- Voeg Remi's RPM-repository toe:
 
 `sudo dnf {{[in|install]}} https://rpms.remirepo.net/enterprise/remi-release-{{8}}.rpm`

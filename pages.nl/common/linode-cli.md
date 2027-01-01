@@ -8,7 +8,7 @@
 
 `linode-cli linodes list`
 
-- Bekijk de documentatie voor het beheren van Linode accounts:
+- Bekijk de documentatie voor het beheren van Linode-accounts:
 
 `tldr linode-cli account`
 

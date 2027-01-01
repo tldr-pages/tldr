@@ -23,6 +23,6 @@
 
 `git revert {{[-n|--no-commit]}} {{0c01a9}}..{{9a1743}}`
 
-- Annuleer een Git revert na een merge conflict:
+- Annuleer een Git revert na een mergeconflict:
 
 `git revert --abort`

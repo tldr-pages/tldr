@@ -7,7 +7,7 @@
 
 `git branch {{[-a|--all]}}`
 
-- Toon welke branches een specifieke Git commit in hun geschiedenis hebben:
+- Toon welke branches een specifieke Git-commit in hun geschiedenis hebben:
 
 `git branch {{[-a|--all]}} --contains {{commit_hash}}`
 

@@ -23,7 +23,7 @@
 
 `iostat -w 3 -c 10 disk1`
 
-- Toon met de oude `iostat` weergave. Laat sectoren per seconde zien, overdrachten per seconde, gemiddelde milliseconden per transactie, en CPU-statistieken + belastinggemiddelden uit de standaardweergave:
+- Toon met de oude `iostat`-weergave. Laat sectoren per seconde zien, overdrachten per seconde, gemiddelde milliseconden per transactie, en CPU-statistieken + belastinggemiddelden uit de standaardweergave:
 
 `iostat -o`
 

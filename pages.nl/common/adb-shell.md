@@ -1,6 +1,6 @@
 # adb shell
 
-> Voer shell-opdrachten uit op een aangesloten Android-apparaat of -emulator.
+> Voer shellopdrachten uit op een aangesloten Android-apparaat of -emulator.
 > Meer informatie: <https://developer.android.com/tools/adb>.
 
 - Start een externe interactieve shell op een emulator of apparaat:

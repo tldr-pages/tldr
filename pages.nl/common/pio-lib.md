@@ -1,6 +1,6 @@
 # pio lib
 
-> Beheer PlatformIO bibliotheken.
+> Beheer PlatformIO-bibliotheken.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/pkg/index.html>.
 
 - Toon geïnstalleerde bibliotheken:
@@ -31,6 +31,6 @@
 
 `pio lib uninstall {{bibliotheek}}`
 
-- Toon PlatformIO bibliotheek register statistieken:
+- Toon statistieken van het PlatformIO-bibliotheekregister:
 
 `pio lib stats`

@@ -8,11 +8,11 @@
 
 `sambaPipe.py -so {{pad/naar/bestand.so}} {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 
-- Authenticeer met NTLM hashes in plaats van een wachtwoord:
+- Authenticeer met NTLM-hashes in plaats van een wachtwoord:
 
 `sambaPipe.py -so {{pad/naar/bestand.so}} -hashes {{LM_HASH:NT_HASH}} {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 
-- Gebruik Kerberos verificatie voor het doel:
+- Gebruik Kerberos-verificatie voor het doel:
 
 `sambaPipe.py -so {{pad/naar/bestand.so}} -k -no-pass {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 

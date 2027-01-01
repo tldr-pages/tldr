@@ -16,7 +16,7 @@
 
 `gh issue {{[ls|list]}}`
 
-- Bekijk een issue in de standaard webbrowser:
+- Bekijk een issue in de standaardwebbrowser:
 
 `gh issue view {{[-w|--web]}} {{issue_nummer|url}}`
 
@@ -24,7 +24,7 @@
 
 `gh pr {{[new|create]}}`
 
-- Bekijk een pull request in de standaard webbrowser:
+- Bekijk een pull request in de standaardwebbrowser:
 
 `gh pr view {{[-w|--web]}} {{pr_nummer|url|branch}}`
 

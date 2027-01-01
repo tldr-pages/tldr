@@ -11,6 +11,6 @@
 
 `androguard apkid {{pad/naar/app}}.apk`
 
-- Decompileer Java code van een applicatie:
+- Decompileer Java-code van een applicatie:
 
 `androguard decompile {{pad/naar/app}}.apk --output {{pad/naar/map}}`

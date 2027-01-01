@@ -1,6 +1,6 @@
 # Get-Clipboard
 
-> PowerShell commando om inhoud van het klembord op te halen.
+> PowerShell-commando om inhoud van het klembord op te halen.
 > Opmerking: `gcb` kan gebruikt worden als een alias voor `Get-Clipboard`.
 > Meer informatie: <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-clipboard>.
 

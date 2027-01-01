@@ -33,6 +33,6 @@
 
 `pacman -Qtdq`
 
-- Leeg de hele `pacman` cache:
+- Leeg de hele `pacman`-cache:
 
 `sudo pacman -Scc`

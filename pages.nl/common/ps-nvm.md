@@ -1,29 +1,29 @@
 # ps-nvm
 
-> PowerShell-gebaseerde voorziening voor het beheren van meerdere Node.js versies, geïnspireerd op `nvm`.
+> PowerShell-gebaseerde voorziening voor het beheren van meerdere Node.js-versies, geïnspireerd op `nvm`.
 > Deze tool biedt meerdere commando's die allemaal alleen via PowerShell uitgevoerd kunnen worden.
 > Meer informatie: <https://github.com/aaronpowell/ps-nvm>.
 
-- Bekijk de documentatie voor `Get-NodeInstallLocation`, een tool om de huidige Node.js installatielocatie te verkrijgen:
+- Bekijk de documentatie voor `Get-NodeInstallLocation`, een tool om de huidige Node.js-installatielocatie te verkrijgen:
 
 `tldr get-nodeinstalllocation`
 
-- Bekijk de documentatie voor `Get-NodeVersions`, een tool om alle beschikbare en geïnstalleerde Node.js versies te tonen:
+- Bekijk de documentatie voor `Get-NodeVersions`, een tool om alle beschikbare en geïnstalleerde Node.js-versies te tonen:
 
 `tldr get-nodeversions`
 
-- Bekijk de documentatie voor `Install-NodeVersion`, een tool om Node.js runtime versies te installeren:
+- Bekijk de documentatie voor `Install-NodeVersion`, een tool om Node.js-runtimeversies te installeren:
 
 `tldr install-nodeversion`
 
-- Bekijk de documentatie voor `Remove-NodeVersion`, een tool om een bestaande Node.js versie te deïnstalleren:
+- Bekijk de documentatie voor `Remove-NodeVersion`, een tool om een bestaande Node.js-versie te deïnstalleren:
 
 `tldr remove-nodeversion`
 
-- Bekijk de documentatie voor `Set-NodeInstallLocation`, een tool om de Node.js installatielocatie in te stellen:
+- Bekijk de documentatie voor `Set-NodeInstallLocation`, een tool om de Node.js-installatielocatie in te stellen:
 
 `tldr set-nodeinstalllocation`
 
-- Bekijk de documentatie voor `Set-NodeVersion`, een tool om de standaard versie van Node.js in te stellen:
+- Bekijk de documentatie voor `Set-NodeVersion`, een tool om de standaardversie van Node.js in te stellen:
 
 `tldr set-nodeversion`

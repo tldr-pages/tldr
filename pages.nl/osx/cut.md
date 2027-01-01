@@ -11,7 +11,7 @@
 
 `cut -c 5-10 {{pad/naar/bestand}}`
 
-- Splits elke regel van een bestand op basis van een scheidingsteken in velden ([f]) en toon velden twee en zes (standaard scheidingsteken is `TAB`):
+- Splits elke regel van een bestand op basis van een scheidingsteken in velden ([f]) en toon velden twee en zes (standaardscheidingsteken is `TAB`):
 
 `cut -f 2,6 {{pad/naar/bestand}}`
 

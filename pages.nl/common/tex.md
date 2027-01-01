@@ -1,13 +1,13 @@
 # tex
 
-> Compileer een DVI-document van TeX bronbestanden.
+> Compileer een DVI-document van TeX-bronbestanden.
 > Meer informatie: <https://www.tug.org/begin.html>.
 
 - Compileer een DVI-document:
 
 `tex {{bron.tex}}`
 
-- Compileer een DVI-document naar een specifieke output map:
+- Compileer een DVI-document naar een specifieke outputmap:
 
 `tex -output-directory={{pad/naar/map}} {{bron.tex}}`
 

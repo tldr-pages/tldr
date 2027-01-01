@@ -12,7 +12,7 @@
 
 `apptainer exec {{pad/naar/image.sif}} {{commando}} {{arg1 arg2 ...}}`
 
-- Voer een commando uit met een bind mount van host naar container:
+- Voer een commando uit met een bind-mount van host naar container:
 
 `apptainer exec {{[-B|--bind]}} {{pad/naar/bron}}:{{pad/naar/bestemming}} {{pad/naar/image.sif}} {{commando}}`
 

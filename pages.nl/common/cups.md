@@ -4,7 +4,7 @@
 > Opmerking: CUPS is geen commando, maar een set van commando's.
 > Meer informatie: <https://www.cups.org/index.html>.
 
-- Bekijk de documentatie voor het draaien van de CUPS daemon:
+- Bekijk de documentatie voor het draaien van de CUPS-daemon:
 
 `tldr cupsd`
 

@@ -1,7 +1,7 @@
 # sealert
 
 > Analyseer en leg SELinux AVC-weigeringsberichten uit.
-> Onderdeel van het `setroubleshoot-server` pakket.
+> Onderdeel van het `setroubleshoot-server`-pakket.
 > Zie ook: `audit2why`, `ausearch`, `audit2allow`.
 > Meer informatie: <https://manned.org/sealert>.
 

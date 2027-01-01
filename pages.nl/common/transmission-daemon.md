@@ -4,7 +4,7 @@
 > Zie ook: `transmission`.
 > Meer informatie: <https://manned.org/transmission-daemon>.
 
-- Start een headless `transmission` sessie:
+- Start een headless `transmission`-sessie:
 
 `transmission-daemon`
 
@@ -12,7 +12,7 @@
 
 `transmission-daemon {{[-c|--watch-dir]}} {{pad/naar/map}}`
 
-- Dump daemon-instellingen in JSON formaat:
+- Dump daemon-instellingen in JSON-formaat:
 
 `transmission-daemon {{[-d|--dump-settings]}} >{{pad/naar/bestand.json}}`
 

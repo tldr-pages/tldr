@@ -7,7 +7,7 @@
 
 `npm fund`
 
-- Open de financierings-URL voor een specifiek pakket in de standaard webbrowser:
+- Open de financierings-URL voor een specifiek pakket in de standaardwebbrowser:
 
 `npm fund {{pakket}}`
 

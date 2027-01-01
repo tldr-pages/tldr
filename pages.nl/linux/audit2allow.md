@@ -1,7 +1,7 @@
 # audit2allow
 
 > Genereer SELinux-beleidsregels op basis van auditlogs.
-> Onderdeel van het `policycoreutils-python-utils` pakket.
+> Onderdeel van het `policycoreutils-python-utils`-pakket.
 > Zie ook: `audit2why`, `ausearch`, `semodule`.
 > Meer informatie: <https://manned.org/audit2allow>.
 

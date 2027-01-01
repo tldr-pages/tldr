@@ -16,7 +16,7 @@
 
 `http {{GET|POST|HEAD|PUT|PATCH|DELETE|...}} --proxy {{http|https}}:{{http://localhost:8080|socks5://localhost:9050|...}} {{https://example.com}}`
 
-- Volg eventuele `3xx` redirects en specificeer extra headers in een verzoek:
+- Volg eventuele `3xx`-redirects en specificeer extra headers in een verzoek:
 
 `http {{[-F|--follow]}} {{https://example.com}} {{'User-Agent: Mozilla/5.0' 'Accept-Encoding: gzip'}}`
 

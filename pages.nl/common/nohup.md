@@ -11,7 +11,7 @@
 
 `nohup {{commando}} {{argument1 argument2 ...}} &`
 
-- Voer een shell-script uit dat kan doorgaan na het sluiten van de terminal:
+- Voer een shellscript uit dat kan doorgaan na het sluiten van de terminal:
 
 `nohup {{pad/naar/script.sh}} &`
 

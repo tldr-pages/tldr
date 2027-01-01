@@ -16,6 +16,6 @@
 
 `pngtopam {{[-m|-mix]}} {{[-ba|-background]}} {{kleur}} {{pad/naar/afbeelding.png}} >{{pad/naar/uitvoer.pam}}`
 
-- Schrijf tEXt chunks gevonden in de invoerafbeelding naar het gespecificeerde tekstbestand:
+- Schrijf tEXt-chunks gevonden in de invoerafbeelding naar het gespecificeerde tekstbestand:
 
 `pngtopam {{[-te|-text]}} {{pad/naar/bestand.txt}} {{pad/naar/afbeelding.png}} >{{pad/naar/uitvoer.pam}}`

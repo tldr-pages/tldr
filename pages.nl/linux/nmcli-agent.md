@@ -7,10 +7,10 @@
 
 `nmcli {{[a|agent]}} {{[s|secret]}}`
 
-- Registreer `nmcli` als een polkit agent en luister naar autorisatieverzoeken:
+- Registreer `nmcli` als een polkit-agent en luister naar autorisatieverzoeken:
 
 `nmcli {{[a|agent]}} {{[p|polkit]}}`
 
-- Registreer `nmcli` als een secret agent en als een polkit agent:
+- Registreer `nmcli` als een secret agent en als een polkit-agent:
 
 `nmcli {{[a|agent]}} {{[a|all]}}`

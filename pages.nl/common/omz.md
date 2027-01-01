@@ -1,6 +1,6 @@
 # omz
 
-> Oh My Zsh command-line hulpprogramma.
+> Oh My Zsh command-line-hulpprogramma.
 > Meer informatie: <https://github.com/ohmyzsh/ohmyzsh>.
 
 - Update Oh My Zsh:

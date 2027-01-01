@@ -1,6 +1,6 @@
 # xbps-remove
 
-> XBPS hulpprogramma voor het verwijderen van pakketten.
+> XBPS-hulpprogramma voor het verwijderen van pakketten.
 > Zie ook: `xbps`.
 > Meer informatie: <https://manned.org/xbps-remove>.
 

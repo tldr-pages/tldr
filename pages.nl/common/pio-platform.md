@@ -1,6 +1,6 @@
 # pio platform
 
-> Beheer PlatformIO ontwikkelplatformen.
+> Beheer PlatformIO-ontwikkelplatformen.
 > Meer informatie: <https://docs.platformio.org/en/latest/platforms/index.html>.
 
 - Toon alle geïnstalleerde ontwikkelplatformen:

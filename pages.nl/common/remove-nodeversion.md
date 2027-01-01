@@ -1,14 +1,14 @@
 # Remove-NodeVersion
 
-> Deïnstalleer Node.js runtime versies voor `ps-nvm`.
+> Deïnstalleer Node.js-runtimeversies voor `ps-nvm`.
 > Onderdeel van `ps-nvm` en kan alleen uitgevoerd worden in PowerShell.
 > Meer informatie: <https://github.com/aaronpowell/ps-nvm>.
 
-- Deïnstalleer een gegeven Node.js versie:
+- Deïnstalleer een gegeven Node.js-versie:
 
 `Remove-NodeVersion {{node_versie}}`
 
-- Deïnstalleer meerdere Node.js versies:
+- Deïnstalleer meerdere Node.js-versies:
 
 `Remove-NodeVersion {{node_versie1 , node_versie2 , ...}}`
 
