@@ -1,7 +1,7 @@
 # systemctl mask
 
 > 유닛을 `/dev/null`에 연결하여 시작할 수 없도록 완전히 차단.
-> 관련 항목: `systemctl revert`.
+> 관련 항목: `systemctl unmask`.
 > 더 많은 정보: <https://www.freedesktop.org/software/systemd/man/latest/systemctl.html#mask%20UNIT%E2%80%A6>.
 
 - 서비스 마스킹:

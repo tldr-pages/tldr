@@ -1,7 +1,7 @@
 # woodpecker-cli
 
 > Woodpecker CI 서버를 관리, 설정 및 검사하고 워크플로를 로컬에서 실행.
-> 더 많은 정보: <https://woodpecker-ci.org/docs/cli>.
+> 더 많은 정보: <https://woodpecker-ci.org/docs/cli/reference>.
 
 - 현재 프로젝트의 모든 워크플로 린트:
 

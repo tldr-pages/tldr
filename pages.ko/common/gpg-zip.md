@@ -1,7 +1,7 @@
 # gpg-zip
 
 > GPG를 사용하여 아카이브의 파일과 디렉터리를 암호화.
-> 더 많은 정보: <https://www.gnupg.org/documentation/manuals/gnupg/gpg_002dzip.html>.
+> 더 많은 정보: <https://manned.org/gpg-zip>.
 
 - 비밀번호 문구를 사용하여 디렉터리를 `archive.gpg`로 암호화:
 
