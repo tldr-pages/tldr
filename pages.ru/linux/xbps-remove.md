@@ -1,6 +1,6 @@
-# xbps-install
+# xbps-remove
 
-> XBPS утилита по удалению пакетов.
+> Утилита XBPS по удалению пакетов.
 > Смотрите также: `xbps`.
 > Больше информации: <https://manned.org/xbps-remove>.
 
