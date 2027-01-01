@@ -1,7 +1,7 @@
 # interdiff
 
 > 두 개의 diff 파일 간 차이를 비교하는 도구.
-> 더 많은 정보: <https://sourceforge.net/directory/software-development/>.
+> 더 많은 정보: <https://manned.org/interdiff>.
 
 - diff 파일 비교:
 

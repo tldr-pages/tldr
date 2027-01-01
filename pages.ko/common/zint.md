@@ -1,7 +1,7 @@
 # zint
 
 > 바코드 및 QR 코드를 생성.
-> 더 많은 정보: <https://www.zint.org.uk/manual/chapter/4>.
+> 더 많은 정보: <https://zint.org.uk/manual/chapter/4/>.
 
 - 바코드를 생성하고 저장:
 

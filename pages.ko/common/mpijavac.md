@@ -2,7 +2,7 @@
 
 > Open MPI용 Java 컴파일러 래퍼.
 > 관련 항목: `mpirun`.
-> 더 많은 정보: <https://docs.open-mpi.org/en/main/features/java.html#building-java-mpi-applications>.
+> 더 많은 정보: <https://docs.open-mpi.org/en/v5.0.x/features/java.html#building-java-mpi-applications>.
 
 - Java 소스 파일 컴파일:
 
