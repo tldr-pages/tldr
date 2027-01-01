@@ -22,7 +22,7 @@
 
 - Überprüfe ein bestimmtes Skript auf Syntaxfehler:
 
-`fish {{[-N|--no-execute]}} {{pfad/zu/skript.fish}}`
+`fish {{[-n|--no-execute]}} {{pfad/zu/skript.fish}}`
 
 - Starte eine private, interaktive Shell-Sitzung, in der fish weder auf die Shell-History zugreift, noch diese verändert:
 

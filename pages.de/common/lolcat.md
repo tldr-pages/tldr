@@ -13,8 +13,8 @@
 
 - Gib den Inhalt einer Datei in animierten Regenbogenfarben in der Konsole aus:
 
-`lolcat -a {{pfad/zu/datei}}`
+`lolcat {{[-a|--animate]}} {{pfad/zu/datei}}`
 
 - Gib den Inhalt einer Datei in 24-bit (truecolor) Regenbogenfarben in der Konsole aus:
 
-`lolcat -t {{pfad/zu/datei}}`
+`lolcat {{[-t|--truecolor]}} {{pfad/zu/datei}}`

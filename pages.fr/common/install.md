@@ -10,16 +10,16 @@
 
 - Copie des fichiers vers une destination en mettant à jour leur propriétaire :
 
-`install --owner {{utilisateur}} {{chemin/fichier/source}} {{chemin/repertoire/destination}}`
+`install {{[-o|--owner]}} {{utilisateur}} {{chemin/fichier/source}} {{chemin/repertoire/destination}}`
 
 - Copie des fichiers vers une destination en mettant à jour leur groupe d'appartenance :
 
-`install --group {{utilisateur}} {{chemin/fichier/source}} {{chemin/repertoire/destination}}`
+`install {{[-g|--group]}} {{utilisateur}} {{chemin/fichier/source}} {{chemin/repertoire/destination}}`
 
 - Copie des fichiers vers une destination en mettant à jour leur mode :
 
-`install --mode {{+x}} {{chemin/fichier/source}} {{chemin/repertoire/destination}}`
+`install {{[-m|--mode]}} {{+x}} {{chemin/fichier/source}} {{chemin/repertoire/destination}}`
 
 - Copie des fichiers en mettant à jour leur dates d'accès et de modification à partir de leurs sources respectives :
 
-`install --preserve-timestamps {{chemin/fichier/source}} {{chemin/repertoire/destination}}`
+`install {{[-p|--preserve-timestamps]}} {{chemin/fichier/source}} {{chemin/repertoire/destination}}`

@@ -6,11 +6,11 @@
 
 - 특정 버전의 Node.js를 설치:
 
-`fnm install {{노드_버전}}`
+`fnm {{[i|install]}} {{노드_버전}}`
 
 - 사용 가능한 모든 Node.js 버전을 나열하고 기본 버전을 강조 표시:
 
-`fnm list`
+`fnm {{[ls|list]}}`
 
 - 현재 쉘에서 특정 버전의 Node.js를 사용:
 
@@ -22,4 +22,4 @@
 
 - 지정된 Node.js 버전을 제거:
 
-`fnm uninstall {{노드_버전}}`
+`fnm {{[uni|uninstall]}} {{노드_버전}}`
