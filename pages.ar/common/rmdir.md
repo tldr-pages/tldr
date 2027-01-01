@@ -10,4 +10,4 @@
 
 - إزالة أدلة متداخلة محددة بشكل متكرر:
 
-`rmdir -p {{path/to/directory1 path/to/directory2 ...}}`
+`rmdir {{[-p|--parents]}} {{path/to/directory1 path/to/directory2 ...}}`

@@ -14,7 +14,7 @@
 
 - Compila com informações de depuração:
 
-`rustc -g {{caminho/para/arquivo.rs}}`
+`rustc {{[-g|--codegen debuginfo=2]}} {{caminho/para/arquivo.rs}}`
 
 - Explica uma mensagem de erro:
 

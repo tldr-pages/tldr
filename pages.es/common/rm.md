@@ -10,16 +10,16 @@
 
 - Elimina archivos específicos ignorando los que no existen:
 
-`rm -f {{ruta/al/archivo1 ruta/al/archivo2 ...}}`
+`rm {{[-f|--force]}} {{ruta/al/archivo1 ruta/al/archivo2 ...}}`
 
 - Elimina varios archivos de forma interactiva, solicitando confirmación antes de eliminar cada archivo:
 
-`rm -i {{ruta/al/archivo1 ruta/al/archivo2 ...}}`
+`rm {{[-i|--interactive]}} {{ruta/al/archivo1 ruta/al/archivo2 ...}}`
 
 - Elimina archivos, imprimiendo un mensaje por cada archivo eliminado:
 
-`rm -v {{ruta/al/archivo1 ruta/al/archivo2 ...}}`
+`rm {{[-v|--verbose]}} {{ruta/al/archivo1 ruta/al/archivo2 ...}}`
 
 - Elimina, de forma recursiva, archivos y directorios:
 
-`rm -r {{ruta/al/directorio1 ruta/al/directorio2 ...}}`
+`rm {{[-r|--recursive]}} {{ruta/al/directorio1 ruta/al/directorio2 ...}}`

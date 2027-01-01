@@ -9,4 +9,4 @@
 
 - ສະແດງຊື່ directory ທີ່ເຮັດວຽກຢູ່ໂດຍບໍ່ລວມ symlinks:
 
-`pwd -P`
+`pwd {{[-P|--physical]}}`
