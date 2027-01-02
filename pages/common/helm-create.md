@@ -13,4 +13,4 @@
 
 - Create a Helm chart using a custom starter:
 
-`helm create {{chart_name}} {{[-p|--starter]}} {{/absolute/path/to/starter}}`
+`helm create {{chart_name}} {{[-p|--starter]}} /{{path/to/starter}}`
