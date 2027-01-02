@@ -28,3 +28,11 @@
 - Display more detailed information about matched rules:
 
 `sesearch --allow {{[-t|--target]}} {{type_name}} {{[-v|--verbose]}}`
+
+- Search for dontaudit rules affecting a source type:
+
+`sesearch --dontaudit {{[-s|--source]}} {{source_type}}`
+
+- Find allow rules conditioned on a Boolean (in either branch):
+
+`sesearch --allow {{[-b|--bool]}} {{boolean_name}}`
