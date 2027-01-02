@@ -318,6 +318,12 @@ The templates can be changed when necessary.
 
 ---
 
+### ka
+
+Not translated yet.
+
+---
+
 ### ko
 
 ```markdown
