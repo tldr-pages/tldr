@@ -12,9 +12,9 @@
 
 `copy {{path\to\source_file}} {{path\to\target_directory}}`
 
-- Copy multiple files to a directory:
+- Concatenate multiple files into a single file in [b]inary mode:
 
-`copy {{path\to\file1 path\to\file2 ...}} {{path\to\target_directory}}`
+`copy /b {{path\to\file1}} + {{path\to\file2}} {{path\to\target_file}}`
 
 - Copy all files from one directory to another directory:
 
