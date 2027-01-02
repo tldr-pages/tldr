@@ -9,7 +9,7 @@
 
 - Open the homepage of a specific repository in the default web browser:
 
-`gh browse {{owner}}/{{repository}}`
+`gh browse {{[-R|--repo]}} {{owner}}/{{repository}}`
 
 - Open the settings page of the current repository in the default web browser:
 
@@ -31,6 +31,6 @@
 
 `gh browse {{path/to/file_or_directory}}`
 
-- Print the destination URL without open the web browser:
+- Print the destination URL without opening the web browser:
 
 `gh browse {{[-n|--no-browser]}}`
