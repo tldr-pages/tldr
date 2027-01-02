@@ -17,12 +17,12 @@
 
 - SHA224 체크섬과 파일 이름 목록이 포함된 파일을 읽어 모든 파일이 일치하는지 검증:
 
-`sha224sum --check {{경로/대상/파일.sha224}}`
+`sha224sum {{[-c|--check]}} {{경로/대상/파일.sha224}}`
 
 - 누락된 파일 또는 검증 실패 시에만 메시지 표시:
 
-`sha224sum --check --quiet {{경로/대상/파일.sha224}}`
+`sha224sum {{[-c|--check]}} --quiet {{경로/대상/파일.sha224}}`
 
 - 누락된 파일은 무시하고 검증 실패 시에만 메시지 표시:
 
-`sha224sum --ignore-missing --check --quiet {{경로/대상/파일.sha224}}`
+`sha224sum --ignore-missing {{[-c|--check]}} --quiet {{경로/대상/파일.sha224}}`

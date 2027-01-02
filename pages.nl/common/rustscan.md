@@ -21,7 +21,7 @@
 
 `rustscan {{[-r|--range]}} {{start}}-{{einde}} {{[-a|--addresses]}} {{adres}}`
 
-- Roep `nmap`-functionaliteiten aan (Nmap's OS-detectie en standaardscripts):
+- Roep `nmap`-functionaliteiten aan (Nmaps OS-detectie en standaardscripts):
 
 `rustscan {{[-a|--addresses]}} {{adres}} -- -O {{[-sC|--script=default]}}`
 

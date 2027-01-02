@@ -1,7 +1,7 @@
 # cpdf
 
 > PDF 파일 조작.
-> 더 많은 정보: <https://www.coherentpdf.com/cpdfmanual/cpdfmanual.html>.
+> 더 많은 정보: <https://www.coherentpdf.com/cpdfmanual/>.
 
 - 소스 문서에서 1, 2, 3 및 6페이지를 선택하고 이를 대상 문서에 작성:
 

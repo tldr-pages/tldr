@@ -6,7 +6,7 @@
 > Sommige subcommando's zoals `OutlookCalendarCheckTask`, `ExpertExperienceAdminTask`, etc. hebben hun eigen gebruiksdocumentatie.
 > Meer informatie: <https://learn.microsoft.com/troubleshoot/microsoft-365/admin/miscellaneous/get-help-command-line-overview>.
 
-- Bekijk de documentatie voor PowerShell's `Get-Help`-commando:
+- Bekijk de documentatie voor PowerShells `Get-Help`-commando:
 
 `tldr get-help`
 

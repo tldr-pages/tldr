@@ -8,25 +8,25 @@
 
 `borg init {{[-e|--encryption]}} {{repokey|keyfile|none|...}} {{jalan/menuju/direktori_repo}}`
 
-- Cadangkan suatu direktori ke dalam repositori dengan nama arsip "Senin":
+- Cadangkan suatu direktori ke dalam repositori dengan nama arsip "Monday":
 
-`borg create --progress {{jalan/menuju/direktori_repo}}::{{Senin}} {{jalan/menuju/direktori_sumber}}`
+`borg create --progress {{jalan/menuju/direktori_repo}}::Monday {{jalan/menuju/direktori_sumber}}`
 
 - Tampilkan daftar seluruh arsip yang dikelola dalam suatu repositori:
 
 `borg list {{jalan/menuju/direktori_repo}}`
 
-- Ekstrak isi suatu direktori dalam arsip "Senin" dalam suatu repositori jarak jauh, kecuali seluruh berkas bernama `*.ext`:
+- Ekstrak isi suatu direktori dalam arsip "Monday" dalam suatu repositori jarak jauh, kecuali seluruh berkas bernama `*.ext`:
 
-`borg extract {{pengguna}}@{{host}}:{{jalan/menuju/direktori_repo}}::{{Senin}} {{jalan/menuju/direktori_target}} --exclude '{{*.ext}}'`
+`borg extract {{pengguna}}@{{host}}:{{jalan/menuju/direktori_repo}}::Monday {{jalan/menuju/direktori_target}} --exclude '*.ext'`
 
 - Pangkas suatu repositori dengan membuang kumpulan arsip yang dibuat lebih dari 7 hari lalu, dengan menampilkan daftar perubahannya:
 
-`borg prune --keep-within {{7d}} --list {{jalan/menuju/direktori_repo}}`
+`borg prune --keep-within 7d --list {{jalan/menuju/direktori_repo}}`
 
 - Muat suatu repositori sebagai sistem penyimpanan FUSE:
 
-`borg mount {{jalan/menuju/direktori_repo}}::{{Senin}} {{jalan/menuju/titik_muat}}`
+`borg mount {{jalan/menuju/direktori_repo}}::{{Monday}} {{jalan/menuju/titik_muat}}`
 
 - Tampilkan informasi bantuan mengenai pembuatan arsip:
 

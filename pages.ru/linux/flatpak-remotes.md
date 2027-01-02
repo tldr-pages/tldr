@@ -1,7 +1,7 @@
 # flatpak remotes
 
 > Выводить список удалённых репозиториев, настроенных для Flatpak.
-> Смотрите также: `flatpak`, `flatpak-remote-info`.
+> Смотрите также: `flatpak remote-info`.
 > Больше информации: <https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-remotes>.
 
 - Вывести список настроенных удалённых репозиториев как для пользовательских, так и для системных установок:

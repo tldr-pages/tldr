@@ -5,20 +5,20 @@
 
 - Оновити всі встановлені пакети:
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
 - Встановити пакет:
 
-`pkg install {{пакет}}`
+`pkg {{[i|install]}} {{пакет}}`
 
 - Видалити пакет:
 
-`pkg uninstall {{пакет}}`
+`pkg {{[un|uninstall]}} {{пакет}}`
 
 - Перевстановити пакет:
 
-`pkg reinstall {{пакет}}`
+`pkg {{[rei|reinstall]}} {{пакет}}`
 
 - Пошук пакету:
 
-`pkg search {{пакет}}`
+`pkg {{[se|search]}} {{пакет}}`

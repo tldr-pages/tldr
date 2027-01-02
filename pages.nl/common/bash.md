@@ -1,6 +1,6 @@
 # bash
 
-> Bourne-Again SHell, `sh`-ondersteunende commandoregel-interpreteerder.
+> Bourne-Again SHell, `sh`-ondersteunende commandoregelinterpreter.
 > Zie ook: `zsh`, `!`.
 > Meer informatie: <https://www.gnu.org/software/bash/manual/bash.html#Invoking-Bash>.
 

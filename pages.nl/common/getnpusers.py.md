@@ -8,7 +8,7 @@
 
 `GetNPUsers.py {{domein}}/ -usersfile {{pad/naar/gebruikerslijst}} -dc-ip {{domain_controller_ip}} -no-pass`
 
-- Voer AS-REP roasting uit en dump kraakbare hashes voor offline kraking:
+- Voer AS-REP roasting uit en dump kraakbare hashes voor offline kraken:
 
 `GetNPUsers.py {{domein}}/ -usersfile {{pad/naar/gebruikerslijst}} -dc-ip {{domain_controller_ip}} -no-pass -request`
 

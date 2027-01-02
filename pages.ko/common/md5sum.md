@@ -17,12 +17,12 @@
 
 - MD5 합 및 파일 이름이 포함된 파일을 읽고 모든 파일이 일치하는지 확인:
 
-`md5sum --check {{경로/대상/파일.md5}}`
+`md5sum {{[-c|--check]}} {{경로/대상/파일.md5}}`
 
 - 누락된 파일이나 확인 실패 시 메시지만 표시:
 
-`md5sum --check --quiet {{경로/대상/파일.md5}}`
+`md5sum {{[-c|--check]}} --quiet {{경로/대상/파일.md5}}`
 
 - 누락된 파일은 무시하고 확인 실패 시 메시지만 표시:
 
-`md5sum --ignore-missing --check --quiet {{경로/대상/파일.md5}}`
+`md5sum --ignore-missing {{[-c|--check]}} --quiet {{경로/대상/파일.md5}}`

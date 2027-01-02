@@ -9,8 +9,8 @@
 
 - 활성 창의 스크린샷 캡처:
 
-`spectacle --activewindow`
+`spectacle {{[-a|--activewindow]}}`
 
 - 특정 영역의 스크린샷 캡처:
 
-`spectacle --region`
+`spectacle {{[-r|--region]}}`

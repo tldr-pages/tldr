@@ -10,7 +10,7 @@
 
 - Configure Meld comme outil de comparaison par défaut :
 
-`git config --global diff.tool "{{meld}}"`
+`git config --global diff.tool "meld"`
 
 - Utilise l'outil de comparaison par défaut pour afficher les fichiers modifiés :
 

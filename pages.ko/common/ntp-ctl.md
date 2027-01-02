@@ -1,7 +1,7 @@
 # ntp-ctl
 
 > `ntpd-rs` 데몬을 관리하는 클라이언트.
-> 더 많은 정보: <https://docs.ntpd-rs.pendulum-project.org/man/ntp-ctl.8/>.
+> 더 많은 정보: <https://docs.ntpd-rs.pendulum-project.org/latest/man/ntp-ctl.8/>.
 
 - 현재 NTP 데몬의 상태 정보 표시:
 

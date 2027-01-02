@@ -7,7 +7,7 @@
 
 `stat {{pad/naar/bestand}}`
 
-- Toon bestandseigenschappen uitgebreid (meer vergelijkbaar met Linux's `stat`):
+- Toon bestandseigenschappen uitgebreid (meer vergelijkbaar met Linux' `stat`):
 
 `stat -x {{pad/naar/bestand}}`
 

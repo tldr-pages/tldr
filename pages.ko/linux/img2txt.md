@@ -5,20 +5,20 @@
 
 - 출력 열 수를 특정 값으로 설정:
 
-`img2txt --width={{10}}`
+`img2txt {{[-W|--width]}} {{10}} {{경로/대상/이미지}}`
 
 - 출력 행 수를 특정 값으로 설정:
 
-`img2txt --height={{5}}`
+`img2txt {{[-H|--height]}} {{5}} {{경로/대상/이미지}}`
 
 - 출력 글꼴 너비를 특정 값으로 설정:
 
-`img2txt --font-width={{12}}`
+`img2txt {{[-x|--font-width]}} {{12}} {{경로/대상/이미지}}`
 
 - 출력 글꼴 높이를 특정 값으로 설정:
 
-`img2txt --font-height={{14}}`
+`img2txt {{[-y|--font-height]}} {{14}} {{경로/대상/이미지}}`
 
 - 이미지 밝기를 특정 값으로 설정:
 
-`img2txt --brightness={{2}}`
+`img2txt {{[-b|--brightness]}} {{2}} {{경로/대상/이미지}}`

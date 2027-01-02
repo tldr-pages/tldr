@@ -1,7 +1,7 @@
 # surfraw
 
 > Zoek in verschillende webzoekmachines.
-> Bestaat uit een verzameling elvi's, die allemaal weten hoe ze een website moeten doorzoeken.
+> Bestaat uit een verzameling elvi, die allemaal weten hoe ze een website moeten doorzoeken.
 > Meer informatie: <https://manned.org/surfraw>.
 
 - Toon de ondersteunde websitezoekscripts (elvi):

@@ -18,7 +18,7 @@
 
 - Ajoute l'utilisateur à des groupes supplémentaires (attention à l'omission d'espaces) :
 
-`sudo usermod {{[-a|--append]}} {{[-G|--groups]}} {{groupe1,groupe2,...}} {{nom_utilisateur}}`
+`sudo usermod {{[-aG|--append --groups]}} {{groupe1,groupe2,...}} {{nom_utilisateur}}`
 
 - Change le répertoire personnel d'un utilisateur et déplace ses fichiers vers celui-ci :
 

@@ -5,7 +5,7 @@
 
 - Affiche l'appareil par défaut :
 
-`eject -d`
+`eject {{[-d|--default]}}`
 
 - Éjecte l'appareil par défaut :
 
@@ -17,16 +17,16 @@
 
 - Bascule le support d'appareil en mode ouvert ou fermé :
 
-`eject -T {{/dev/cdrom}}`
+`eject {{[-T|--traytoggle]}} {{/dev/cdrom}}`
 
 - Éjecte un CD :
 
-`eject -r {{/dev/cdrom}}`
+`eject {{[-r|--cdrom]}} {{/dev/cdrom}}`
 
 - Éjecte une disquette :
 
-`eject -f {{/mnt/disquette}}`
+`eject {{[-f|--floppy]}} {{/mnt/disquette}}`
 
 - Éjecte une bande magnétique :
 
-`eject -q {{/mnt/bande}}`
+`eject {{[-q|--tape]}} {{/mnt/bande}}`

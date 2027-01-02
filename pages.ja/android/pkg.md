@@ -5,20 +5,20 @@
 
 - すべてのインストールされたパッケージをアップグレードします:
 
-`pkg upgrade`
+`pkg {{[up|upgrade]}}`
 
 - パッケージをインストールします:
 
-`pkg install {{package}}`
+`pkg {{[i|install]}} {{package}}`
 
 - パッケージをアンインストールします:
 
-`pkg uninstall {{package}}`
+`pkg {{[un|uninstall]}} {{package}}`
 
 - パッケージを再インストールします:
 
-`pkg reinstall {{package}}`
+`pkg {{[rei|reinstall]}} {{package}}`
 
 - パッケージを検索します:
 
-`pkg search {{package}}`
+`pkg {{[se|search]}} {{package}}`

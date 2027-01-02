@@ -1,16 +1,15 @@
 # fnm
 
 > Gerenciador de versão Node.js rápido.
-> Instale, Desinstale ou alterne entre as versões do Node.js.
 > Mais informações: <https://github.com/Schniz/fnm/blob/master/docs/commands.md>.
 
 - Instala uma versão específica do Node.js:
 
-`fnm install {{versão_do_node}}`
+`fnm {{[i|install]}} {{versão_do_node}}`
 
 - Lista todas as versões disponíveis do Node.js e destaca a padrão:
 
-`fnm list`
+`fnm {{[ls|list]}}`
 
 - Usa uma versão específica do Node.js no shell atual:
 
@@ -22,4 +21,4 @@
 
 - Desinstala uma determinada versão do Node.js:
 
-`fnm uninstall {{versão_do_node}}`
+`fnm {{[uni|uninstall]}} {{versão_do_node}}`

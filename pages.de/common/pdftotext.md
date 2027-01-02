@@ -3,22 +3,22 @@
 > Konvertiere PDF Dateien zum plain text Format.
 > Weitere Informationen: <https://www.xpdfreader.com/pdftotext-man.html>.
 
-- Konvertiere `datei.pdf` zu plain text und gib sie über die Standardausgabe aus:
+- Konvertiere eine PDF-Datei zu plain text und gib sie über die Standardausgabe aus:
 
-`pdftotext {{datei.pdf}} -`
+`pdftotext {{pfad/zu/datei.pdf}} -`
 
-- Konvertiere `datei.pdf` zu plain text und speichere sie als `datei.txt`:
+- Konvertiere eine PDF-Datei zu plain text und speichere sie als `.txt`-Datei mit demselben Namen:
 
-`pdftotext {{datei.pdf}}`
+`pdftotext {{pfad/zu/datei.pdf}}`
 
-- Konvertiere `datei.pdf` zu plain text und erhalte das Layout:
+- Konvertiere eine PDF-Datei zu plain text und erhalte das Layout:
 
-`pdftotext -layout {{datei.pdf}}`
+`pdftotext -layout {{pfad/zu/datei.pdf}}`
 
-- Konvertiere `quelldatei.pdf` zu plain text und speichere sie als `zieldatei.txt`:
+- Konvertiere eine PDF-Datei zu plain text und speichere sie in einer bestimmten Datei:
 
-`pdftotext {{quelldatei.pdf}} {{zieldatei.txt}}`
+`pdftotext {{pfad/zu/quelldatei.pdf}} {{pfad/zu/zieldatei.txt}}`
 
-- Konvertiere Seite 2, 3 und 4 von `quelldatei.pdf` zu plain text und speichere sie als `zieldatei.txt`:
+- Konvertiere Seite 2, 3 und 4 einer PDF-Datei zu plain text und speichere sie in einer bestimmten Datei:
 
-`pdftotext -f {{2}} -l {{4}} {{quelldatei.pdf}} {{zieldatei.txt}}`
+`pdftotext -f 2 -l 4 {{pfad/zu/quelldatei.pdf}} {{pfad/zu/zieldatei.txt}}`

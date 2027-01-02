@@ -25,4 +25,4 @@
 
 - Ejecuta un guión llamado `test`:
 
-`npm test`
+`npm {{[t|test]}}`

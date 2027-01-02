@@ -29,4 +29,4 @@
 
 - Ordena los procesos por consumo de memoria:
 
-`ps --sort size`
+`ps {{[k|--sort]}} size`

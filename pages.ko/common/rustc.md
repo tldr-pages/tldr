@@ -14,7 +14,7 @@
 
 - 디버깅 정보 포함하여 컴파일:
 
-`rustc -g {{경로/대상/main.rs}}`
+`rustc {{[-g|--codegen debuginfo=2]}} {{경로/대상/main.rs}}`
 
 - 오류 메시지 설명:
 

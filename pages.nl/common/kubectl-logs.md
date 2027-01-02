@@ -29,4 +29,4 @@
 
 - Toon alle podlogs van een opgegeven deployment:
 
-`kubectl logs {{[deploy|deployment]}}/{{deploymentnaam}}`
+`kubectl logs {{[deploy|deployment]}}/{{deploymentnaam}} --all-pods`

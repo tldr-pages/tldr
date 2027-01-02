@@ -25,4 +25,4 @@
 
 - `test`라는 이름의 스크립트 실행:
 
-`npm test`
+`npm {{[t|test]}}`

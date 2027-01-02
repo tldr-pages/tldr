@@ -9,7 +9,7 @@
 
 - Führe ein gegebenes Skript aus:
 
-`{{cat pfad/zu/datei.json}} | jq --from-file {{pfad/zu/skript.jq}}`
+`{{cat pfad/zu/datei.json}} | jq {{[-f|--from-file]}} {{pfad/zu/skript.jq}}`
 
 - Übergib bestimmte Argumente:
 

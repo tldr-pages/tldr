@@ -17,8 +17,8 @@
 
 - Lit un fichier de sommes et de noms de fichiers BLAKE3 et vérifie que tous les fichiers ont des sommes de contrôle correspondantes :
 
-`b3sum --check {{chemin/vers/fichier.b3}}`
+`b3sum {{[-c|--check]}} {{chemin/vers/fichier.b3}}`
 
 - N'affiche un message que pour les fichiers manquants ou en cas d'échec de la vérification :
 
-`b3sum --check --quiet {{chemin/vers/fichier.b3}}`
+`b3sum {{[-c|--check]}} --quiet {{chemin/vers/fichier.b3}}`

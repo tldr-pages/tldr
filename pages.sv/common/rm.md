@@ -10,12 +10,12 @@
 
 - Interaktivt ta bort flera filer, genom att fråga om borttagning för varje fil:
 
-`rm -i {{fil(er)}}`
+`rm {{[-i|--interactive]}} {{fil(er)}}`
 
 - Ta bort filer och visa ett meddelande för varje borttagning:
 
-`rm -v {{sökväg/till/mapp/*}}`
+`rm {{[-v|--verbose]}} {{sökväg/till/mapp/*}}`
 
 - Rekursivt ta bort en mapp och dess undermappar:
 
-`rm -r {{sökväg/till/mapp}}`
+`rm {{[-r|--recursive]}} {{sökväg/till/mapp}}`

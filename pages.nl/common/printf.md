@@ -16,7 +16,7 @@
 
 `printf "{{\e[1;34m%.3d\e[0m\n}}" {{42}}`
 
-- Toon een drijvend-komma getal met het Unicode euroteken:
+- Toon een drijvendekommagetal met het Unicode-euroteken:
 
 `printf "{{\u20AC %.2f\n}}" {{123.4}}`
 

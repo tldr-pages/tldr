@@ -17,7 +17,7 @@
 
 - 고객 생성:
 
-`stripe customers create --email="{{테스트@example.com}}" --name="{{Jenny Rosen}}"`
+`stripe customers create --email "{{테스트@example.com}}" --name "{{Jenny Rosen}}"`
 
 - JSON으로 출력:
 
