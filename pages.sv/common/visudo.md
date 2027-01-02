@@ -10,3 +10,7 @@
 - Sök fel i sudoers-filen:
 
 `sudo visudo {{[-c|--check]}}`
+
+- Visa versionen:
+
+`visudo {{[-V|--version]}}`
