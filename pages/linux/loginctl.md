@@ -1,6 +1,7 @@
 # loginctl
 
 > Manage the systemd login manager.
+> Some subcommands such as `list-sessions`, `session-status`, `terminate-session`, and `enable-linger` have their own usage documentation.
 > See also: `lslogins`.
 > More information: <https://www.freedesktop.org/software/systemd/man/latest/loginctl.html>.
 
