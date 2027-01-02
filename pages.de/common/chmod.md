@@ -3,34 +3,34 @@
 > Ändere die Zugriffsberechtigungen einer Datei oder eines Verzeichnisses.
 > Weitere Informationen: <https://www.gnu.org/software/coreutils/manual/html_node/chmod-invocation.html>.
 
-- Gib dem Besitzer einer Datei ([u]ser) das Recht, sie auszuführen (e[x]ecute):
+- Gib dem Konto, dem eine Datei gehört ([u]ser), das Recht, sie auszuführen (e[x]ecute):
 
 `chmod u+x {{pfad/zu/datei}}`
 
-- Gib dem Besitzer ([u]ser) Rechte zum Lesen ([r]ead) und Schreiben ([w]rite) einer Datei / einem Verzeichnis:
+- Gib dem Konto, dem eine Datei oder ein Verzeichnis gehört ([u]ser), Rechte zum Lesen ([r]ead) und Schreiben ([w]rite):
 
 `chmod u+rw {{pfad/zu/datei_oder_verzeichnis}}`
 
-- Entferne die Ausführrechte (e[x]ecute) der Besitzer[g]ruppe:
+- Entferne die Ausführrechte (e[x]ecute) der Datei[g]ruppe und aller anderen ([o]thers):
 
-`chmod g-x {{pfad/zu/datei}}`
+`chmod g-x,o-x {{pfad/zu/datei}}`
 
-- Gib [a]llen Benutzern Rechte zum Lesen ([r]ead) und Ausführen (e[x]ecute) einer Datei:
+- Gib [a]llen Rechte zum Lesen ([r]ead) und Ausführen (e[x]ecute):
 
 `chmod a+rx {{pfad/zu/datei}}`
 
-- Gib anderen ([o]thers) (nicht in der Besitzer[g]ruppe) die gleichen Rechte wie der Besitzer[g]ruppe:
+- Gib allen anderen ([o]thers, nicht in der Dateigruppe) die gleichen Rechte wie der Datei[g]ruppe:
 
 `chmod o=g {{pfad/zu/datei}}`
 
-- Entferne alle Rechte der anderen ([o]thers):
+- Entferne alle Rechte aller anderen ([o]thers):
 
 `chmod o= {{pfad/zu/datei}}`
 
-- Ändere Rechte rekursiv, indem der Besitzer[g]ruppe und anderen ([o]thers) die Rechte zum Schreiben ([w]rite) geben werden:
+- Lege Rechte in Oktalschreibweise fest:
 
-`chmod {{[-R|--recursive]}} g+w,o+w {{pfad/zu/verzeichnis}}`
+`chmod {{644}} {{pfad/zu/datei}}`
 
-- Gib [a]llen Benutzern rekursiv Rechte zum Lesen ([r]ead) von Dateien und Ausführen (e[X]ecute) von Unterverzeichnissen innerhalb eines Verzeichnisses:
+- Gib [a]llen rekursiv Leserechte ([r]ead) für Dateien. Gib außerdem Ausführrechte (e[X]ecute) für alle Unterverzeichnisse und für Dateien, die bereits mindestens ein Ausführrecht haben:
 
 `chmod {{[-R|--recursive]}} a+rX {{pfad/zu/verzeichnis}}`
