@@ -204,6 +204,12 @@ This file contains the translation templates of this notice.
 
 ---
 
+### ka
+
+Not translated yet.
+
+---
+
 ### ko
 
 ```markdown

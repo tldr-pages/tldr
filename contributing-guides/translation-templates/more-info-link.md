@@ -205,6 +205,14 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 ---
 
+### ka
+
+```markdown
+> უფრო მეტი ინფორმაცია: <https://example.com>.
+```
+
+---
+
 ### ko
 
 ```markdown
