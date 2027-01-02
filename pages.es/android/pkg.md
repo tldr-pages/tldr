@@ -22,3 +22,7 @@
 - Busca un paquete:
 
 `pkg {{[se|search]}} {{paquete}}`
+
+- Muestra la ayuda:
+
+`pkg {{[h|help]}}`
