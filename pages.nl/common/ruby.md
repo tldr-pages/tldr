@@ -12,7 +12,7 @@
 
 `ruby -e "{{commando}}"`
 
-- Controleer op syntax fouten in een bepaald Ruby-script:
+- Controleer op syntaxfouten in een bepaald Ruby-script:
 
 `ruby -c {{pad/naar/script.rb}}`
 

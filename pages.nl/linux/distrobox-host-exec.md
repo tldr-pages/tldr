@@ -8,6 +8,6 @@
 
 `distrobox-host-exec "{{commando}}"`
 
-- Voer het `ls` commando uit op de host vanuit de Distrobox-container:
+- Voer het `ls`-commando uit op de host vanuit de Distrobox-container:
 
 `distrobox-host-exec ls`

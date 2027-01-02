@@ -11,11 +11,11 @@
 
 `accelerate config`
 
-- Toon de geschatte GPU-geheugenkosten van het uitvoeren van een Hugging Face model met verschillende gegevenstypen:
+- Toon de geschatte GPU-geheugenkosten van het uitvoeren van een Hugging Face-model met verschillende gegevenstypen:
 
 `accelerate estimate-memory {{name/model}}`
 
-- Test een Accelerate configuratiebestand:
+- Test een Accelerate-configuratiebestand:
 
 `accelerate test --config_file {{pad/naar/config.yaml}}`
 

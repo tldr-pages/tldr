@@ -3,7 +3,7 @@
 > Toon resource-events.
 > Meer informatie: <https://kubernetes.io/docs/reference/kubectl/generated/kubectl_events/>.
 
-- Toon events in de standaard-namespace:
+- Toon events in de standaardnamespace:
 
 `kubectl events`
 

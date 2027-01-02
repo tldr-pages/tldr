@@ -20,6 +20,6 @@
 
 `<Alt n>`
 
-- Koppel los van de huidige sessie (binnen een zellij sessie):
+- Koppel los van de huidige sessie (binnen een zellij-sessie):
 
 `<Ctrl o><d>`

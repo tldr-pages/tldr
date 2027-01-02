@@ -15,7 +15,7 @@
 
 `luanti --server --gameid {{game_id}}`
 
-- Start een server met de standaard wereld zodra deze is aangemaakt:
+- Start een server met de standaardwereld zodra deze is aangemaakt:
 
 `luanti --server`
 

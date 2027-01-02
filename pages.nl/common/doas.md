@@ -12,7 +12,7 @@
 
 `doas -u {{gebruiker}} {{commando}}`
 
-- Start de standaard shell als root:
+- Start de standaardshell als root:
 
 `doas -s`
 

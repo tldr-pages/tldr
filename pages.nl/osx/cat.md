@@ -27,6 +27,6 @@
 
 `cat -n {{pad/naar/bestand}}`
 
-- Toon niet-afdrukbare en witruimtekarakters (met `M-` prefix als niet-ASCII):
+- Toon niet-afdrukbare en witruimtekarakters (met `M-`-prefix als niet-ASCII):
 
 `cat -v -t -e {{pad/naar/bestand}}`

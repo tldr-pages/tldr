@@ -1,6 +1,6 @@
 # distrobox
 
-> Gebruik elke Linux distributie in uw terminal in een container. Installeer en gebruik pakketten erin terwijl deze nauw wordt geïntegreerd met het host-besturingssysteem, waarbij opslag (`home`-map) en hardware worden gedeeld.
+> Gebruik elke Linux-distributie in uw terminal in een container. Installeer en gebruik pakketten erin terwijl deze nauw wordt geïntegreerd met het host-besturingssysteem, waarbij opslag (`home`-map) en hardware worden gedeeld.
 > Opmerking: `distrobox` is geen commando, maar een set van commando's.
 > Meer informatie: <https://github.com/89luca89/distrobox>.
 

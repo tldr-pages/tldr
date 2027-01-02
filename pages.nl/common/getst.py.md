@@ -8,11 +8,11 @@
 
 `getST.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}} -spn {{service}}/{{doel}}`
 
-- Verzoek een ticket met behulp van NTLM hashes (pass-the-hash):
+- Verzoek een ticket met behulp van NTLM-hashes (pass-the-hash):
 
 `getST.py -hashes {{LM_Hash}}:{{NT_Hash}} {{domein}}/{{gebruikersnaam}} -spn {{service}}/{{doel}}`
 
-- Verzoek een ticket met behulp van een bestaand Kerberos ccache-bestand:
+- Verzoek een ticket met behulp van een bestaand Kerberos-ccache-bestand:
 
 `getST.py -no-pass -k {{domein}}/{{gebruikersnaam}} -spn {{service}}/{{doel}}`
 

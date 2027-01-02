@@ -8,7 +8,7 @@
 
 `kill {{proces_id}}`
 
-- Toon beschikbare signaalnamen (te gebruiken zonder het `SIG` voorvoegsel):
+- Toon beschikbare signaalnamen (te gebruiken zonder het `SIG`-voorvoegsel):
 
 `kill -l`
 
@@ -28,6 +28,6 @@
 
 `kill {{[-STOP|-SIGSTOP]}} {{proces_id}}`
 
-- Stuur een `SIGUSR1` signaal naar alle processen met de gegeven GID (groeps-ID):
+- Stuur een `SIGUSR1`-signaal naar alle processen met de gegeven GID (groeps-ID):
 
 `kill {{[-USR1|-SIGUSR1]}} -{{groep_id}}`

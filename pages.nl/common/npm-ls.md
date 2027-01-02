@@ -23,6 +23,6 @@
 
 `npm {{[ls|list]}} {{[-p|--parseable]}}`
 
-- Print afhankelijkheden in JSON formaat:
+- Print afhankelijkheden in JSON-formaat:
 
 `npm {{[ls|list]}} --json`

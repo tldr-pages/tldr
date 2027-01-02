@@ -8,7 +8,7 @@
 
 `bash`
 
-- Start een interactieve shellsessie zonder het laden van startup configuratie:
+- Start een interactieve shellsessie zonder het laden van startupconfiguratie:
 
 `bash --norc`
 

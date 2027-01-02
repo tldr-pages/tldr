@@ -19,6 +19,6 @@
 
 `memray summary {{pad/naar/bestand}}.bin`
 
-- Genereer een HTML flamegraph:
+- Genereer een HTML-flamegraph:
 
 `memray flamegraph {{pad/naar/bestand}}.bin`

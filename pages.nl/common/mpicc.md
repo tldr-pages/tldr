@@ -1,6 +1,6 @@
 # mpicc
 
-> Open MPI wrapper compiler voor C.
+> Open MPI-wrappercompiler voor C.
 > Meer informatie: <https://docs.open-mpi.org/en/main/man-openmpi/man1/ompi-wrapper-compiler.1.html>.
 
 - Compileer een bronbestand naar een objectbestand:

@@ -3,7 +3,7 @@
 > De Windows-opdrachtinterpreter.
 > Meer informatie: <https://learn.microsoft.com/windows-server/administration/windows-commands/cmd>.
 
-- Start een interactieve shell-sessie:
+- Start een interactieve shellsessie:
 
 `cmd`
 
@@ -19,18 +19,18 @@
 
 `cmd /k {{echo cmd wordt uitgevoerd}}`
 
-- Start een interactieve shell-sessie waarbij `echo` is uitgeschakeld in de opdrachtuitvoer:
+- Start een interactieve shellsessie waarbij `echo` is uitgeschakeld in de opdrachtuitvoer:
 
 `cmd /q`
 
-- Start een interactieve shell-sessie met vertraagde [v]ariabele-expansie in- of uitgeschakeld:
+- Start een interactieve shellsessie met vertraagde [v]ariabele-expansie in- of uitgeschakeld:
 
 `cmd /v:{{on|off}}`
 
-- Start een interactieve shell-sessie met opdracht[e]xtensies in- of uitgeschakeld:
+- Start een interactieve shellsessie met opdracht[e]xtensies in- of uitgeschakeld:
 
 `cmd /e:{{on|off}}`
 
-- Start een interactieve shell-sessie met gebruikte [u]nicode-codering:
+- Start een interactieve shellsessie met gebruikte [u]nicode-codering:
 
 `cmd /u`

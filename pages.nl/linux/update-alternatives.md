@@ -1,6 +1,6 @@
 # update-alternatives
 
-> Onderhoud handig symbolische links om standaard commando's te bepalen.
+> Onderhoud handig symbolische links om standaardcommando's te bepalen.
 > Meer informatie: <https://manned.org/update-alternatives>.
 
 - Voeg een symbolische link toe:

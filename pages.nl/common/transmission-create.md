@@ -1,6 +1,6 @@
 # transmission-create
 
-> Maak BitTorrent `.torrent` bestanden.
+> Maak BitTorrent `.torrent`-bestanden.
 > Zie ook: `transmission`.
 > Meer informatie: <https://manned.org/transmission-create>.
 

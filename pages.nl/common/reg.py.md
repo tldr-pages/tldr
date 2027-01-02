@@ -12,7 +12,7 @@
 
 `reg.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}} query -keyName '{{HKLM\SOFTWARE\Microsoft\Windows}}' -s`
 
-- Voeg een nieuwe registersleutel of -waarde toe (standaard waardetype is `REG_SZ`):
+- Voeg een nieuwe registersleutel of -waarde toe (standaardwaardetype is `REG_SZ`):
 
 `reg.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}} add -keyName '{{HKLM\SOFTWARE\Microsoft\Windows}}' -v {{waarde_naam}} -vt {{REG_SZ|REG_NONE|REG_EXPAND_SZ|REG_BINARY|REG_DWORD|REG_DWORD_BIG_ENDIAN|REG_LINK|REG_MULTI_SZ|REG_QWORD}} -vd {{waarde_data}}`
 

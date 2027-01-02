@@ -1,7 +1,7 @@
 # snoop
 
 > Netwerkpakketsniffer.
-> SunOS equivalent van `tcpdump`.
+> SunOS-equivalent van `tcpdump`.
 > Meer informatie: <https://www.unix.com/man-page/sunos/1m/snoop>.
 
 - Leg de pakketten van een specifieke netwerkinterface vast:
@@ -20,6 +20,6 @@
 
 `snoop to port {{poort}} from host {{hostnaam}}`
 
-- Leg een hex-dump vast van netwerkpakketten die uitgewisseld zijn tussen twee IP-adressen en toon deze:
+- Leg een hexdump vast van netwerkpakketten die uitgewisseld zijn tussen twee IP-adressen en toon deze:
 
 `snoop -x0 -p4 {{ip_adres_1}} {{ip_adres_2}}`

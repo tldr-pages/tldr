@@ -7,7 +7,7 @@
 
 `transmission-remote {{hostnaam}} {{[-a|--all]}} {{torrent|url}} {{[-w|--download-dir]}} /{{pad/naar/download_map}}`
 
-- Verander de standaard downloadmap:
+- Verander de standaarddownloadmap:
 
 `transmission-remote {{hostnaam}} {{[-w|--download-dir]}} /{{pad/naar/download_map}}`
 

@@ -4,7 +4,7 @@
 > Zie ook: `pbmreduce`.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamditherbw.html>.
 
-- Lees een PGM afbeelding, pas dithering toe en sla deze op in een bestand:
+- Lees een PGM-afbeelding, pas dithering toe en sla deze op in een bestand:
 
 `pamditherbw {{pad/naar/afbeelding.pgm}} >{{pad/naar/bestand.pgm}}`
 

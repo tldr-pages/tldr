@@ -1,6 +1,6 @@
 # pio device
 
-> Beheer en monitor PlatformIO apparaten.
+> Beheer en monitor PlatformIO-apparaten.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/device/>.
 
 - Toon alle beschikbare seriële poorten:

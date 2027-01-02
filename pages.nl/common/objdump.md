@@ -27,6 +27,6 @@
 
 `objdump {{[-t|--syms]}} {{pad/naar/binary}}`
 
-- Toon een complete binary hex dump van alle [s]ecties:
+- Toon een complete binary hexdump van alle [s]ecties:
 
 `objdump {{[-s|--full-contents]}} {{pad/naar/binary}}`

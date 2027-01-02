@@ -11,7 +11,7 @@
 
 `plasma-apply-lookandfeel --apply {{org.example.theme.desktop}}`
 
-- Voer `plasma-apply-lookandfeel` uit zonder een display server:
+- Voer `plasma-apply-lookandfeel` uit zonder een displayserver:
 
 `plasma-apply-lookandfeel --platform offscreen`
 

@@ -16,7 +16,7 @@
 
 `open {{pad/naar/map}}`
 
-- Open een website met behulp van de standaard webbrowser:
+- Open een website met behulp van de standaardwebbrowser:
 
 `open {{https://example.com}}`
 

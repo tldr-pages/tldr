@@ -4,7 +4,7 @@
 > Sommige subcommando's zoals `intel` hebben hun eigen documentatie.
 > Meer informatie: <https://github.com/owasp-amass/amass>.
 
-- Voer een Amass subcommando uit:
+- Voer een Amass-subcommando uit:
 
 `amass {{intel|enum}} {{opties}}`
 

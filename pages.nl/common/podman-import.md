@@ -16,6 +16,6 @@
 
 `podman import {{[-m|--message]}} "{{commit_bericht}}" {{pad/naar/tarball.tar}} {{image:tag}}`
 
-- Importeer een tarball en stel een standaard commando in (nodig voor het uitvoeren van de container):
+- Importeer een tarball en stel een standaardcommando in (nodig voor het uitvoeren van de container):
 
 `podman import {{[-c|--change]}} CMD={{/bin/bash}} {{pad/naar/tarball.tar}} {{image:tag}}`

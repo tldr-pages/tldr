@@ -8,7 +8,7 @@
 
 `smbclient.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 
-- Maak verbinding met NTLM hashes voor authenticatie:
+- Maak verbinding met NTLM-hashes voor authenticatie:
 
 `smbclient.py -hashes {{LM_HASH}}:{{NT_HASH}} {{domein}}/{{gebruikersnaam}}@{{doel}}`
 

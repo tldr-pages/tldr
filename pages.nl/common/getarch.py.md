@@ -16,6 +16,6 @@
 
 `getArch.py -target {{doel}} -timeout {{seconden}}`
 
-- Schakel debug-modus in voor gedetailleerde uitvoer:
+- Schakel debugmodus in voor gedetailleerde uitvoer:
 
 `getArch.py -target {{doel}} -debug`

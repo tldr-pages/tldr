@@ -1,8 +1,8 @@
 # rename
 
 > Hernoem meerdere bestanden.
-> WAARSCHUWING: dit commando overschrijft bestanden zonder te vragen, tenzij de `--no-act` optie wordt gebruikt.
-> Opmerking: deze pagina verwijst naar het commando uit het `util-linux` pakket.
+> WAARSCHUWING: dit commando overschrijft bestanden zonder te vragen, tenzij de `--no-act`-optie wordt gebruikt.
+> Opmerking: deze pagina verwijst naar het commando uit het `util-linux`-pakket.
 > Meer informatie: <https://manned.org/rename>.
 
 - Hernoem bestanden met eenvoudige vervangingen (vervang een string door een vervanging waar het ook gevonden wordt):

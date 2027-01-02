@@ -1,6 +1,6 @@
 # pkg
 
-> FreeBSD pakketbeheer.
+> FreeBSD-pakketbeheer.
 > Meer informatie: <https://man.freebsd.org/cgi/man.cgi?query=pkg>.
 
 - Installeer een nieuw pakket:

@@ -1,6 +1,6 @@
 # xz
 
-> Comprimeren of decomprimeren van XZ en LZMA bestanden.
+> Comprimeren of decomprimeren van XZ- en LZMA-bestanden.
 > Meer informatie: <https://manned.org/xz>.
 
 - Comprimeer een bestand naar het XZ-formaat:

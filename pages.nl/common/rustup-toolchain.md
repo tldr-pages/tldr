@@ -1,6 +1,6 @@
 # rustup toolchain
 
-> Beheer Rust toolchains.
+> Beheer Rust-toolchains.
 > Bekijk `rustup help toolchain` voor meer informatie over toolchains.
 > Meer informatie: <https://rust-lang.github.io/rustup/>.
 

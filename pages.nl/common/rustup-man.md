@@ -3,7 +3,7 @@
 > Bekijk de man-pagina van een commando dat door `rustup` wordt beheerd.
 > Meer informatie: <https://rust-lang.github.io/rustup/examples.html>.
 
-- Bekijk de man-pagina van een opgegeven commando uit de standaard-toolchain:
+- Bekijk de man-pagina van een opgegeven commando uit de standaardtoolchain:
 
 `rustup man {{commando}}`
 

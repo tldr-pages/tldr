@@ -16,7 +16,7 @@
 
 `zsh {{pad/naar/script.zsh}}`
 
-- Controleer een specifiek script op syntax fouten zonder het uit te voeren:
+- Controleer een specifiek script op syntaxfouten zonder het uit te voeren:
 
 `zsh {{[-n|--no-exec]}} {{pad/naar/script.zsh}}`
 
@@ -28,10 +28,10 @@
 
 `zsh {{[-x|--xtrace]}} {{pad/naar/script.zsh}}`
 
-- Start een interactieve shellsessie in verbose modus en toon elke opdracht voordat deze wordt uitgevoerd:
+- Start een interactieve shellsessie in verbose-modus en toon elke opdracht voordat deze wordt uitgevoerd:
 
 `zsh {{[-v|--verbose]}}`
 
-- Start Zsh zonder het laden van user-level configuratie (bijv. `~/.zshrc`):
+- Start Zsh zonder het laden van user-level-configuratie (bijv. `~/.zshrc`):
 
 `zsh {{[-f|--no-rcs]}}`

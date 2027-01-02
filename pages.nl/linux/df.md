@@ -24,6 +24,6 @@
 
 `df {{[-x|--exclude-type]}} {{squashfs}} {{[-x|--exclude-type]}} {{tmpfs}}`
 
-- Toon bestandssysteem-types:
+- Toon bestandssysteemtypes:
 
 `df {{[-T|--print-type]}}`

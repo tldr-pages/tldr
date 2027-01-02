@@ -23,7 +23,7 @@
 
 `bun {{[c|create]}} {{template}} {{pad/naar/bestemming}} --force`
 
-- Maak een nieuw project zonder automatisch een Git repository te initialiseren:
+- Maak een nieuw project zonder automatisch een Git-repository te initialiseren:
 
 `bun {{[c|create]}} {{template}} {{pad/naar/bestemming}} --no-git`
 

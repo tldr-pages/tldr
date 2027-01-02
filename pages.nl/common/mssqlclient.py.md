@@ -1,6 +1,6 @@
 # mssqlclient.py
 
-> Maak verbinding met Microsoft SQL Server instanties en voer queries uit.
+> Maak verbinding met Microsoft SQL Server-instanties en voer queries uit.
 > Onderdeel van de Impacket-suite.
 > Meer informatie: <https://github.com/fortra/impacket>.
 

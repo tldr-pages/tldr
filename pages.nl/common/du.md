@@ -24,7 +24,7 @@
 
 `du {{[-h|--human-readable]}} {{[-d|--max-depth]}} {{n}} {{pad/naar/map}}`
 
-- Toon de grootte in leesbare vorm van alle `.jpg` bestanden in de huidige map en laat een cumulatief totaal zien op het eind:
+- Toon de grootte in leesbare vorm van alle `.jpg`-bestanden in de huidige map en laat een cumulatief totaal zien op het eind:
 
 `du {{[-ch|--total --human-readable]}} *.jpg`
 

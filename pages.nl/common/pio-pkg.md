@@ -20,7 +20,7 @@
 
 `pio pkg publish {{pad/naar/pakket.tar.gz}}`
 
-- Publiceer een pakket met een aangepaste release datum (UTC):
+- Publiceer een pakket met een aangepaste releasedatum (UTC):
 
 `pio pkg publish {{pad/naar/pakket.tar.gz}} --released-at "{{2021-04-08 21:15:38}}"`
 

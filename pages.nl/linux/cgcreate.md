@@ -1,7 +1,7 @@
 # cgcreate
 
 > Maak cgroups, gebruikt om bronnen te beperken, te meten en te regelen die door processen worden gebruikt.
-> `cgroups` types kunnen een van `memory`, `cpu`, `net_cls`, etc. zijn.
+> `cgroups`-types kunnen een van `memory`, `cpu`, `net_cls`, etc. zijn.
 > Meer informatie: <https://manned.org/cgcreate>.
 
 - Maak een nieuwe [g]roep:

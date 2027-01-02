@@ -15,10 +15,10 @@
 
 `{{commando}} | systemd-cat {{[-t|--identifier]}} {{id}}`
 
-- Gebruik het opgegeven standaard prioriteitsniveau voor alle gelogde berichten:
+- Gebruik het opgegeven standaardprioriteitsniveau voor alle gelogde berichten:
 
 `systemd-cat {{[-p|--priority]}} {{emerg|alert|crit|err|warning|notice|info|debug}} {{commando}}`
 
-- Gebruik het opgegeven standaard prioriteitsniveau voor de gelogde berichten van `stderr` van het commando:
+- Gebruik het opgegeven standaardprioriteitsniveau voor de gelogde berichten van `stderr` van het commando:
 
 `systemd-cat --stderr-priority {{emerg|alert|crit|err|warning|notice|info|debug}} {{commando}}`

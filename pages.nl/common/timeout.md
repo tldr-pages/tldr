@@ -15,7 +15,7 @@
 
 `timeout {{[-v|--verbose]}} {{0.5s|1m|1h|1d|...}} {{commando}}`
 
-- Behoud de exit status van het commando ongeacht of er een timeout is:
+- Behoud de exitstatus van het commando ongeacht of er een timeout is:
 
 `timeout {{[-p|--preserve-status]}} {{1s|1m|1h|1d|...}} {{commando}}`
 

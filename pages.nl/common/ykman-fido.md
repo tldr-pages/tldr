@@ -7,7 +7,7 @@
 
 `ykman fido info`
 
-- Verander de FIDO pin:
+- Verander de FIDO-pin:
 
 `ykman fido access change-pin`
 
@@ -31,6 +31,6 @@
 
 `ykman fido fingerprints delete {{naam}}`
 
-- Wis alle FIDO inloggegevens (je moet dit doen nadat je het aantal pogingen voor de pin hebt overschreden):
+- Wis alle FIDO-inloggegevens (je moet dit doen nadat je het aantal pogingen voor de pin hebt overschreden):
 
 `ykman fido reset`

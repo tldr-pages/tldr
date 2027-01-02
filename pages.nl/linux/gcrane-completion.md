@@ -1,14 +1,14 @@
 # gcrane completion
 
-> Genereer het autocompletion script voor gcrane voor de opgegeven shell.
+> Genereer het autocompletionscript voor gcrane voor de opgegeven shell.
 > De beschikbare shells zijn Bash, fish, PowerShell en Zsh.
 > Meer informatie: <https://github.com/google/go-containerregistry/blob/main/cmd/gcrane/README.md>.
 
-- Genereer het autocompletion script voor je shell:
+- Genereer het autocompletionscript voor je shell:
 
 `gcrane completion {{shell_naam}}`
 
-- Zet de completion beschrijvingen uit:
+- Zet de completionbeschrijvingen uit:
 
 `gcrane completion {{shell_naam}} --no-descriptions`
 

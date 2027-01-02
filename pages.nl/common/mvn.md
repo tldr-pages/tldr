@@ -11,7 +11,7 @@
 
 `mvn package`
 
-- Compileer en verpak, waarbij unit tests worden overgeslagen:
+- Compileer en verpak, waarbij unittests worden overgeslagen:
 
 `mvn package {{[-D|--define]}} skipTests`
 

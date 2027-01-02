@@ -3,7 +3,7 @@
 > Beheer de upgrade van een RabbitMQ-node.
 > Meer informatie: <https://www.rabbitmq.com/docs/man/rabbitmq-upgrade.8>.
 
-- Wacht tot alle quorum-wachtrijen een online quorum boven het minimum hebben:
+- Wacht tot alle quorumwachtrijen een online quorum boven het minimum hebben:
 
 `rabbitmq-upgrade await_online_quorum_plus_one`
 

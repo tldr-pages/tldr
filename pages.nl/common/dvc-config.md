@@ -1,6 +1,6 @@
 # dvc config
 
-> Laag-niveau-commando om eigen configuratie-opties voor dvc-repositories te beheren.
+> Laagniveaucommando om eigen configuratie-opties voor dvc-repositories te beheren.
 > Deze configuraties kunnen op project-, lokaal, globaal of systeemniveau staan.
 > Meer informatie: <https://doc.dvc.org/command-reference/config>.
 

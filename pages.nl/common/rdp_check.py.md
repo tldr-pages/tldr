@@ -8,7 +8,7 @@
 
 `rdp_check.py {{domein}}/{{gebruikersnaam}}@{{doel}}`
 
-- Controleer referenties met behulp van NTLM hashes:
+- Controleer referenties met behulp van NTLM-hashes:
 
 `rdp_check.py -hashes {{LM_Hash}}:{{NT_Hash}} {{domein}}/{{gebruikersnaam}}@{{doel}}`
 

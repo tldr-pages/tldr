@@ -8,7 +8,7 @@
 
 `apptainer test {{pad/naar/image.sif}}`
 
-- Voer het testscript uit met een bind mount van host naar container:
+- Voer het testscript uit met een bind-mount van host naar container:
 
 `apptainer test {{[-B|--bind]}} {{pad/naar/bron}}:{{pad/naar/bestemming}} {{pad/naar/image.sif}}`
 

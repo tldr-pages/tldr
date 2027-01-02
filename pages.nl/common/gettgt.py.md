@@ -8,11 +8,11 @@
 
 `getTGT.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}`
 
-- Verzoek een TGT met behulp van NTLM hashes:
+- Verzoek een TGT met behulp van NTLM-hashes:
 
 `getTGT.py -hashes {{LM_Hash}}:{{NT_Hash}} {{domein}}/{{gebruikersnaam}}`
 
-- Gebruik Kerberos authenticatie (van bestaande ccache, geen wachtwoord nodig):
+- Gebruik Kerberos-authenticatie (van bestaande ccache, geen wachtwoord nodig):
 
 `getTGT.py -k -no-pass {{domein}}/{{gebruikersnaam}}`
 

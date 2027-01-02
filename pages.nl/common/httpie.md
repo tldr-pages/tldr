@@ -8,7 +8,7 @@
 
 `httpie cli check-updates`
 
-- Toon geïnstalleerde `http` plugins:
+- Toon geïnstalleerde `http`-plugins:
 
 `httpie cli plugins list`
 

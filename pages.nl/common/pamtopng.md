@@ -1,10 +1,10 @@
 # pamtopng
 
-> Converteer een PAM afbeelding naar PNG.
+> Converteer een PAM-afbeelding naar PNG.
 > Zie ook: `pnmtopng`, `pngtopam`.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamtopng.html>.
 
-- Converteer de gespecificeerde PAM afbeelding naar PNG:
+- Converteer de gespecificeerde PAM-afbeelding naar PNG:
 
 `pamtopng {{pad/naar/afbeelding.pam}} >{{pad/naar/uitvoer.png}}`
 
@@ -12,7 +12,7 @@
 
 `pamtopng {{[-t|-transparent]}} {{kleur}} {{pad/naar/afbeelding.pam}} >{{pad/naar/uitvoer.png}}`
 
-- Voeg de tekst in het gespecificeerde bestand toe als tEXt chunks in de uitvoer:
+- Voeg de tekst in het gespecificeerde bestand toe als tEXt-chunks in de uitvoer:
 
 `pamtopng {{[-te|-text]}} {{pad/naar/bestand.txt}} {{pad/naar/afbeelding.pam}} >{{pad/naar/uitvoer.png}}`
 

@@ -1,9 +1,9 @@
 # nginx
 
-> `nginx` webserver.
+> `nginx`-webserver.
 > Meer informatie: <https://nginx.org/docs/switches.html>.
 
-- Start de server met het standaard configuratiebestand:
+- Start de server met het standaardconfiguratiebestand:
 
 `nginx`
 

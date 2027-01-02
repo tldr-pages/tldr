@@ -3,19 +3,19 @@
 > Beheer Linode Object Storage.
 > Meer informatie: <https://techdocs.akamai.com/cloud-computing/docs/cli-commands-for-object-storage>.
 
-- Toon alle Object Storage buckets:
+- Toon alle Object Storage-buckets:
 
 `linode-cli object-storage buckets list`
 
-- Maak een nieuwe Object Storage bucket:
+- Maak een nieuwe Object Storage-bucket:
 
 `linode-cli object-storage buckets create --cluster {{cluster_id}} --label {{bucket_label}}`
 
-- Verwijder een Object Storage bucket:
+- Verwijder een Object Storage-bucket:
 
 `linode-cli object-storage buckets delete {{cluster_id}} {{bucket_label}}`
 
-- Toon alle Object Storage clusterregio's:
+- Toon alle Object Storage-clusterregio's:
 
 `linode-cli object-storage clusters list`
 

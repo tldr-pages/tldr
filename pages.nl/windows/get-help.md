@@ -32,6 +32,6 @@
 
 `Update-Help`
 
-- Bekijk een online versie van de PowerShell-commandodocumentatie in de standaard webbrowser:
+- Bekijk een online versie van de PowerShell-commandodocumentatie in de standaardwebbrowser:
 
 `Get-Help {{commando}} -Online`

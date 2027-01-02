@@ -4,7 +4,7 @@
 > In PowerShell is dit commando een alias van `Remove-Item`. Deze documentatie is gebaseerd op de Command Prompt (`cmd`) versie van `del`.
 > Meer informatie: <https://learn.microsoft.com/windows-server/administration/windows-commands/del>.
 
-- Bekijk de documentatie van het equivalente PowerShell commando:
+- Bekijk de documentatie van het equivalente PowerShell-commando:
 
 `tldr remove-item`
 

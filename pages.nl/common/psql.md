@@ -15,7 +15,7 @@
 
 `psql {{[-h|--host]}} {{host}} {{[-p|--port]}} {{poort}} {{[-U|--username]}} {{gebruikersnaam}} {{[-W|--password]}} {{database}}`
 
-- Voer één SQL-query of PostgreSQL-commando uit op de opgegeven database (handig in shell-scripts):
+- Voer één SQL-query of PostgreSQL-commando uit op de opgegeven database (handig in shellscripts):
 
 `psql {{[-c|--command]}} '{{query}}' {{database}}`
 

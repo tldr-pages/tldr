@@ -1,6 +1,6 @@
 # launchctl
 
-> Beheer Apples `launchd` manager voor launch daemons (systeembrede diensten) en launch agents (programma's per gebruiker).
+> Beheer Apples `launchd`-manager voor launch daemons (systeembrede diensten) en launch agents (programma's per gebruiker).
 > `launchd` laadt op XML gebaseerde `*.plist`-bestanden die op de juiste locaties zijn geplaatst, en voert de corresponderende commando's uit volgens hun gedefinieerde schema.
 > Meer informatie: <https://keith.github.io/xcode-man-pages/launchctl.1.html>.
 

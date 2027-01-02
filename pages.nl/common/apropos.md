@@ -1,6 +1,6 @@
 # apropos
 
-> Zoek in de handleiding-pagina's naar namen en beschrijvingen.
+> Zoek in de handleidingpagina's naar namen en beschrijvingen.
 > Zie ook: `man`.
 > Meer informatie: <https://manned.org/apropos>.
 

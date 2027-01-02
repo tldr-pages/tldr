@@ -5,7 +5,7 @@
 > Zie ook: `bashmarks`.
 > Meer informatie: <https://github.com/wting/autojump#name>.
 
-- Voeg de `autojump` aliassen toe aan je shell:
+- Voeg de `autojump`-aliassen toe aan je shell:
 
 `source /usr/share/autojump/autojump.{{bash|fish|zsh}}`
 
@@ -21,10 +21,10 @@
 
 `jo {{patroon}}`
 
-- Verwijder niet-bestaande mappen uit de `autojump` database:
+- Verwijder niet-bestaande mappen uit de `autojump`-database:
 
 `j --purge`
 
-- Toon de items in de `autojump` database:
+- Toon de items in de `autojump`-database:
 
 `j {{[-s|--stat]}}`

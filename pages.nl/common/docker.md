@@ -16,7 +16,7 @@
 
 `docker container {{start|stop}} {{container_naam}}`
 
-- Download een image uit een Docker register:
+- Download een image uit een Docker-register:
 
 `docker {{[pull|image pull]}} {{image}}`
 
@@ -24,7 +24,7 @@
 
 `docker {{[images|image ls]}}`
 
-- Open een interactieve tty met Bourne shell (`sh`) binnen een draaiende container:
+- Open een interactieve tty met Bourne-shell (`sh`) binnen een draaiende container:
 
 `docker {{[exec|container exec]}} {{[-it|--interactive --tty]}} {{container_naam}} {{sh}}`
 

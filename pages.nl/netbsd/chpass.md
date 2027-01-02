@@ -1,10 +1,10 @@
 # chpass
 
-> Gebruikersdatabase-informatie toevoegen of wijzigen, inclusief login shell en wachtwoord.
+> Gebruikersdatabase-informatie toevoegen of wijzigen, inclusief loginshell en wachtwoord.
 > Zie ook: `passwd`.
 > Meer informatie: <https://man.netbsd.org/chpass.1>.
 
-- Stel interactief een specifieke login shell in voor de huidige gebruiker:
+- Stel interactief een specifieke loginshell in voor de huidige gebruiker:
 
 `chpass`
 
@@ -16,7 +16,7 @@
 
 `chpass -s {{pad/naar/shell}} {{gebruikersnaam}}`
 
-- Specificeer een gebruikersdatabasevermelding in het `passwd` bestandsformaat:
+- Specificeer een gebruikersdatabasevermelding in het `passwd`-bestandsformaat:
 
 `su -c 'chpass -a {{gebruikersnaam:gecodeerd_wachtwoord:gebruiker_id:groep_id:...}} -s {{pad/naar/shell}}' {{gebruikersnaam}}`
 

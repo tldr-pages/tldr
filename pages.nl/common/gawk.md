@@ -4,11 +4,11 @@
 > Zie ook: `awk`.
 > Meer informatie: <https://www.gnu.org/software/gawk/manual/gawk.html>.
 
-- Toon de vijfde kolom (a.k.a. veld) in een spatie-gescheiden bestand:
+- Toon de vijfde kolom (a.k.a. veld) in een spatiegescheiden bestand:
 
 `gawk '{print $5}' {{pad/naar/bestand}}`
 
-- Toon de tweede kolom van de regels die overeenkomen met een patroon in een spatie-gescheiden bestand:
+- Toon de tweede kolom van de regels die overeenkomen met een patroon in een spatiegescheiden bestand:
 
 `gawk '/{{patroon}}/ {print $2}' {{pad/naar/bestand}}`
 

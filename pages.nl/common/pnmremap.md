@@ -7,7 +7,7 @@
 
 `pnmremap {{[-ma|-mapfile]}} {{pad/naar/kleurenpalet_bestand.ppm}} {{pad/naar/invoer.pnm}} >{{pad/naar/uitvoer.pnm}}`
 
-- Gebruik Floyd-Steinberg dithering voor het representeren van missende kleuren in het kleurenpalet:
+- Gebruik Floyd-Steinberg-dithering voor het representeren van missende kleuren in het kleurenpalet:
 
 `pnmremap {{[-ma|-mapfile]}} {{pad/naar/kleurenpalet_bestand.ppm}} {{[-fs|-floyd]}} {{pad/naar/invoer.pnm}} >{{pad/naar/uitvoer.pnm}}`
 

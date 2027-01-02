@@ -8,7 +8,7 @@
 
 `docker {{[update|container update]}} --restart {{always|no|on-failure|unless-stopped}} {{container_naam}}`
 
-- Update het beleid om een specifieke container tot drie keer toe opnieuw te starten als deze afsluit met een exit-status van niet nul:
+- Update het beleid om een specifieke container tot drie keer toe opnieuw te starten als deze afsluit met een niet-nul exitstatus:
 
 `docker {{[update|container update]}} --restart on-failure:3 {{container_naam}}`
 

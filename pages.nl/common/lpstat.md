@@ -12,7 +12,7 @@
 
 `lpstat -p`
 
-- Toon de standaard printer:
+- Toon de standaardprinter:
 
 `lpstat -d`
 

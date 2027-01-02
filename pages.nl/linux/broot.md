@@ -3,7 +3,7 @@
 > Navigeer interactief door mappenbomen.
 > Meer informatie: <https://github.com/Canop/broot>.
 
-- Installeer of herinstalleer de `br` shell-functie:
+- Installeer of herinstalleer de `br`-shellfunctie:
 
 `broot --install`
 

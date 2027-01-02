@@ -20,7 +20,7 @@
 
 `{{commando}} | sed '{{s#////#____#g}}'`
 
-- Verwij[d]er regels 1 tot en met 5 van een bestand en maak een back-up van het originele bestand met een `.orig` extensie:
+- Verwij[d]er regels 1 tot en met 5 van een bestand en maak een back-up van het originele bestand met een `.orig`-extensie:
 
 `sed {{[-i|--in-place=]}}.orig '1,5d' {{pad/naar/bestand}}`
 

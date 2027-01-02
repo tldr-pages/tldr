@@ -28,7 +28,7 @@
 
 `yay -Yc`
 
-- Leeg de `pacman` en `yay` caches (oude pakketversies worden bewaard voor rollback- en downgrade-doeleinden):
+- Leeg de `pacman`- en `yay`-caches (oude pakketversies worden bewaard voor rollback- en downgrade-doeleinden):
 
 `yay -Scc`
 

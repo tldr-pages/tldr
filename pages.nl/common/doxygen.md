@@ -7,7 +7,7 @@
 
 `doxygen`
 
-- Genereer het standaard template configuratiebestand `Doxyfile`:
+- Genereer het standaard-templateconfiguratiebestand `Doxyfile`:
 
 `doxygen -g`
 

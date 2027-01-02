@@ -1,14 +1,14 @@
 # Install-NodeVersion
 
-> Installeer Node.js runtime versies voor `ps-nvm`.
+> Installeer Node.js-runtimeversies voor `ps-nvm`.
 > Onderdeel van `ps-nvm` en kan alleen uitgevoerd worden in PowerShell.
 > Meer informatie: <https://github.com/aaronpowell/ps-nvm>.
 
-- Installeer een specifieke Node.js versie:
+- Installeer een specifieke Node.js-versie:
 
 `Install-NodeVersion {{node_versie}}`
 
-- Installeer meerdere Node.js versies:
+- Installeer meerdere Node.js-versies:
 
 `Install-NodeVersion {{node_versie1 , node_versie2 , ...}}`
 
@@ -20,6 +20,6 @@
 
 `Install-NodeVersion {{node_versie}} -Architecture {{x86|x64|arm64}}`
 
-- Gebruik een HTTP proxy voor het downloaden van Node.js:
+- Gebruik een HTTP-proxy voor het downloaden van Node.js:
 
 `Install-NodeVersion {{node_versie}} -Proxy {{http://example.com}}`

@@ -1,6 +1,6 @@
 # dpkg
 
-> Debian pakketbeheerder.
+> Debian-pakketbeheerder.
 > Voor gelijkwaardige commando's in andere pakketmanagers, zie <https://wiki.archlinux.org/title/Pacman/Rosetta>.
 > Sommige subcommando's zoals `deb` hebben hun eigen documentatie.
 > Meer informatie: <https://manned.org/dpkg>.

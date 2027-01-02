@@ -1,26 +1,26 @@
 # ed
 
-> De originele Unix teksteditor.
+> De originele Unix-teksteditor.
 > Zie ook: `awk`, `sed`.
 > Meer informatie: <https://www.gnu.org/software/ed/manual/ed_manual.html>.
 
-- Start een interactieve editor sessie met een leeg document:
+- Start een interactieve editorsessie met een leeg document:
 
 `ed`
 
-- Start een interactieve editor sessie met een leeg document en een specifieke prompt:
+- Start een interactieve editorsessie met een leeg document en een specifieke prompt:
 
 `ed {{[-p|--prompt]}} '{{> }}'`
 
-- Start een interactieve editor sessie met gebruiksvriendelijke foutmeldingen:
+- Start een interactieve editorsessie met gebruiksvriendelijke foutmeldingen:
 
 `ed {{[-v|--verbose]}}`
 
-- Start een interactieve editor sessie met een leeg document en zonder diagnostics, het aantal bytes en de '!' prompt:
+- Start een interactieve editorsessie met een leeg document en zonder diagnostics, het aantal bytes en de '!' prompt:
 
 `ed {{[-q|--quiet]}} {{[-s|--script]}}`
 
-- Start een interactieve editor sessie zonder wijziging van de exitstatus als het commando faalt:
+- Start een interactieve editorsessie zonder wijziging van de exitstatus als het commando faalt:
 
 `ed {{[-l|--loose-exit-status]}}`
 

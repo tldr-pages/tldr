@@ -11,11 +11,11 @@
 
 `pio system completion uninstall`
 
-- Toon systeemwijde PlatformIO informatie:
+- Toon systeemwijde PlatformIO-informatie:
 
 `pio system info`
 
-- Verwijder ongebruikte PlatformIO data:
+- Verwijder ongebruikte PlatformIO-data:
 
 `pio system prune`
 
@@ -23,6 +23,6 @@
 
 `pio system prune --cache`
 
-- Toon ongebruikte PlatformIO data die verwijderd zou worden, maar verwijder het niet echt:
+- Toon ongebruikte PlatformIO-data die verwijderd zou worden, maar verwijder het niet echt:
 
 `pio system prune --dry-run`

@@ -32,6 +32,6 @@
 
 `mpv --speed {{0.01..100}} {{pad/naar/bestand}}`
 
-- Speel een bestand af met een profiel gedefinieerd in het `mpv.conf` bestand:
+- Speel een bestand af met een profiel gedefinieerd in het `mpv.conf`-bestand:
 
 `mpv --profile {{profiel_naam}} {{pad/naar/bestand}}`

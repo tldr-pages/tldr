@@ -8,7 +8,7 @@
 
 `setarch i686 {{commando}}`
 
-- Voer een shell uit met de `x86_64` architectuur:
+- Voer een shell uit met de `x86_64`-architectuur:
 
 `setarch x86_64 {{bash}}`
 

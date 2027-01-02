@@ -1,6 +1,6 @@
 # ar
 
-> Maken, aanpassen en uitpakken van Unix archieven. Typisch gebruikt voor statische bibliotheken (`.a`) en Debian pakketten (`.deb`).
+> Maken, aanpassen en uitpakken van Unix-archieven. Typisch gebruikt voor statische bibliotheken (`.a`) en Debian-pakketten (`.deb`).
 > Zie ook: `tar`.
 > Meer informatie: <https://manned.org/ar>.
 

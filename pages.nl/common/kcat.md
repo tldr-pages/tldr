@@ -1,6 +1,6 @@
 # kcat
 
-> Apache Kafka producer- en consumenttool.
+> Apache Kafka-producer- en consumenttool.
 > Meer informatie: <https://manned.org/kcat>.
 
 - Consumeer berichten startend met de nieuwste offset:

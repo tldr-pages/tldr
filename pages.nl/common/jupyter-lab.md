@@ -1,6 +1,6 @@
 # jupyter lab
 
-> Interactieve ontwikkelomgeving voor Jupyter notebooks.
+> Interactieve ontwikkelomgeving voor Jupyter-notebooks.
 > Meer informatie: <https://jupyterlab.readthedocs.io/en/stable/getting_started/starting.html>.
 
 - Start JupyterLab:
@@ -15,6 +15,6 @@
 
 `jupyter lab --notebook-dir {{pad/naar/map}}`
 
-- Start JupyterLab in debug modus:
+- Start JupyterLab in debugmodus:
 
 `jupyter lab --debug`

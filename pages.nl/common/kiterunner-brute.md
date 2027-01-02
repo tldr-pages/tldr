@@ -1,10 +1,10 @@
 # kiterunner brute
 
 > Een contextuele webscanner voor het bruteforcen van API-paden en webeindpunten met behulp van woordenlijsten.
-> Het `brute` subcommando richt zich op een of meerdere hosts.
+> Het `brute`-subcommando richt zich op een of meerdere hosts.
 > Meer informatie: <https://github.com/assetnote/kiterunner#usage>.
 
-- Bruteforce een doel met een Assetnote woordenlijst (bijvoorbeeld de eerste 20.000 API-routes):
+- Bruteforce een doel met een Assetnote-woordenlijst (bijvoorbeeld de eerste 20.000 API-routes):
 
 `kiterunner brute {{https://example.com}} {{[-A|--assetnote-wordlist]}} {{apiroutes-210328:20000}}`
 
@@ -12,7 +12,7 @@
 
 `kiterunner brute {{https://example.com}} {{[-w|--wordlist]}} {{pad/naar/woordenlijst.txt}}`
 
-- Bruteforce met een dirsearch-stijl woordenlijst met extensie-substitutie:
+- Bruteforce met een woordenlijst in dirsearch-stijl met extensie-substitutie:
 
 `kiterunner brute {{https://example.com}} {{[-w|--wordlist]}} {{pad/naar/dirsearch.txt}} {{[-D|--dirsearch-compat]}} {{[-e|--extensions]}} {{json,txt}}`
 
@@ -32,6 +32,6 @@
 
 `kiterunner brute {{https://example.com}} {{[-w|--wordlist]}} {{pad/naar/woordenlijst.txt}} {{[-H|--header]}} "{{Authorization: Bearer token}}"`
 
-- Bruteforce een lijst van doelen uit een bestand met fail status code filtering:
+- Bruteforce een lijst van doelen uit een bestand met filtering op fail-statuscodes:
 
 `kiterunner brute {{pad/naar/doelen.txt}} {{[-w|--wordlist]}} {{pad/naar/woordenlijst.txt}} --fail-status-codes {{400,401,404}}`

@@ -3,15 +3,15 @@
 > Bewerk Kubernetes-resources.
 > Meer informatie: <https://kubernetes.io/docs/reference/kubectl/generated/kubectl_edit/>.
 
-- Bewerk een pod in de standaard-namespace:
+- Bewerk een pod in de standaardnamespace:
 
 `kubectl edit {{[po|pods]}}/{{podnaam}}`
 
-- Bewerk een deployment in de standaard-namespace:
+- Bewerk een deployment in de standaardnamespace:
 
 `kubectl edit {{[deploy|deployment]}}/{{deploymentnaam}}`
 
-- Bewerk een service in de standaard-namespace:
+- Bewerk een service in de standaardnamespace:
 
 `kubectl edit {{[svc|service]}}/{{servicenaam}}`
 

@@ -15,6 +15,6 @@
 
 `cmp {{[-l|--verbose]}} {{pad/naar/bestand1}} {{pad/naar/bestand2}}`
 
-- Vergelijk bestanden, maar toon niets, pak alleen de exit status:
+- Vergelijk bestanden, maar toon niets, pak alleen de exitstatus:
 
 `cmp {{[-s|--quiet]}} {{pad/naar/bestand1}} {{pad/naar/bestand2}}`

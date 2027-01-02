@@ -19,7 +19,7 @@
 
 `cupsd -c {{pad/naar/cupsd.conf}}`
 
-- Start `cupsd` met het gespecificeerde `cups-files.conf` configuratiebestand:
+- Start `cupsd` met het gespecificeerde `cups-files.conf`-configuratiebestand:
 
 `cupsd -s {{pad/naar/cups-files.conf}}`
 
@@ -27,7 +27,7 @@
 
 `cupsd -t -c {{pad/naar/cupsd.conf}}`
 
-- [t]est het `cups-files.conf` configuratiebestand voor fouten:
+- [t]est het `cups-files.conf`-configuratiebestand voor fouten:
 
 `cupsd -t -s {{pad/naar/cups-files.conf}}`
 

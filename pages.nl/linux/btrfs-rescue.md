@@ -3,7 +3,7 @@
 > Probeer een beschadigd btrfs-bestandssysteem te herstellen.
 > Meer informatie: <https://btrfs.readthedocs.io/en/latest/btrfs-rescue.html>.
 
-- Herbouw de metadata-boom van het bestandssysteem (zeer traag):
+- Herbouw de metadataboom van het bestandssysteem (zeer traag):
 
 `sudo btrfs {{[resc|rescue]}} {{[ch|chunk-recover]}} {{pad/naar/partitie}}`
 

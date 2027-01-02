@@ -1,6 +1,6 @@
 # git lfs
 
-> Werk met grote bestanden in Git repositories.
+> Werk met grote bestanden in Git-repositories.
 > Meer informatie: <https://github.com/git-lfs/git-lfs/tree/main/docs>.
 
 - Initialiseer Git LFS:

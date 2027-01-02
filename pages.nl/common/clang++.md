@@ -1,6 +1,6 @@
 # clang++
 
-> Compileert C++ bronbestanden.
+> Compileert C++-bronbestanden.
 > Onderdeel van LLVM.
 > Meer informatie: <https://clang.llvm.org/docs/UsersManual.html#command-line-options>.
 

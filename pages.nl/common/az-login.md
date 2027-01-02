@@ -12,7 +12,7 @@
 
 `az login --service-principal {{[-u|--username]}} {{http://azure-cli-service-principal}} {{[-p|--password]}} {{secret}} {{[-t|--tenant]}} {{iemand.onmicrosoft.com}}`
 
-- Log in als een service principal met behulp van een client certificaat:
+- Log in als een service principal met behulp van een clientcertificaat:
 
 `az login --service-principal {{[-u|--username]}} {{http://azure-cli-service-principal}} {{[-p|--password]}} {{pad/naar/cert.pem}} {{[-t|--tenant]}} {{iemand.onmicrosoft.com}}`
 

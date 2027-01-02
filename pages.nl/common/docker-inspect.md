@@ -1,6 +1,6 @@
 # docker inspect
 
-> Geef laag-niveau-informatie over Docker-objecten.
+> Geef laagniveau-informatie over Docker-objecten.
 > Meer informatie: <https://docs.docker.com/reference/cli/docker/inspect/>.
 
 - Toon informatie over een container, image of volume met een naam of ID:

@@ -5,7 +5,7 @@
 > Zie ook: `audit2why`, `audit2allow`, `aureport`.
 > Meer informatie: <https://manned.org/ausearch>.
 
-- Zoek naar alle SELinux AVC-denial gebeurtenissen:
+- Zoek naar alle SELinux AVC-denial-gebeurtenissen:
 
 `sudo ausearch {{[-m|--message]}} avc`
 

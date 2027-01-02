@@ -3,19 +3,19 @@
 > Bereken SHA1 cryptografische checksums.
 > Meer informatie: <https://www.gnu.org/software/coreutils/manual/html_node/sha1sum-invocation.html>.
 
-- Bereken de SHA1 checksum voor één of meer bestanden:
+- Bereken de SHA1-checksum voor één of meer bestanden:
 
 `sha1sum {{pad/naar/bestand1 pad/naar/bestand2 ...}}`
 
-- Bereken en sla de lijst van SHA1 checksums op in een bestand:
+- Bereken en sla de lijst van SHA1-checksums op in een bestand:
 
 `sha1sum {{pad/naar/bestand1 pad/naar/bestand2 ...}} >{{pad/naar/bestand.sha1}}`
 
-- Bereken een SHA1 checksum van `stdin`:
+- Bereken een SHA1-checksum van `stdin`:
 
 `{{commando}} | sha1sum`
 
-- Lees een bestand met SHA1 checksums en bestandsnamen en verifieer dat alle bestanden overeenkomende checksums hebben:
+- Lees een bestand met SHA1-checksums en bestandsnamen en verifieer dat alle bestanden overeenkomende checksums hebben:
 
 `sha1sum {{[-c|--check]}} {{pad/naar/bestand.sha1}}`
 
@@ -27,6 +27,6 @@
 
 `sha1sum --ignore-missing {{[-c|--check]}} --quiet {{pad/naar/bestand.sha1}}`
 
-- Controleer een bekende SHA1 checksum van een bestand:
+- Controleer een bekende SHA1-checksum van een bestand:
 
 `echo {{bekende_sha1_checksum_van_het_bestand}} {{pad/naar/bestand}} | sha1sum {{[-c|--check]}}`

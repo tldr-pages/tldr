@@ -1,6 +1,6 @@
 # podman images
 
-> Beheer OCI/Docker container-images.
+> Beheer OCI/Docker-container-images.
 > Meer informatie: <https://docs.podman.io/en/latest/markdown/podman-images.1.html>.
 
 - Toon alle container-images:

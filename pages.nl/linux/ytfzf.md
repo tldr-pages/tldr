@@ -1,6 +1,6 @@
 # ytfzf
 
-> Zoek en download video's en muziek. Geschreven in POSIX shell.
+> Zoek en download video's en muziek. Geschreven in POSIX-shell.
 > Zie ook: `youtube-dl`, `yt-dlp`, `instaloader`.
 > Meer informatie: <https://manned.org/ytfzf>.
 

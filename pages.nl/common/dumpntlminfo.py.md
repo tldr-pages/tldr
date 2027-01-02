@@ -4,7 +4,7 @@
 > Onderdeel van de Impacket-suite.
 > Meer informatie: <https://github.com/fortra/impacket>.
 
-- Dump NTLM-informatie van het doel (SMB, standaard poort 445):
+- Dump NTLM-informatie van het doel (SMB, standaardpoort 445):
 
 `DumpNTLMInfo.py {{doel}}`
 
@@ -16,7 +16,7 @@
 
 `DumpNTLMInfo.py -port {{poort}} {{doel}}`
 
-- Dump NTLM-informatie met behulp van het RPC-protocol (standaard poort 135):
+- Dump NTLM-informatie met behulp van het RPC-protocol (standaardpoort 135):
 
 `DumpNTLMInfo.py -protocol RPC -port 135 {{doel}}`
 

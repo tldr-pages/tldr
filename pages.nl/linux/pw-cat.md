@@ -4,7 +4,7 @@
 > Zie ook: `wpctl`, `pw-cli`.
 > Meer informatie: <https://docs.pipewire.org/page_man_pw-cat_1.html>.
 
-- Speel een WAV-bestand af over de standaard target:
+- Speel een WAV-bestand af over de standaardtarget:
 
 `pw-cat {{[-p|--playback]}} {{pad/naar/bestand.wav}}`
 

@@ -1,7 +1,7 @@
 # podman machine
 
 > Maak virtuele machines aan waarop Podman draait en beheer deze.
-> Inbegrepen vanaf Podman versie 4.
+> Inbegrepen vanaf Podman-versie 4.
 > Meer informatie: <https://docs.podman.io/en/latest/markdown/podman-machine.1.html>.
 
 - Toon bestaande machines:

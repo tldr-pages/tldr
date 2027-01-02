@@ -1,6 +1,6 @@
 # do-release-upgrade
 
-> De Ubuntu release upgrader.
+> De Ubuntu-release-upgrader.
 > Meer informatie: <https://manned.org/do-release-upgrade>.
 
 - Upgrade naar de laatste release:

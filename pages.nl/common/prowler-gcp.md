@@ -4,7 +4,7 @@
 > Zie ook: `prowler aws`, `prowler azure`, `prowler kubernetes`, `prowler m365`, `prowler github`.
 > Meer informatie: <https://docs.prowler.com/user-guide/cli/tutorials/misc>.
 
-- Voer de standaardset controles uit op alle toegankelijke GCP-projecten met de standaard gebruikersgegevens:
+- Voer de standaardset controles uit op alle toegankelijke GCP-projecten met de standaardgebruikersgegevens:
 
 `prowler gcp`
 

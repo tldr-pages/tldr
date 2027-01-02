@@ -4,7 +4,7 @@
 > Zie ook: `pamdice`.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamundice.html>.
 
-- Combineer de afbeeldingen waarvan de namen overeenkomen met de `printf`-stijl bestandsnaam-expressie. Ga uit van een raster met een specifieke afmeting:
+- Combineer de afbeeldingen waarvan de namen overeenkomen met de bestandsnaamexpressie in `printf`-stijl. Ga uit van een raster met een specifieke afmeting:
 
 `pamundice {{bestandsnaam_%1d_%1a.ppm}} {{[-a|-across]}} {{raster_breedte}} {{[-d|-down]}} {{raster_hoogte}} >{{pad/naar/uitvoer.ppm}}`
 

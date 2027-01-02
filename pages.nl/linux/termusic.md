@@ -1,6 +1,6 @@
 # termusic
 
-> Een terminal muziekspeler geschreven in Rust die vim-achtige toetsenbindingen gebruikt.
+> Een terminalmuziekspeler geschreven in Rust die vim-achtige toetsenbindingen gebruikt.
 > Zie ook: `cmus`, `ncmpcpp`, `audacious`.
 > Meer informatie: <https://github.com/tramhao/termusic>.
 

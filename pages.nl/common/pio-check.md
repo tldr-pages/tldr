@@ -1,6 +1,6 @@
 # pio check
 
-> Voer een statische analyse check uit op een PlatformIO project.
+> Voer een statische analyse check uit op een PlatformIO-project.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/cmd_check.html>.
 
 - Voer een basis analyse check uit op het huidige project:

@@ -28,7 +28,7 @@
 
 `systemctl {{is-active|is-enabled|is-failed}} {{eenheid}}`
 
-- Toon alle service/socket/automount eenheden, waarbij wordt gefilterd op de actief/gefaald status:
+- Toon alle service-/socket-/automount-eenheden, waarbij wordt gefilterd op de actief/gefaald-status:
 
 `systemctl list-units {{[-t|--type]}} {{service|socket|automount|...}} --state {{failed|running}}`
 

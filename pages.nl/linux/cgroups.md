@@ -4,14 +4,14 @@
 > Cgroups is echter geen commando, maar eerder een verzameling van commando's, zie de relevante pagina's hieronder.
 > Meer informatie: <https://www.kernel.org/doc/Documentation/cgroup-v2.txt>.
 
-- Toon de tldr pagina voor `cgclassify`:
+- Toon de tldr-pagina voor `cgclassify`:
 
 `tldr cgclassify`
 
-- Toon de tldr pagina voor `cgcreate`:
+- Toon de tldr-pagina voor `cgcreate`:
 
 `tldr cgcreate`
 
-- Toon de tldr pagina voor `cgexec`:
+- Toon de tldr-pagina voor `cgexec`:
 
 `tldr cgexec`

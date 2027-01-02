@@ -1,6 +1,6 @@
 # musescore
 
-> MuseScore bladmuziekbewerker.
+> MuseScore-bladmuziekbewerker.
 > Zie ook: `lilypond`.
 > Meer informatie: <https://handbook.musescore.org/appendix/command-line-usage>.
 
@@ -8,7 +8,7 @@
 
 `musescore {{[-b|--bitrate]}} {{bitsnelheid}}`
 
-- Open MuseScore in debug modus:
+- Open MuseScore in debugmodus:
 
 `musescore {{[-d|--debug]}}`
 

@@ -9,7 +9,7 @@
 
 `curl {{https://example.com}}`
 
-- Maak een HTTP GET-verzoek, vo[L]g eventuele `3xx` redirects, en [D]ump de antwoordheaders en inhoud naar `stdout`:
+- Maak een HTTP GET-verzoek, vo[L]g eventuele `3xx`-redirects, en [D]ump de antwoordheaders en inhoud naar `stdout`:
 
 `curl {{[-L|--location]}} {{[-D|--dump-header]}} - {{https://example.com}}`
 

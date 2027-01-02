@@ -13,7 +13,7 @@
 
 `Select-String -SimpleMatch "{{exacte_string}}" {{pad\naar\bestand}}`
 
-- Zoek naar een patroon in alle `.ext` bestanden in de huidige map:
+- Zoek naar een patroon in alle `.ext`-bestanden in de huidige map:
 
 `Select-String -Path "{{*.ext}}" -Pattern '{{zoek_patroon}}'`
 

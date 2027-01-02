@@ -23,7 +23,7 @@
 
 `firefox --safe-mode`
 
-- Maak een screenshot van een webpagina in headless modus:
+- Maak een screenshot van een webpagina in headless-modus:
 
 `firefox --headless --screenshot {{pad/naar/uitvoerbestand.png}} {{https://example.com/}}`
 

@@ -1,7 +1,7 @@
 # rustup target
 
 > Wijzig de ondersteunde doelen van een toolchain.
-> Zonder de optie `--toolchain` gebruikt `rustup` de standaard-toolchain. Zie `rustup help toolchain` voor meer informatie over toolchains.
+> Zonder de optie `--toolchain` gebruikt `rustup` de standaardtoolchain. Zie `rustup help toolchain` voor meer informatie over toolchains.
 > Meer informatie: <https://rust-lang.github.io/rustup/>.
 
 - Voeg een doel toe aan een toolchain:

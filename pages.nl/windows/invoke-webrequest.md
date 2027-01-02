@@ -1,6 +1,6 @@
 # Invoke-WebRequest
 
-> Voer een HTTP/HTTPS request uit naar het Web.
+> Voer een HTTP/HTTPS-request uit naar het Web.
 > Opmerking: dit commando kan alleen gebruikt worden via PowerShell.
 > Meer informatie: <https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/invoke-webrequest>.
 
@@ -12,7 +12,7 @@
 
 `Invoke-WebRequest {{http://example.com}} -UseBasicParsing`
 
-- Stuur form-gecodeerde gegevens (POST request van het type `application/x-www-form-urlencoded`):
+- Stuur form-gecodeerde gegevens (POST-request van het type `application/x-www-form-urlencoded`):
 
 `Invoke-WebRequest -Method Post -Body @{ name='bob' } {{http://example.com/form}}`
 
@@ -20,7 +20,7 @@
 
 `Invoke-WebRequest -Headers {{@{ X-My-Header = '123' }}} -Method {{PUT}} {{http://example.com}}`
 
-- Stuur gegevens in JSON formaat en specificeer de juiste content-type header:
+- Stuur gegevens in JSON-formaat en specificeer de juiste content-type header:
 
 `Invoke-WebRequest -Body '{{{"name":"bob"}}}' -ContentType 'application/json' {{http://example.com/users/1234}}`
 

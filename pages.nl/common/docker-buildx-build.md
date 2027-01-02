@@ -15,7 +15,7 @@
 
 `docker buildx build {{[-f|--file]}} {{pad/naar/Dockerfile}} .`
 
-- Bouw een image met build-time variabelen:
+- Bouw een image met build-time-variabelen:
 
 `docker buildx build --build-arg {{HTTP_PROXY=http://proxy.example.com}} --build-arg {{VERSION=1.0}} .`
 

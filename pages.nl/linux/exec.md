@@ -11,7 +11,7 @@
 
 `exec -c {{commando -with -flags}}`
 
-- Voer een commando uit als een login-shell:
+- Voer een commando uit als een loginshell:
 
 `exec -l {{commando -with -flags}}`
 

@@ -1,10 +1,10 @@
 # lpadmin
 
-> Configureer CUPS printers en klassen.
+> Configureer CUPS-printers en klassen.
 > Zie ook: `lpoptions`.
 > Meer informatie: <https://openprinting.github.io/cups/doc/man-lpadmin.html>.
 
-- Stel de standaard printer in:
+- Stel de standaardprinter in:
 
 `lpadmin -d {{printer}}`
 

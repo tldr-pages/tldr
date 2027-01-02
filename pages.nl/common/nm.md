@@ -11,10 +11,10 @@
 
 `nm {{[-u|--undefined-only]}} {{pad/naar/bestand.o}}`
 
-- Toon alle symbolen, ook debugging symbolen:
+- Toon alle symbolen, ook debugsymbolen:
 
 `nm {{[-a|--debug-syms]}} {{pad/naar/bestand.o}}`
 
-- Transformeer C++ symbolen (maak ze leesbaar):
+- Transformeer C++-symbolen (maak ze leesbaar):
 
 `nm {{[-C|--demangle]}} {{pad/naar/bestand.o}}`

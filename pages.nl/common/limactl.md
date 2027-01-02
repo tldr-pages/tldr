@@ -1,14 +1,14 @@
 # limactl
 
-> Virtuele machinebeheerder voor Linux gasten, met meerdere VM-templates beschikbaar.
-> Kan worden gebruikt om containers op macOS uit te voeren, maar ook voor generieke virtuele machine gebruiksscenario's op macOS en Linux hosts.
+> Virtuele machinebeheerder voor Linux-gasten, met meerdere VM-templates beschikbaar.
+> Kan worden gebruikt om containers op macOS uit te voeren, maar ook voor generieke gebruiksscenario's voor virtuele machines op macOS en Linux-hosts.
 > Meer informatie: <https://github.com/lima-vm/lima>.
 
 - Toon VM's:
 
 `limactl list`
 
-- Maak een VM met standaard instellingen en voorzie optioneel van een naam en/of template (zie `limactl create --list-templates` voor beschikbare templates):
+- Maak een VM met standaardinstellingen en voorzie optioneel van een naam en/of template (zie `limactl create --list-templates` voor beschikbare templates):
 
 `limactl create --name {{vm_naam}} template:{{debian|fedora|ubuntu|...}}`
 

@@ -1,9 +1,9 @@
 # pio test
 
-> Voer lokale testen uit op een PlatformIO project.
+> Voer lokale testen uit op een PlatformIO-project.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/cmd_test.html>.
 
-- Voer alle testen in alle omgevingen uit van het huidige PlatformIO project:
+- Voer alle testen in alle omgevingen uit van het huidige PlatformIO-project:
 
 `pio test`
 

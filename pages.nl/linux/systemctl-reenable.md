@@ -4,7 +4,7 @@
 > Gebruikt wanneer de targets van een service veranderen.
 > Meer informatie: <https://www.freedesktop.org/software/systemd/man/latest/systemctl.html#reenable%20UNIT%E2%80%A6>.
 
-- Schakel een eenheid opnieuw in en herstel de standaard symlinks:
+- Schakel een eenheid opnieuw in en herstel de standaardsymlinks:
 
 `systemctl reenable {{eenheid}}`
 

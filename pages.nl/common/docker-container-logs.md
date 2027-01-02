@@ -1,6 +1,6 @@
 # docker container logs
 
-> Toon container logs.
+> Toon containerlogs.
 > Meer informatie: <https://docs.docker.com/reference/cli/docker/container/logs/>.
 
 - Toon logs van een container:

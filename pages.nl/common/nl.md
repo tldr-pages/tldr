@@ -11,11 +11,11 @@
 
 `{{commando}} | nl -`
 
-- Nummer [a]lle [b]ody regels inclusief lege regels of [n]ummer geen [b]ody regels:
+- Nummer [a]lle [b]ody-regels inclusief lege regels of [n]ummer geen [b]ody-regels:
 
 `nl -b {{a|n}} {{pad/naar/bestand}}`
 
-- Nummer alleen de [b]ody regels die overeenkomen met een basis `regex` (BRE) [p]atroon:
+- Nummer alleen de [b]ody-regels die overeenkomen met een basis `regex` (BRE) [p]atroon:
 
 `nl -b p'FooBar[0-9]' {{pad/naar/bestand}}`
 

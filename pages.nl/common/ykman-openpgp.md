@@ -8,14 +8,14 @@
 
 `ykman openpgp info`
 
-- Stel het aantal herstelpogingen in voor respectievelijk de gebruikers pin, herstelcode en admin pin:
+- Stel het aantal herstelpogingen in voor respectievelijk de gebruikerspin, herstelcode en admin-pin:
 
 `ykman openpgp access set-retries {{3}} {{3}} {{3}}`
 
-- Verander de gebruikers pin, herstelcode of admin pin:
+- Verander de gebruikerspin, herstelcode of admin-pin:
 
 `ykman openpgp access change-{{pin|reset-code|admin-pin}}`
 
-- Herstel de OpenPGP-applicatie naar fabrieksinstellingen (je moet dit doen nadat je het aantal pogingen voor de admin pin hebt overschreden):
+- Herstel de OpenPGP-applicatie naar fabrieksinstellingen (je moet dit doen nadat je het aantal pogingen voor de admin-pin hebt overschreden):
 
 `ykman openpgp reset`

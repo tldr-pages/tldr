@@ -1,13 +1,13 @@
 # latex
 
-> Compileer een DVI-document van LaTeX bronbestanden.
+> Compileer een DVI-document van LaTeX-bronbestanden.
 > Meer informatie: <https://texdoc.org/serve/tex.man1.pdf/0>.
 
 - Compileer een DVI-document:
 
 `latex {{bron.tex}}`
 
-- Compileer een DVI-document naar een specifieke output map:
+- Compileer een DVI-document naar een specifieke outputmap:
 
 `latex -output-directory={{pad/naar/map}} {{bron.tex}}`
 

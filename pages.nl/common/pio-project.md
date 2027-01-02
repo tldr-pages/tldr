@@ -1,17 +1,17 @@
 # pio project
 
-> Beheer PlatformIO projecten.
+> Beheer PlatformIO-projecten.
 > Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/project/>.
 
-- Initialiseer een nieuw PlatformIO project:
+- Initialiseer een nieuw PlatformIO-project:
 
 `pio project init`
 
-- Initialiseer een nieuw PlatformIO project in een specifieke map:
+- Initialiseer een nieuw PlatformIO-project in een specifieke map:
 
 `pio project init {{[-d|--project-dir]}} {{pad/naar/project_map}}`
 
-- Initialiseer een nieuw PlatformIO project, met een gespecificeerd board ID:
+- Initialiseer een nieuw PlatformIO-project, met een gespecificeerd board ID:
 
 `pio project init {{[-b|--board]}} {{ATmega328P|uno|...}}`
 

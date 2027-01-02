@@ -12,7 +12,7 @@
 
 `sudo pacman -D --asexplicit {{pakket}}`
 
-- Chec[k] dat alle pakket-afhankelijkheden zijn geïnstalleerd:
+- Chec[k] dat alle pakketafhankelijkheden zijn geïnstalleerd:
 
 `pacman -Dk`
 

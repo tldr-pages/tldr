@@ -1,6 +1,6 @@
 # acme.sh --dns
 
-> Gebruik een DNS-01 challenge om een TLS-certificaat uit te geven.
+> Gebruik een DNS-01-challenge om een TLS-certificaat uit te geven.
 > Meer informatie: <https://github.com/acmesh-official/acme.sh/wiki>.
 
 - Geef een certificaat uit met behulp van een automatische DNS API-modus:

@@ -15,7 +15,7 @@
 
 `bun {{[rm|remove]}} {{[-g|--global]}} {{pakket_naam}}`
 
-- Verwijder een afhankelijkheid zonder het `package.json` bestand bij te werken:
+- Verwijder een afhankelijkheid zonder het `package.json`-bestand bij te werken:
 
 `bun {{[rm|remove]}} --no-save {{pakket_naam}}`
 

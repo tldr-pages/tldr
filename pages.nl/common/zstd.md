@@ -1,9 +1,9 @@
 # zstd
 
-> Bestanden comprimeren of decomprimeren met Zstandard compressie.
+> Bestanden comprimeren of decomprimeren met Zstandard-compressie.
 > Meer informatie: <https://manned.org/zstd>.
 
-- Comprimeer een bestand naar een nieuw bestand met de `.zst` extensie:
+- Comprimeer een bestand naar een nieuw bestand met de `.zst`-extensie:
 
 `zstd {{pad/naar/bestand}}`
 

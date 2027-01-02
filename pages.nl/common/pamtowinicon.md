@@ -1,9 +1,9 @@
 # pamtowinicon
 
-> Converteer een PAM afbeelding naar een Windows ICO-bestand.
+> Converteer een PAM-afbeelding naar een Windows ICO-bestand.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pamtowinicon.html>.
 
-- Converteer een PAM afbeelding naar een ICO-bestand:
+- Converteer een PAM-afbeelding naar een ICO-bestand:
 
 `pamtowinicon {{pad/naar/invoer_bestand.pam}} >{{pad/naar/uitvoer.ico}}`
 

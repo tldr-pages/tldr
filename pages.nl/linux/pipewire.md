@@ -1,9 +1,9 @@
 # pipewire
 
-> Start de PipeWire daemon.
+> Start de PipeWire-daemon.
 > Meer informatie: <https://docs.pipewire.org/page_man_pipewire_1.html>.
 
-- Start de PipeWire daemon:
+- Start de PipeWire-daemon:
 
 `pipewire`
 

@@ -1,6 +1,6 @@
 # copr-cli
 
-> Interface met Fedora-projecten copr instantie voor het bouwen van RPM's en het publiceren ervan.
+> Interface met Fedora-projecten copr-instantie voor het bouwen van RPM's en het publiceren ervan.
 > Meer informatie: <https://manned.org/copr-cli>.
 
 - Toon de gebruiker ingelogd in copr:

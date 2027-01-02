@@ -32,6 +32,6 @@
 
 `journalctl {{pad/naar/uitvoerbaar_bestand}}`
 
-- Verwijder journaal-logs die ouder zijn dan 2 dagen:
+- Verwijder journaallogs die ouder zijn dan 2 dagen:
 
 `journalctl --vacuum-time 2d`

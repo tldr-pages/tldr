@@ -1,6 +1,6 @@
 # clamscan
 
-> Een command-line virusscanner.
+> Een command-line-virusscanner.
 > Meer informatie: <https://docs.clamav.net/manual/Usage/Scanning.html#clamscan>.
 
 - Scan een bestand op kwetsbaarheden:

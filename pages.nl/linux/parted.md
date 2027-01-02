@@ -8,7 +8,7 @@
 
 `sudo parted {{[-l|--list]}}`
 
-- Maak een nieuwe partitietabel van het gespecificeerde label-type:
+- Maak een nieuwe partitietabel van het gespecificeerde labeltype:
 
 `sudo parted {{/dev/sdX}} mklabel {{aix|amiga|bsd|dvh|gpt|loop|mac|msdos|pc98|sun}}`
 

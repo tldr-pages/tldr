@@ -1,6 +1,6 @@
 # xbps-install
 
-> XBPS hulpprogramma om pakketten te (her)installeren en bij te werken.
+> XBPS-hulpprogramma om pakketten te (her)installeren en bij te werken.
 > Zie ook: `xbps`.
 > Meer informatie: <https://manned.org/xbps-install>.
 

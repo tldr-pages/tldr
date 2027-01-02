@@ -20,10 +20,10 @@
 
 `dd bs={{1M}} count={{1024}} if=/dev/zero of={{pad/naar/bestand_1GB}}`
 
-- Maak een systeemback-up, sla deze op in een IMG bestand (kan later worden hersteld door `if` en `of` om te wisselen) en toon de voortgang:
+- Maak een systeemback-up, sla deze op in een IMG-bestand (kan later worden hersteld door `if` en `of` om te wisselen) en toon de voortgang:
 
 `sudo dd status=progress if={{/dev/schijf_apparaat}} of={{pad/naar/bestand.img}}`
 
-- Bekijk de voortgang van een lopende `dd` operatie (voer dit commando uit vanaf een andere shell):
+- Bekijk de voortgang van een lopende `dd`-operatie (voer dit commando uit vanaf een andere shell):
 
 `progress`

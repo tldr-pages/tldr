@@ -23,6 +23,6 @@
 
 `b4 am --check {{bericht_id}}`
 
-- Sla de uitvoer-mailbox op in een specifieke map:
+- Sla de uitvoermailbox op in een specifieke map:
 
 `b4 am {{[-o|--outdir]}} {{pad/naar/map}} {{bericht_id}}`

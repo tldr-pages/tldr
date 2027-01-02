@@ -8,7 +8,7 @@
 
 `ykman oath info`
 
-- Verander het wachtwoord dat de OATH accounts beschermt (voeg `--clear` toe om het te verwijderen):
+- Verander het wachtwoord dat de OATH-accounts beschermt (voeg `--clear` toe om het te verwijderen):
 
 `ykman oath access change`
 
@@ -20,7 +20,7 @@
 
 `ykman oath accounts list`
 
-- Toon alle accounts met hun huidige TOTP/HOTP codes (optioneel kan deze lijst gefilterd worden met een keyword):
+- Toon alle accounts met hun huidige TOTP/HOTP-codes (optioneel kan deze lijst gefilterd worden met een keyword):
 
 `ykman oath accounts code {{keyword}}`
 

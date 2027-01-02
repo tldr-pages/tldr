@@ -7,7 +7,7 @@
 
 `bmptopnm {{pad/naar/bestand.bmp}}`
 
-- Rapporteer de inhoud van een BMP header naar `stderr`:
+- Rapporteer de inhoud van een BMP-header naar `stderr`:
 
 `bmptopnm {{[-verb|-verbose]}} {{pad/naar/bestand.bmp}}`
 

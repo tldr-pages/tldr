@@ -23,6 +23,6 @@
 
 `du -h -d {{n}} {{pad/naar/map}}`
 
-- Toon de grootte in leesbare vorm van alle `.jpg` bestanden in submappen van de huidige map en laat een cumulatief totaal zien op het eind:
+- Toon de grootte in leesbare vorm van alle `.jpg`-bestanden in submappen van de huidige map en laat een cumulatief totaal zien op het eind:
 
 `du -ch */*.jpg`

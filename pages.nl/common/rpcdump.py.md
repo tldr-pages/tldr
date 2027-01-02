@@ -4,11 +4,11 @@
 > Onderdeel van de Impacket-suite.
 > Meer informatie: <https://github.com/fortra/impacket>.
 
-- Dump RPC eindpunten met gebruikersnaam en wachtwoord:
+- Dump RPC-eindpunten met gebruikersnaam en wachtwoord:
 
 `rpcdump.py {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 
-- Dump RPC eindpunten met NTLM hashes:
+- Dump RPC-eindpunten met NTLM-hashes:
 
 `rpcdump.py -hashes {{LMHASH}}:{{NTHASH}} {{domein}}/{{gebruikersnaam}}:{{wachtwoord}}@{{doel}}`
 

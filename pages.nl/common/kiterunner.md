@@ -7,7 +7,7 @@
 
 `tldr kiterunner brute`
 
-- Bekijk documentatie voor het gelijktijdig scannen van hosts met kitebuilder woordenlijsten:
+- Bekijk documentatie voor het gelijktijdig scannen van hosts met kitebuilder-woordenlijsten:
 
 `tldr kiterunner scan`
 

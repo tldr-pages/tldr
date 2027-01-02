@@ -1,6 +1,6 @@
 # pbmreduce
 
-> Verklein een PBM afbeelding proportioneel.
+> Verklein een PBM-afbeelding proportioneel.
 > Zie ook: `pamenlarge`, `pamditherbw`.
 > Meer informatie: <https://netpbm.sourceforge.net/doc/pbmreduce.html>.
 

@@ -1,6 +1,6 @@
 # bzip2
 
-> Een blok-sorteer bestandscompressor.
+> Een bloksorterende bestandscompressor.
 > Zie ook: `bzcat`, `bunzip2`, `bzip2recover`.
 > Meer informatie: <https://manned.org/bzip2>.
 

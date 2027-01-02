@@ -1,6 +1,6 @@
 # tldr-lint
 
-> Controleer en formatteer `tldr` pagina's.
+> Controleer en formatteer `tldr`-pagina's.
 > Opmerking: `tldrl` kan gebruikt worden als een alias voor `tldr-lint`.
 > Meer informatie: <https://github.com/tldr-pages/tldr-lint#usage>.
 
@@ -8,7 +8,7 @@
 
 `tldr-lint {{pad/naar/pagina_of_map}}`
 
-- Negeer specifieke `tldr-lint` foutcodes tijdens het controleren:
+- Negeer specifieke `tldr-lint`-foutcodes tijdens het controleren:
 
 `tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}} {{pad/naar/pagina_of_map}}`
 
