@@ -7,9 +7,9 @@
 
 `kubectl get {{[ns|namespaces]}}`
 
-- Get nodes in a specified namespace:
+- Get all nodes in the current cluster:
 
-`kubectl get {{[no|nodes]}} {{[-n|--namespace]}} {{namespace}}`
+`kubectl get {{[no|nodes]}}`
 
 - Get pods in a specified namespace:
 
